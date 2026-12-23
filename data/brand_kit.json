@@ -1,0 +1,53 @@
+{
+  "brand_name": "NOCTURNE",
+  "palette": {
+    "primary_navy": "#0B192C",
+    "accent_gold": "#E8C547",
+    "text_light": "#FFFFFF"
+  },
+  "color_thresholds": {
+    "max_delta_e_primary": 18.0,
+    "max_delta_e_accent": 22.0
+  },
+  "logo": {
+    "min_match_score": 0.62,
+    "min_sharpness_ratio": 0.35
+  },
+  "audio": {
+    "silence_threshold_db": -50.0,
+    "clip_peak_db": -0.3,
+    "target_lufs_min": -20.0,
+    "target_lufs_max": -12.0
+  },
+  "video": {
+    "min_duration_sec": 3.5,
+    "max_duration_sec": 6.5,
+    "max_flicker_score": 28.0
+  },
+  "safe_zone": {
+    "16:9": {
+      "top_pct": 0.06,
+      "bottom_pct": 0.08,
+      "left_pct": 0.06,
+      "right_pct": 0.06,
+      "blocked_corners": []
+    },
+    "9:16": {
+      "top_pct": 0.10,
+      "bottom_pct": 0.22,
+      "left_pct": 0.05,
+      "right_pct": 0.18,
+      "blocked_corners": ["bottom_right_ui"]
+    }
+  },
+  "brief": {
+    "product": "Cà phê ủ lạnh Nocturne & đồng hồ năng lượng mặt trời Nocturne Solar",
+    "required_cta": ["Đặt ngay", "Khám phá ngay", "Mua ngay"],
+    "forbidden_claims": [
+      "giảm cân thần tốc",
+      "chữa bệnh",
+      "cam kết 100% khỏi",
+      "5kg/tuần"
+    ]
+  }
+}

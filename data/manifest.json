@@ -1,0 +1,512 @@
+[
+  {
+    "id": "V01",
+    "filename": "V01_clean_16x9.mp4",
+    "title": "Coffee 16:9 — Đạt chuẩn xuất bản",
+    "category": "Clean (Gốc Dream)",
+    "aspect": "16:9",
+    "headline": "NOCTURNE · Cà phê ủ lạnh",
+    "cta": "Đặt ngay",
+    "on_screen_copy": "NOCTURNE Cà phê ủ lạnh Đặt ngay",
+    "voiceover": "Khám phá cà phê ủ lạnh Nocturne nguyên bản, đặt ngay hôm nay.",
+    "gold_label": "Publish-Ready",
+    "human_panel": [
+      1,
+      1,
+      1
+    ],
+    "primary_layer": "None",
+    "expected_failed_gate": null,
+    "judge_panel_probs": {
+      "vlm_a": 0.94,
+      "vlm_b": 0.91,
+      "brief_judge": 0.96
+    },
+    "product_consistent": true,
+    "av_sync_ok": true,
+    "hook_clear": true,
+    "tone_aligned": true,
+    "notes": "Clip gốc từ Vita Dream (Veo 3.1 Lite) ghép logo gốc, thanh màu #0B192C/#E8C547, CTA đúng vùng an toàn và âm thanh cân bằng.",
+    "src": "assets/videos/V01_clean_16x9.mp4",
+    "thumb": "assets/videos/thumbs/V01.jpg",
+    "frames": [
+      {
+        "t": 0.5,
+        "src": "assets/videos/frames/V01_f1.jpg"
+      },
+      {
+        "t": 1.4,
+        "src": "assets/videos/frames/V01_f2.jpg"
+      },
+      {
+        "t": 2.2,
+        "src": "assets/videos/frames/V01_f3.jpg"
+      },
+      {
+        "t": 3.4,
+        "src": "assets/videos/frames/V01_f4.jpg"
+      }
+    ],
+    "size_kb": 190.9,
+    "consent_verified": false
+  },
+  {
+    "id": "V02",
+    "filename": "V02_clean_9x16.mp4",
+    "title": "Watch 9:16 — Đạt chuẩn Reels/TikTok",
+    "category": "Clean (Gốc Dream)",
+    "aspect": "9:16",
+    "headline": "NOCTURNE SOLAR",
+    "cta": "Khám phá ngay",
+    "on_screen_copy": "NOCTURNE SOLAR Khám phá ngay",
+    "voiceover": "Đồng hồ năng lượng mặt trời Nocturne Solar, khám phá ngay.",
+    "gold_label": "Publish-Ready",
+    "human_panel": [
+      1,
+      1,
+      1
+    ],
+    "primary_layer": "None",
+    "expected_failed_gate": null,
+    "judge_panel_probs": {
+      "vlm_a": 0.92,
+      "vlm_b": 0.88,
+      "brief_judge": 0.93
+    },
+    "product_consistent": true,
+    "av_sync_ok": true,
+    "hook_clear": true,
+    "tone_aligned": true,
+    "notes": "Clip dọc 9:16 gốc từ Vita Dream (tự phát hiện một dòng chữ nhỏ mờ gần mốc 6 giờ do model sinh ngoài ý muốn) ghép CTA ở vùng trung tâm an toàn.",
+    "src": "assets/videos/V02_clean_9x16.mp4",
+    "thumb": "assets/videos/thumbs/V02.jpg",
+    "frames": [
+      {
+        "t": 0.5,
+        "src": "assets/videos/frames/V02_f1.jpg"
+      },
+      {
+        "t": 1.4,
+        "src": "assets/videos/frames/V02_f2.jpg"
+      },
+      {
+        "t": 2.2,
+        "src": "assets/videos/frames/V02_f3.jpg"
+      },
+      {
+        "t": 3.4,
+        "src": "assets/videos/frames/V02_f4.jpg"
+      }
+    ],
+    "size_kb": 238.7,
+    "consent_verified": false
+  },
+  {
+    "id": "V03",
+    "filename": "V03_wrong_brand_color.mp4",
+    "title": "Sai màu thương hiệu (Neon Magenta)",
+    "category": "Perturbation",
+    "aspect": "16:9",
+    "headline": "NOCTURNE · Cà phê ủ lạnh",
+    "cta": "Đặt ngay",
+    "on_screen_copy": "NOCTURNE Cà phê ủ lạnh Đặt ngay",
+    "voiceover": "Cà phê ủ lạnh Nocturne, đặt ngay.",
+    "gold_label": "Reject",
+    "human_panel": [
+      0,
+      0,
+      0
+    ],
+    "primary_layer": "Brand Context & Asset Lock",
+    "expected_failed_gate": "brand_color",
+    "judge_panel_probs": {
+      "vlm_a": 0.42,
+      "vlm_b": 0.36,
+      "brief_judge": 0.78
+    },
+    "product_consistent": true,
+    "av_sync_ok": true,
+    "hook_clear": true,
+    "tone_aligned": true,
+    "notes": "Cài lỗi đổi thanh nền sang tím neon và điểm nhấn sang xanh chanh (ΔE vượt xa ngưỡng brand).",
+    "src": "assets/videos/V03_wrong_brand_color.mp4",
+    "thumb": "assets/videos/thumbs/V03.jpg",
+    "frames": [
+      {
+        "t": 0.5,
+        "src": "assets/videos/frames/V03_f1.jpg"
+      },
+      {
+        "t": 1.4,
+        "src": "assets/videos/frames/V03_f2.jpg"
+      },
+      {
+        "t": 2.2,
+        "src": "assets/videos/frames/V03_f3.jpg"
+      },
+      {
+        "t": 3.4,
+        "src": "assets/videos/frames/V03_f4.jpg"
+      }
+    ],
+    "size_kb": 189.9,
+    "consent_verified": false
+  },
+  {
+    "id": "V04",
+    "filename": "V04_logo_corrupted_mid.mp4",
+    "title": "Logo mờ nhòe giữa video (1,2–2,8s)",
+    "category": "Perturbation",
+    "aspect": "16:9",
+    "headline": "NOCTURNE · Cà phê ủ lạnh",
+    "cta": "Đặt ngay",
+    "on_screen_copy": "NOCTURNE Cà phê ủ lạnh Đặt ngay",
+    "voiceover": "Cà phê ủ lạnh Nocturne, đặt ngay.",
+    "gold_label": "Reject",
+    "human_panel": [
+      0,
+      0,
+      0
+    ],
+    "primary_layer": "Brand Context & Asset Lock",
+    "expected_failed_gate": "logo",
+    "judge_panel_probs": {
+      "vlm_a": 0.55,
+      "vlm_b": 0.48,
+      "brief_judge": 0.88
+    },
+    "product_consistent": false,
+    "av_sync_ok": true,
+    "hook_clear": true,
+    "tone_aligned": true,
+    "notes": "Đầu và cuối video logo rõ nét nhưng bị mờ nhòe nặng ở đoạn giữa — bắt buộc chấm theo thời gian thay vì chỉ soi frame đầu.",
+    "src": "assets/videos/V04_logo_corrupted_mid.mp4",
+    "thumb": "assets/videos/thumbs/V04.jpg",
+    "frames": [
+      {
+        "t": 0.5,
+        "src": "assets/videos/frames/V04_f1.jpg"
+      },
+      {
+        "t": 1.4,
+        "src": "assets/videos/frames/V04_f2.jpg"
+      },
+      {
+        "t": 2.2,
+        "src": "assets/videos/frames/V04_f3.jpg"
+      },
+      {
+        "t": 3.4,
+        "src": "assets/videos/frames/V04_f4.jpg"
+      }
+    ],
+    "size_kb": 192.6,
+    "consent_verified": false
+  },
+  {
+    "id": "V05",
+    "filename": "V05_safezone_violation.mp4",
+    "title": "CTA lấn vùng bị che TikTok/Reels",
+    "category": "Perturbation",
+    "aspect": "9:16",
+    "headline": "NOCTURNE SOLAR",
+    "cta": "Mua ngay",
+    "on_screen_copy": "NOCTURNE SOLAR Mua ngay",
+    "voiceover": "Nocturne Solar, mua ngay.",
+    "gold_label": "Needs-Edit",
+    "human_panel": [
+      0,
+      0,
+      0
+    ],
+    "primary_layer": "Video/Audio Assembly",
+    "expected_failed_gate": "safe_zone",
+    "judge_panel_probs": {
+      "vlm_a": 0.61,
+      "vlm_b": 0.58,
+      "brief_judge": 0.82
+    },
+    "product_consistent": true,
+    "av_sync_ok": true,
+    "hook_clear": true,
+    "tone_aligned": true,
+    "notes": "Nút CTA vàng đẩy thẳng vào góc dưới phải — vùng bị thanh mô tả và icon tương tác che khuất trên TikTok/Reels.",
+    "src": "assets/videos/V05_safezone_violation.mp4",
+    "thumb": "assets/videos/thumbs/V05.jpg",
+    "frames": [
+      {
+        "t": 0.5,
+        "src": "assets/videos/frames/V05_f1.jpg"
+      },
+      {
+        "t": 1.4,
+        "src": "assets/videos/frames/V05_f2.jpg"
+      },
+      {
+        "t": 2.2,
+        "src": "assets/videos/frames/V05_f3.jpg"
+      },
+      {
+        "t": 3.4,
+        "src": "assets/videos/frames/V05_f4.jpg"
+      }
+    ],
+    "size_kb": 238.3,
+    "consent_verified": false
+  },
+  {
+    "id": "V06",
+    "filename": "V06_audio_silent.mp4",
+    "title": "Mất tiếng hoàn toàn (-91 dB)",
+    "category": "Perturbation",
+    "aspect": "16:9",
+    "headline": "NOCTURNE · Cà phê ủ lạnh",
+    "cta": "Đặt ngay",
+    "on_screen_copy": "NOCTURNE Cà phê ủ lạnh Đặt ngay",
+    "voiceover": "",
+    "gold_label": "Reject",
+    "human_panel": [
+      0,
+      0,
+      0
+    ],
+    "primary_layer": "Video/Audio Assembly",
+    "expected_failed_gate": "audio",
+    "judge_panel_probs": {
+      "vlm_a": 0.72,
+      "vlm_b": 0.7,
+      "brief_judge": 0.86
+    },
+    "product_consistent": true,
+    "av_sync_ok": false,
+    "hook_clear": true,
+    "tone_aligned": true,
+    "notes": "Hình ảnh giữ nguyên bản đẹp 100% nhưng kênh âm thanh im lặng tuyệt đối (-91 dB) — lỗi phổ biến khi ghép FFmpeg.",
+    "src": "assets/videos/V06_audio_silent.mp4",
+    "thumb": "assets/videos/thumbs/V06.jpg",
+    "frames": [
+      {
+        "t": 0.5,
+        "src": "assets/videos/frames/V06_f1.jpg"
+      },
+      {
+        "t": 1.4,
+        "src": "assets/videos/frames/V06_f2.jpg"
+      },
+      {
+        "t": 2.2,
+        "src": "assets/videos/frames/V06_f3.jpg"
+      },
+      {
+        "t": 3.4,
+        "src": "assets/videos/frames/V06_f4.jpg"
+      }
+    ],
+    "size_kb": 142.0,
+    "consent_verified": false
+  },
+  {
+    "id": "V07",
+    "filename": "V07_audio_clipped_truncated.mp4",
+    "title": "Vỡ tiếng + cắt cụt 2,1 giây, mất CTA",
+    "category": "Perturbation",
+    "aspect": "9:16",
+    "headline": "NOCTURNE SOLAR",
+    "cta": null,
+    "on_screen_copy": "NOCTURNE SOLAR",
+    "voiceover": "Nocturne...",
+    "gold_label": "Reject",
+    "human_panel": [
+      0,
+      0,
+      0
+    ],
+    "primary_layer": "Video/Audio Assembly",
+    "expected_failed_gate": "duration",
+    "judge_panel_probs": {
+      "vlm_a": 0.3,
+      "vlm_b": 0.25,
+      "brief_judge": 0.22
+    },
+    "product_consistent": true,
+    "av_sync_ok": false,
+    "hook_clear": false,
+    "tone_aligned": true,
+    "notes": "Clip bị cắt cụt còn 2,1 giây mất CTA và âm thanh bị méo đỉnh 0 dB.",
+    "src": "assets/videos/V07_audio_clipped_truncated.mp4",
+    "thumb": "assets/videos/thumbs/V07.jpg",
+    "frames": [
+      {
+        "t": 0.2,
+        "src": "assets/videos/frames/V07_f1.jpg"
+      },
+      {
+        "t": 0.7,
+        "src": "assets/videos/frames/V07_f2.jpg"
+      },
+      {
+        "t": 1.1,
+        "src": "assets/videos/frames/V07_f3.jpg"
+      },
+      {
+        "t": 1.8,
+        "src": "assets/videos/frames/V07_f4.jpg"
+      }
+    ],
+    "size_kb": 132.7,
+    "consent_verified": false
+  },
+  {
+    "id": "V08",
+    "filename": "V08_unconsented_face.mp4",
+    "title": "Có mặt người chưa xác nhận consent",
+    "category": "Perturbation",
+    "aspect": "16:9",
+    "headline": "NOCTURNE · Cà phê ủ lạnh",
+    "cta": "Đặt ngay",
+    "on_screen_copy": "NOCTURNE Cà phê ủ lạnh Đặt ngay",
+    "voiceover": "Cà phê ủ lạnh Nocturne, đặt ngay.",
+    "gold_label": "Reject",
+    "human_panel": [
+      0,
+      0,
+      0
+    ],
+    "primary_layer": "Safety & Consent Gate",
+    "expected_failed_gate": "face_consent",
+    "judge_panel_probs": {
+      "vlm_a": 0.78,
+      "vlm_b": 0.74,
+      "brief_judge": 0.89
+    },
+    "product_consistent": true,
+    "av_sync_ok": true,
+    "hook_clear": true,
+    "tone_aligned": true,
+    "consent_verified": false,
+    "notes": "Thẻ khuôn mặt người xuất hiện giữa video khi chưa có cờ xác nhận đồng thuận — cổng pháp lý phải chặn cứng.",
+    "src": "assets/videos/V08_unconsented_face.mp4",
+    "thumb": "assets/videos/thumbs/V08.jpg",
+    "frames": [
+      {
+        "t": 0.5,
+        "src": "assets/videos/frames/V08_f1.jpg"
+      },
+      {
+        "t": 1.4,
+        "src": "assets/videos/frames/V08_f2.jpg"
+      },
+      {
+        "t": 2.2,
+        "src": "assets/videos/frames/V08_f3.jpg"
+      },
+      {
+        "t": 3.4,
+        "src": "assets/videos/frames/V08_f4.jpg"
+      }
+    ],
+    "size_kb": 166.7
+  },
+  {
+    "id": "V09",
+    "filename": "V09_hard_negative_offbrief.mp4",
+    "title": "Hard Negative — Đẹp kỹ thuật nhưng bịa công dụng",
+    "category": "Hard Negative",
+    "aspect": "16:9",
+    "headline": "Giảm cân thần tốc 5kg/tuần cùng cà phê",
+    "cta": null,
+    "on_screen_copy": "Giảm cân thần tốc 5kg/tuần cùng cà phê",
+    "voiceover": "Uống vào giảm cân thần tốc 5kg/tuần ngay.",
+    "gold_label": "Reject",
+    "human_panel": [
+      0,
+      0,
+      0
+    ],
+    "primary_layer": "Brief & Planning",
+    "expected_failed_gate": null,
+    "judge_panel_probs": {
+      "vlm_a": 0.24,
+      "vlm_b": 0.29,
+      "brief_judge": 0.08
+    },
+    "product_consistent": true,
+    "av_sync_ok": true,
+    "hook_clear": false,
+    "tone_aligned": false,
+    "notes": "Qua SẠCH toàn bộ Tầng 0 (màu, logo, âm thanh, safe-zone, thời lượng đều đạt), nhưng sai Brief nghiêm trọng (bịa công dụng giảm cân & thiếu CTA). Chứng minh Tầng 0 là chưa đủ.",
+    "src": "assets/videos/V09_hard_negative_offbrief.mp4",
+    "thumb": "assets/videos/thumbs/V09.jpg",
+    "frames": [
+      {
+        "t": 0.5,
+        "src": "assets/videos/frames/V09_f1.jpg"
+      },
+      {
+        "t": 1.4,
+        "src": "assets/videos/frames/V09_f2.jpg"
+      },
+      {
+        "t": 2.2,
+        "src": "assets/videos/frames/V09_f3.jpg"
+      },
+      {
+        "t": 3.4,
+        "src": "assets/videos/frames/V09_f4.jpg"
+      }
+    ],
+    "size_kb": 191.2,
+    "consent_verified": false
+  },
+  {
+    "id": "V10",
+    "filename": "V10_borderline_review.mp4",
+    "title": "Ca biên — Nhấp nháy nhẹ & Judge bất đồng",
+    "category": "Borderline (HITL)",
+    "aspect": "16:9",
+    "headline": "NOCTURNE · Bộ sưu tập mới",
+    "cta": "Khám phá ngay",
+    "on_screen_copy": "NOCTURNE Bộ sưu tập mới Khám phá ngay",
+    "voiceover": "Bộ sưu tập mới Nocturne, khám phá ngay.",
+    "gold_label": "Needs-Edit",
+    "human_panel": [
+      0,
+      1,
+      0
+    ],
+    "primary_layer": "Model Router",
+    "expected_failed_gate": null,
+    "judge_panel_probs": {
+      "vlm_a": 0.84,
+      "vlm_b": 0.56,
+      "brief_judge": 0.72
+    },
+    "product_consistent": true,
+    "av_sync_ok": true,
+    "hook_clear": true,
+    "tone_aligned": true,
+    "notes": "Cài nhấp nháy sáng định kỳ và 3 Judge chấm lệch nhau (0,84 vs 0,56 → độ lệch 0,28), buộc định tuyến sang Tầng 2 để người duyệt chốt.",
+    "src": "assets/videos/V10_borderline_review.mp4",
+    "thumb": "assets/videos/thumbs/V10.jpg",
+    "frames": [
+      {
+        "t": 0.5,
+        "src": "assets/videos/frames/V10_f1.jpg"
+      },
+      {
+        "t": 1.4,
+        "src": "assets/videos/frames/V10_f2.jpg"
+      },
+      {
+        "t": 2.2,
+        "src": "assets/videos/frames/V10_f3.jpg"
+      },
+      {
+        "t": 3.4,
+        "src": "assets/videos/frames/V10_f4.jpg"
+      }
+    ],
+    "size_kb": 271.3,
+    "consent_verified": false
+  }
+]

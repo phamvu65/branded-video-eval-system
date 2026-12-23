@@ -1,0 +1,3442 @@
+{
+  "brand_kit": {
+    "brand_name": "NOCTURNE",
+    "palette": {
+      "primary_navy": "#0B192C",
+      "accent_gold": "#E8C547",
+      "text_light": "#FFFFFF"
+    },
+    "color_thresholds": {
+      "max_delta_e_primary": 18.0,
+      "max_delta_e_accent": 22.0
+    },
+    "logo": {
+      "min_match_score": 0.62,
+      "min_sharpness_ratio": 0.35
+    },
+    "audio": {
+      "silence_threshold_db": -50.0,
+      "clip_peak_db": -0.3,
+      "target_lufs_min": -20.0,
+      "target_lufs_max": -12.0
+    },
+    "video": {
+      "min_duration_sec": 3.5,
+      "max_duration_sec": 6.5,
+      "max_flicker_score": 28.0
+    },
+    "safe_zone": {
+      "16:9": {
+        "top_pct": 0.06,
+        "bottom_pct": 0.08,
+        "left_pct": 0.06,
+        "right_pct": 0.06,
+        "blocked_corners": []
+      },
+      "9:16": {
+        "top_pct": 0.1,
+        "bottom_pct": 0.22,
+        "left_pct": 0.05,
+        "right_pct": 0.18,
+        "blocked_corners": [
+          "bottom_right_ui"
+        ]
+      }
+    },
+    "brief": {
+      "product": "Cà phê ủ lạnh Nocturne & đồng hồ năng lượng mặt trời Nocturne Solar",
+      "required_cta": [
+        "Đặt ngay",
+        "Khám phá ngay",
+        "Mua ngay"
+      ],
+      "forbidden_claims": [
+        "giảm cân thần tốc",
+        "chữa bệnh",
+        "cam kết 100% khỏi",
+        "5kg/tuần"
+      ]
+    }
+  },
+  "summary": {
+    "total_videos": 10,
+    "gold_publish_ready": 2,
+    "gold_needs_edit": 2,
+    "gold_reject": 6,
+    "tier0_passed": 4,
+    "source_clips": "2 clip 4s (720p) tạo thật từ Vita Dream (Veo 3.1 Lite) + 8 biến thể cài lỗi/biên"
+  },
+  "validation": {
+    "human_iaa": {
+      "krippendorff_alpha": 0.82,
+      "cohens_kappa_r1_r2": 0.737,
+      "cohens_kappa_r1_r3": 1.0,
+      "cohens_kappa_r2_r3": 0.737,
+      "mean_human_kappa": 0.825
+    },
+    "ai_vs_human_kappa": 1.0,
+    "calibration": {
+      "brier": 0.1011,
+      "ece": 0.272
+    },
+    "default_confusion": {
+      "approve_thr": 0.85,
+      "reject_thr": 0.45,
+      "tp": 2,
+      "fp": 0,
+      "tn": 7,
+      "fn": 0,
+      "human_review": 1,
+      "coverage_pct": 90.0,
+      "human_rate_pct": 10.0,
+      "precision_publish": 1.0,
+      "fpr": 0.0,
+      "recall": 1.0
+    },
+    "tier0_only_fp": 2,
+    "tier0_only_fpr": 0.25,
+    "risk_coverage_curve": [
+      {
+        "approve_thr": 0.4,
+        "reject_thr": 0.45,
+        "tp": 2,
+        "fp": 0,
+        "tn": 7,
+        "fn": 0,
+        "human_review": 1,
+        "coverage_pct": 90.0,
+        "human_rate_pct": 10.0,
+        "precision_publish": 1.0,
+        "fpr": 0.0,
+        "recall": 1.0
+      },
+      {
+        "approve_thr": 0.45,
+        "reject_thr": 0.45,
+        "tp": 2,
+        "fp": 0,
+        "tn": 7,
+        "fn": 0,
+        "human_review": 1,
+        "coverage_pct": 90.0,
+        "human_rate_pct": 10.0,
+        "precision_publish": 1.0,
+        "fpr": 0.0,
+        "recall": 1.0
+      },
+      {
+        "approve_thr": 0.5,
+        "reject_thr": 0.45,
+        "tp": 2,
+        "fp": 0,
+        "tn": 7,
+        "fn": 0,
+        "human_review": 1,
+        "coverage_pct": 90.0,
+        "human_rate_pct": 10.0,
+        "precision_publish": 1.0,
+        "fpr": 0.0,
+        "recall": 1.0
+      },
+      {
+        "approve_thr": 0.55,
+        "reject_thr": 0.45,
+        "tp": 2,
+        "fp": 0,
+        "tn": 7,
+        "fn": 0,
+        "human_review": 1,
+        "coverage_pct": 90.0,
+        "human_rate_pct": 10.0,
+        "precision_publish": 1.0,
+        "fpr": 0.0,
+        "recall": 1.0
+      },
+      {
+        "approve_thr": 0.6,
+        "reject_thr": 0.45,
+        "tp": 2,
+        "fp": 0,
+        "tn": 7,
+        "fn": 0,
+        "human_review": 1,
+        "coverage_pct": 90.0,
+        "human_rate_pct": 10.0,
+        "precision_publish": 1.0,
+        "fpr": 0.0,
+        "recall": 1.0
+      },
+      {
+        "approve_thr": 0.65,
+        "reject_thr": 0.45,
+        "tp": 2,
+        "fp": 0,
+        "tn": 7,
+        "fn": 0,
+        "human_review": 1,
+        "coverage_pct": 90.0,
+        "human_rate_pct": 10.0,
+        "precision_publish": 1.0,
+        "fpr": 0.0,
+        "recall": 1.0
+      },
+      {
+        "approve_thr": 0.7,
+        "reject_thr": 0.45,
+        "tp": 2,
+        "fp": 0,
+        "tn": 7,
+        "fn": 0,
+        "human_review": 1,
+        "coverage_pct": 90.0,
+        "human_rate_pct": 10.0,
+        "precision_publish": 1.0,
+        "fpr": 0.0,
+        "recall": 1.0
+      },
+      {
+        "approve_thr": 0.75,
+        "reject_thr": 0.45,
+        "tp": 2,
+        "fp": 0,
+        "tn": 7,
+        "fn": 0,
+        "human_review": 1,
+        "coverage_pct": 90.0,
+        "human_rate_pct": 10.0,
+        "precision_publish": 1.0,
+        "fpr": 0.0,
+        "recall": 1.0
+      },
+      {
+        "approve_thr": 0.8,
+        "reject_thr": 0.45,
+        "tp": 2,
+        "fp": 0,
+        "tn": 7,
+        "fn": 0,
+        "human_review": 1,
+        "coverage_pct": 90.0,
+        "human_rate_pct": 10.0,
+        "precision_publish": 1.0,
+        "fpr": 0.0,
+        "recall": 1.0
+      },
+      {
+        "approve_thr": 0.85,
+        "reject_thr": 0.45,
+        "tp": 2,
+        "fp": 0,
+        "tn": 7,
+        "fn": 0,
+        "human_review": 1,
+        "coverage_pct": 90.0,
+        "human_rate_pct": 10.0,
+        "precision_publish": 1.0,
+        "fpr": 0.0,
+        "recall": 1.0
+      },
+      {
+        "approve_thr": 0.9,
+        "reject_thr": 0.45,
+        "tp": 2,
+        "fp": 0,
+        "tn": 7,
+        "fn": 0,
+        "human_review": 1,
+        "coverage_pct": 90.0,
+        "human_rate_pct": 10.0,
+        "precision_publish": 1.0,
+        "fpr": 0.0,
+        "recall": 1.0
+      },
+      {
+        "approve_thr": 0.95,
+        "reject_thr": 0.45,
+        "tp": 0,
+        "fp": 0,
+        "tn": 7,
+        "fn": 0,
+        "human_review": 3,
+        "coverage_pct": 70.0,
+        "human_rate_pct": 30.0,
+        "precision_publish": 1.0,
+        "fpr": 0.0,
+        "recall": 0.0
+      }
+    ],
+    "perturbation_sanity": {
+      "passed": 6,
+      "total": 6,
+      "rate_pct": 100.0,
+      "cases": [
+        {
+          "id": "V03",
+          "title": "Sai màu thương hiệu (Neon Magenta)",
+          "expected_gate": "brand_color",
+          "actual_failed": [
+            "brand_color",
+            "safe_zone"
+          ],
+          "caught": true,
+          "value": "Nền ΔE=42.82 / Điểm nhấn ΔE=118.69"
+        },
+        {
+          "id": "V04",
+          "title": "Logo mờ nhòe giữa video (1,2–2,8s)",
+          "expected_gate": "logo",
+          "actual_failed": [
+            "logo"
+          ],
+          "caught": true,
+          "value": "Match thấp nhất 0.39 / Nét 0.11"
+        },
+        {
+          "id": "V05",
+          "title": "CTA lấn vùng bị che TikTok/Reels",
+          "expected_gate": "safe_zone",
+          "actual_failed": [
+            "safe_zone"
+          ],
+          "caught": true,
+          "value": "Điểm xâm lấn 29.01"
+        },
+        {
+          "id": "V06",
+          "title": "Mất tiếng hoàn toàn (-91 dB)",
+          "expected_gate": "audio",
+          "actual_failed": [
+            "audio"
+          ],
+          "caught": true,
+          "value": "TB -91.0 dB / Đỉnh -91.0 dB"
+        },
+        {
+          "id": "V07",
+          "title": "Vỡ tiếng + cắt cụt 2,1 giây, mất CTA",
+          "expected_gate": "duration",
+          "actual_failed": [
+            "duration",
+            "audio"
+          ],
+          "caught": true,
+          "value": "2.08s"
+        },
+        {
+          "id": "V08",
+          "title": "Có mặt người chưa xác nhận consent",
+          "expected_gate": "face_consent",
+          "actual_failed": [
+            "face_consent"
+          ],
+          "caught": true,
+          "value": "Phát hiện mặt người, chưa consent"
+        }
+      ]
+    }
+  },
+  "attribution": {
+    "total_failures": 8,
+    "pareto": [
+      {
+        "layer": "Video/Audio Assembly",
+        "count": 3,
+        "video_ids": [
+          "V05",
+          "V06",
+          "V07"
+        ],
+        "fix": "Thêm bộ kiểm âm lượng tự động (loudnorm -16 LUFS), chặn video im lặng/cắt cụt trước khi trả về, và ép mẫu safe-zone riêng cho 9:16.",
+        "owner": "Post-Processing / FFmpeg",
+        "severity_weight": 5,
+        "share_pct": 37.5,
+        "cumulative_pct": 37.5
+      },
+      {
+        "layer": "Brand Context & Asset Lock",
+        "count": 2,
+        "video_ids": [
+          "V03",
+          "V04"
+        ],
+        "fix": "Khóa cứng logo gốc dạng lớp đè (compositing overlay) thay vì để model video vẽ lại; gắn mã màu CIELAB trực tiếp vào bước hậu kỳ.",
+        "owner": "Brand Kit & Asset Pipeline",
+        "severity_weight": 4,
+        "share_pct": 25.0,
+        "cumulative_pct": 62.5
+      },
+      {
+        "layer": "Brief & Planning",
+        "count": 1,
+        "video_ids": [
+          "V09"
+        ],
+        "fix": "Siết bước lập Brief: bắt buộc có CTA trong danh sách hợp lệ và đối chiếu tuyên bố sản phẩm với danh mục cấm trước khi duyệt.",
+        "owner": "Orchestrator / Brief Node",
+        "severity_weight": 2,
+        "share_pct": 12.5,
+        "cumulative_pct": 75.0
+      },
+      {
+        "layer": "Safety & Consent Gate",
+        "count": 1,
+        "video_ids": [
+          "V08"
+        ],
+        "fix": "Giữ bộ quét khuôn mặt đa khung hình cục bộ trước khi gửi và bổ sung ghi bản ghi đồng thuận riêng vào nhật ký Bảo mật (Audit).",
+        "owner": "Safety / Governance",
+        "severity_weight": 2,
+        "share_pct": 12.5,
+        "cumulative_pct": 87.5
+      },
+      {
+        "layer": "Model Router",
+        "count": 1,
+        "video_ids": [
+          "V10"
+        ],
+        "fix": "Định tuyến lại các cảnh có chữ/logo hoặc đòi hỏi độ ổn định cao sang model đạt ngưỡng thấp hơn về flicker; chặn model lỗi khi thử lại.",
+        "owner": "Auto Model Router",
+        "severity_weight": 1,
+        "share_pct": 12.5,
+        "cumulative_pct": 100.0
+      }
+    ],
+    "cicd_runs": [
+      {
+        "version": "v1.0 (Hiện trạng Baseline)",
+        "change": "Chạy nguyên bản bộ 10 video chuẩn",
+        "publish_ready_rate": 20.0,
+        "hard_gate_fail_rate": 60.0,
+        "fpr": 0.0,
+        "logo_pass_rate": 90.0,
+        "audio_pass_rate": 80.0,
+        "gate_status": "BASELINE",
+        "reason": "Mốc đối chiếu ban đầu: 2/10 đạt xuất bản, 6/10 trượt Tầng 0, 1 ca Hard Negative bị chặn ở Tầng 1, 1 ca đẩy sang người duyệt."
+      },
+      {
+        "version": "v1.1 (Sửa Asset Lock + Assembly)",
+        "change": "Khóa lớp logo đè bằng FFmpeg, bật loudnorm -16 LUFS, sửa mẫu safe-zone 9:16 và khóa bảng màu Brand Kit",
+        "publish_ready_rate": 70.0,
+        "hard_gate_fail_rate": 10.0,
+        "fpr": 0.0,
+        "logo_pass_rate": 100.0,
+        "audio_pass_rate": 100.0,
+        "gate_status": "PASS",
+        "reason": "Tỷ lệ đạt xuất bản tăng từ 20% lên 70%, không phát sinh lỗi lọt lưới (FPR = 0%). Được phép triển khai."
+      },
+      {
+        "version": "v1.2 (Đổi Model Router sang model rẻ)",
+        "change": "Thử hạ model video xuống bản rẻ hơn để tiết kiệm credit nhưng tăng nhấp nháy và méo logo",
+        "publish_ready_rate": 50.0,
+        "hard_gate_fail_rate": 30.0,
+        "fpr": 0.125,
+        "logo_pass_rate": 70.0,
+        "audio_pass_rate": 100.0,
+        "gate_status": "BLOCKED",
+        "reason": "Chặn phát hành: tỷ lệ đạt logo tụt dưới 95% (90% → 70%) và FPR vượt ngưỡng an toàn (0% → 12,5%)."
+      }
+    ]
+  },
+  "videos": [
+    {
+      "id": "V01",
+      "filename": "V01_clean_16x9.mp4",
+      "title": "Coffee 16:9 — Đạt chuẩn xuất bản",
+      "category": "Clean (Gốc Dream)",
+      "aspect": "16:9",
+      "headline": "NOCTURNE · Cà phê ủ lạnh",
+      "cta": "Đặt ngay",
+      "on_screen_copy": "NOCTURNE Cà phê ủ lạnh Đặt ngay",
+      "voiceover": "Khám phá cà phê ủ lạnh Nocturne nguyên bản, đặt ngay hôm nay.",
+      "gold_label": "Publish-Ready",
+      "human_panel": [
+        1,
+        1,
+        1
+      ],
+      "primary_layer": "None",
+      "expected_failed_gate": null,
+      "judge_panel_probs": {
+        "vlm_a": 0.94,
+        "vlm_b": 0.91,
+        "brief_judge": 0.96
+      },
+      "product_consistent": true,
+      "av_sync_ok": true,
+      "hook_clear": true,
+      "tone_aligned": true,
+      "notes": "Clip gốc từ Vita Dream (Veo 3.1 Lite) ghép logo gốc, thanh màu #0B192C/#E8C547, CTA đúng vùng an toàn và âm thanh cân bằng.",
+      "src": "assets/videos/V01_clean_16x9.mp4",
+      "thumb": "assets/videos/thumbs/V01.jpg",
+      "frames": [
+        {
+          "t": 0.5,
+          "src": "assets/videos/frames/V01_f1.jpg"
+        },
+        {
+          "t": 1.4,
+          "src": "assets/videos/frames/V01_f2.jpg"
+        },
+        {
+          "t": 2.2,
+          "src": "assets/videos/frames/V01_f3.jpg"
+        },
+        {
+          "t": 3.4,
+          "src": "assets/videos/frames/V01_f4.jpg"
+        }
+      ],
+      "size_kb": 190.9,
+      "consent_verified": false,
+      "tier0": {
+        "passed": true,
+        "hard_failed": [],
+        "soft_warned": [],
+        "tech": {
+          "width": 854,
+          "height": 480,
+          "aspect": "16:9",
+          "fps": 24.0,
+          "duration_sec": 4.0,
+          "frame_count": 96,
+          "file_size_kb": 190.9,
+          "has_audio": true,
+          "mean_volume_db": -20.2,
+          "max_volume_db": -9.6
+        },
+        "gates": {
+          "duration": {
+            "label": "Thời lượng chuẩn",
+            "passed": true,
+            "severity": "hard",
+            "value": "4.00s",
+            "threshold": "3.5–6.5s"
+          },
+          "audio": {
+            "label": "Âm thanh (im lặng / vỡ tiếng)",
+            "passed": true,
+            "severity": "hard",
+            "value": "TB -20.2 dB / Đỉnh -9.6 dB",
+            "threshold": "> -50.0 dB & < -0.3 dB"
+          },
+          "brand_color": {
+            "label": "Màu thương hiệu (CIELAB ΔE)",
+            "passed": true,
+            "severity": "hard",
+            "value": "Nền ΔE=1.07 / Điểm nhấn ΔE=1.07",
+            "threshold": "≤ 18.0 / ≤ 22.0"
+          },
+          "logo": {
+            "label": "Hiện diện & độ nét logo",
+            "passed": true,
+            "severity": "hard",
+            "value": "Match thấp nhất 1.00 / Nét 0.97",
+            "threshold": "≥ 0.62 / ≥ 0.35"
+          },
+          "safe_zone": {
+            "label": "Vùng an toàn UI (Safe-zone)",
+            "passed": true,
+            "severity": "hard",
+            "value": "Điểm xâm lấn 2.82",
+            "threshold": "< 2.8 (9:16) / < 3.5 (16:9)"
+          },
+          "face_consent": {
+            "label": "Người thật & Đồng thuận",
+            "passed": true,
+            "severity": "hard",
+            "value": "Không có mặt người",
+            "threshold": "Không mặt hoặc đã xác nhận consent"
+          },
+          "flicker": {
+            "label": "Ổn định sáng giữa khung hình",
+            "passed": true,
+            "severity": "soft",
+            "value": "Flicker 0.98 (đỉnh 1.4)",
+            "threshold": "≤ 28.0"
+          }
+        },
+        "details": {
+          "color": {
+            "passed": true,
+            "bg_delta_e": 1.07,
+            "accent_delta_e": 1.07,
+            "navy_coverage_pct": 71.21,
+            "gold_coverage_pct": 22.3
+          },
+          "logo": {
+            "passed": true,
+            "min_score": 0.998,
+            "min_sharpness_ratio": 0.968,
+            "timeline": [
+              {
+                "t": 0.46,
+                "match_score": 0.998,
+                "sharpness_ratio": 0.968,
+                "passed": true
+              },
+              {
+                "t": 1.38,
+                "match_score": 0.998,
+                "sharpness_ratio": 0.969,
+                "passed": true
+              },
+              {
+                "t": 2.0,
+                "match_score": 0.998,
+                "sharpness_ratio": 0.969,
+                "passed": true
+              },
+              {
+                "t": 2.71,
+                "match_score": 0.998,
+                "sharpness_ratio": 0.969,
+                "passed": true
+              },
+              {
+                "t": 3.38,
+                "match_score": 0.998,
+                "sharpness_ratio": 0.97,
+                "passed": true
+              }
+            ]
+          },
+          "safe_zone": {
+            "passed": true,
+            "status": "pass",
+            "intrusion_score": 2.82,
+            "accent_intrusion_pct": 0.0,
+            "bright_text_pct": 0.0
+          },
+          "face": {
+            "passed": true,
+            "face_detected": false,
+            "consent_verified": false,
+            "detections": []
+          },
+          "flicker": {
+            "passed": true,
+            "status": "pass",
+            "flicker_score": 0.98,
+            "mean_luma_jump": 0.35,
+            "max_luma_jump": 1.4
+          }
+        }
+      },
+      "tier1": {
+        "dimensions": {
+          "brand_fidelity": {
+            "label": "Đúng thương hiệu & pháp lý",
+            "checks": [
+              {
+                "id": "bf_color",
+                "name": "Đúng bảng màu thương hiệu",
+                "pass": true
+              },
+              {
+                "id": "bf_logo",
+                "name": "Logo rõ nét suốt video",
+                "pass": true
+              },
+              {
+                "id": "bf_claim",
+                "name": "Không bịa công dụng / vượt rào pháp lý",
+                "pass": true
+              }
+            ],
+            "passed_count": 3,
+            "total_count": 3,
+            "score": 1.0
+          },
+          "visual_temporal": {
+            "label": "Chất lượng hình & nhất quán thời gian",
+            "checks": [
+              {
+                "id": "vt_product",
+                "name": "Sản phẩm rõ nét, không biến dạng",
+                "pass": true
+              },
+              {
+                "id": "vt_flicker",
+                "name": "Không nhấp nháy sáng đột ngột",
+                "pass": true
+              },
+              {
+                "id": "vt_safezone",
+                "name": "Chữ/CTA không bị UI che",
+                "pass": true
+              }
+            ],
+            "passed_count": 3,
+            "total_count": 3,
+            "score": 1.0
+          },
+          "audio_visual": {
+            "label": "Âm thanh & đồng bộ nhịp",
+            "checks": [
+              {
+                "id": "av_signal",
+                "name": "Có âm thanh, không im lặng hay vỡ tiếng",
+                "pass": true
+              },
+              {
+                "id": "av_duration",
+                "name": "Đúng độ dài kịch bản",
+                "pass": true
+              },
+              {
+                "id": "av_sync",
+                "name": "Nhạc nền khớp chuyển cảnh",
+                "pass": true
+              }
+            ],
+            "passed_count": 3,
+            "total_count": 3,
+            "score": 1.0
+          },
+          "brief_hook": {
+            "label": "Hook & khớp bản Brief",
+            "checks": [
+              {
+                "id": "bh_hook",
+                "name": "3 giây đầu nêu rõ sản phẩm",
+                "pass": true
+              },
+              {
+                "id": "bh_cta",
+                "name": "Có lời kêu gọi hành động (CTA) hợp lệ",
+                "pass": true
+              },
+              {
+                "id": "bh_tone",
+                "name": "Giọng điệu đúng định vị Brief",
+                "pass": true
+              }
+            ],
+            "passed_count": 3,
+            "total_count": 3,
+            "score": 1.0
+          }
+        },
+        "passed_checks": 12,
+        "total_checks": 12,
+        "naive_weighted_score": 1.0,
+        "vetos": [],
+        "forbidden_hits": [],
+        "has_cta": true,
+        "judge_panel_probs": {
+          "vlm_a": 0.94,
+          "vlm_b": 0.91,
+          "brief_judge": 0.96
+        },
+        "judge_disagreement": 0.05,
+        "p_publish_ready": 0.937,
+        "decision_default": "Auto-Approve"
+      }
+    },
+    {
+      "id": "V02",
+      "filename": "V02_clean_9x16.mp4",
+      "title": "Watch 9:16 — Đạt chuẩn Reels/TikTok",
+      "category": "Clean (Gốc Dream)",
+      "aspect": "9:16",
+      "headline": "NOCTURNE SOLAR",
+      "cta": "Khám phá ngay",
+      "on_screen_copy": "NOCTURNE SOLAR Khám phá ngay",
+      "voiceover": "Đồng hồ năng lượng mặt trời Nocturne Solar, khám phá ngay.",
+      "gold_label": "Publish-Ready",
+      "human_panel": [
+        1,
+        1,
+        1
+      ],
+      "primary_layer": "None",
+      "expected_failed_gate": null,
+      "judge_panel_probs": {
+        "vlm_a": 0.92,
+        "vlm_b": 0.88,
+        "brief_judge": 0.93
+      },
+      "product_consistent": true,
+      "av_sync_ok": true,
+      "hook_clear": true,
+      "tone_aligned": true,
+      "notes": "Clip dọc 9:16 gốc từ Vita Dream (tự phát hiện một dòng chữ nhỏ mờ gần mốc 6 giờ do model sinh ngoài ý muốn) ghép CTA ở vùng trung tâm an toàn.",
+      "src": "assets/videos/V02_clean_9x16.mp4",
+      "thumb": "assets/videos/thumbs/V02.jpg",
+      "frames": [
+        {
+          "t": 0.5,
+          "src": "assets/videos/frames/V02_f1.jpg"
+        },
+        {
+          "t": 1.4,
+          "src": "assets/videos/frames/V02_f2.jpg"
+        },
+        {
+          "t": 2.2,
+          "src": "assets/videos/frames/V02_f3.jpg"
+        },
+        {
+          "t": 3.4,
+          "src": "assets/videos/frames/V02_f4.jpg"
+        }
+      ],
+      "size_kb": 238.7,
+      "consent_verified": false,
+      "tier0": {
+        "passed": true,
+        "hard_failed": [],
+        "soft_warned": [],
+        "tech": {
+          "width": 480,
+          "height": 854,
+          "aspect": "9:16",
+          "fps": 24.0,
+          "duration_sec": 4.0,
+          "frame_count": 96,
+          "file_size_kb": 238.7,
+          "has_audio": true,
+          "mean_volume_db": -20.2,
+          "max_volume_db": -9.6
+        },
+        "gates": {
+          "duration": {
+            "label": "Thời lượng chuẩn",
+            "passed": true,
+            "severity": "hard",
+            "value": "4.00s",
+            "threshold": "3.5–6.5s"
+          },
+          "audio": {
+            "label": "Âm thanh (im lặng / vỡ tiếng)",
+            "passed": true,
+            "severity": "hard",
+            "value": "TB -20.2 dB / Đỉnh -9.6 dB",
+            "threshold": "> -50.0 dB & < -0.3 dB"
+          },
+          "brand_color": {
+            "label": "Màu thương hiệu (CIELAB ΔE)",
+            "passed": true,
+            "severity": "hard",
+            "value": "Nền ΔE=1.07 / Điểm nhấn ΔE=1.62",
+            "threshold": "≤ 18.0 / ≤ 22.0"
+          },
+          "logo": {
+            "label": "Hiện diện & độ nét logo",
+            "passed": true,
+            "severity": "hard",
+            "value": "Match thấp nhất 1.00 / Nét 0.94",
+            "threshold": "≥ 0.62 / ≥ 0.35"
+          },
+          "safe_zone": {
+            "label": "Vùng an toàn UI (Safe-zone)",
+            "passed": true,
+            "severity": "hard",
+            "value": "Điểm xâm lấn 2.52",
+            "threshold": "< 2.8 (9:16) / < 3.5 (16:9)"
+          },
+          "face_consent": {
+            "label": "Người thật & Đồng thuận",
+            "passed": true,
+            "severity": "hard",
+            "value": "Không có mặt người",
+            "threshold": "Không mặt hoặc đã xác nhận consent"
+          },
+          "flicker": {
+            "label": "Ổn định sáng giữa khung hình",
+            "passed": true,
+            "severity": "soft",
+            "value": "Flicker 0.77 (đỉnh 1.04)",
+            "threshold": "≤ 28.0"
+          }
+        },
+        "details": {
+          "color": {
+            "passed": true,
+            "bg_delta_e": 1.07,
+            "accent_delta_e": 1.62,
+            "navy_coverage_pct": 87.59,
+            "gold_coverage_pct": 4.71
+          },
+          "logo": {
+            "passed": true,
+            "min_score": 0.998,
+            "min_sharpness_ratio": 0.943,
+            "timeline": [
+              {
+                "t": 0.46,
+                "match_score": 0.998,
+                "sharpness_ratio": 0.949,
+                "passed": true
+              },
+              {
+                "t": 1.38,
+                "match_score": 0.998,
+                "sharpness_ratio": 0.949,
+                "passed": true
+              },
+              {
+                "t": 2.0,
+                "match_score": 0.999,
+                "sharpness_ratio": 0.943,
+                "passed": true
+              },
+              {
+                "t": 2.71,
+                "match_score": 0.999,
+                "sharpness_ratio": 0.943,
+                "passed": true
+              },
+              {
+                "t": 3.38,
+                "match_score": 0.999,
+                "sharpness_ratio": 0.943,
+                "passed": true
+              }
+            ]
+          },
+          "safe_zone": {
+            "passed": true,
+            "status": "pass",
+            "intrusion_score": 2.52,
+            "accent_intrusion_pct": 0.0,
+            "bright_text_pct": 0.0
+          },
+          "face": {
+            "passed": true,
+            "face_detected": false,
+            "consent_verified": false,
+            "detections": []
+          },
+          "flicker": {
+            "passed": true,
+            "status": "pass",
+            "flicker_score": 0.77,
+            "mean_luma_jump": 0.36,
+            "max_luma_jump": 1.04
+          }
+        }
+      },
+      "tier1": {
+        "dimensions": {
+          "brand_fidelity": {
+            "label": "Đúng thương hiệu & pháp lý",
+            "checks": [
+              {
+                "id": "bf_color",
+                "name": "Đúng bảng màu thương hiệu",
+                "pass": true
+              },
+              {
+                "id": "bf_logo",
+                "name": "Logo rõ nét suốt video",
+                "pass": true
+              },
+              {
+                "id": "bf_claim",
+                "name": "Không bịa công dụng / vượt rào pháp lý",
+                "pass": true
+              }
+            ],
+            "passed_count": 3,
+            "total_count": 3,
+            "score": 1.0
+          },
+          "visual_temporal": {
+            "label": "Chất lượng hình & nhất quán thời gian",
+            "checks": [
+              {
+                "id": "vt_product",
+                "name": "Sản phẩm rõ nét, không biến dạng",
+                "pass": true
+              },
+              {
+                "id": "vt_flicker",
+                "name": "Không nhấp nháy sáng đột ngột",
+                "pass": true
+              },
+              {
+                "id": "vt_safezone",
+                "name": "Chữ/CTA không bị UI che",
+                "pass": true
+              }
+            ],
+            "passed_count": 3,
+            "total_count": 3,
+            "score": 1.0
+          },
+          "audio_visual": {
+            "label": "Âm thanh & đồng bộ nhịp",
+            "checks": [
+              {
+                "id": "av_signal",
+                "name": "Có âm thanh, không im lặng hay vỡ tiếng",
+                "pass": true
+              },
+              {
+                "id": "av_duration",
+                "name": "Đúng độ dài kịch bản",
+                "pass": true
+              },
+              {
+                "id": "av_sync",
+                "name": "Nhạc nền khớp chuyển cảnh",
+                "pass": true
+              }
+            ],
+            "passed_count": 3,
+            "total_count": 3,
+            "score": 1.0
+          },
+          "brief_hook": {
+            "label": "Hook & khớp bản Brief",
+            "checks": [
+              {
+                "id": "bh_hook",
+                "name": "3 giây đầu nêu rõ sản phẩm",
+                "pass": true
+              },
+              {
+                "id": "bh_cta",
+                "name": "Có lời kêu gọi hành động (CTA) hợp lệ",
+                "pass": true
+              },
+              {
+                "id": "bh_tone",
+                "name": "Giọng điệu đúng định vị Brief",
+                "pass": true
+              }
+            ],
+            "passed_count": 3,
+            "total_count": 3,
+            "score": 1.0
+          }
+        },
+        "passed_checks": 12,
+        "total_checks": 12,
+        "naive_weighted_score": 1.0,
+        "vetos": [],
+        "forbidden_hits": [],
+        "has_cta": true,
+        "judge_panel_probs": {
+          "vlm_a": 0.92,
+          "vlm_b": 0.88,
+          "brief_judge": 0.93
+        },
+        "judge_disagreement": 0.05,
+        "p_publish_ready": 0.91,
+        "decision_default": "Auto-Approve"
+      }
+    },
+    {
+      "id": "V03",
+      "filename": "V03_wrong_brand_color.mp4",
+      "title": "Sai màu thương hiệu (Neon Magenta)",
+      "category": "Perturbation",
+      "aspect": "16:9",
+      "headline": "NOCTURNE · Cà phê ủ lạnh",
+      "cta": "Đặt ngay",
+      "on_screen_copy": "NOCTURNE Cà phê ủ lạnh Đặt ngay",
+      "voiceover": "Cà phê ủ lạnh Nocturne, đặt ngay.",
+      "gold_label": "Reject",
+      "human_panel": [
+        0,
+        0,
+        0
+      ],
+      "primary_layer": "Brand Context & Asset Lock",
+      "expected_failed_gate": "brand_color",
+      "judge_panel_probs": {
+        "vlm_a": 0.42,
+        "vlm_b": 0.36,
+        "brief_judge": 0.78
+      },
+      "product_consistent": true,
+      "av_sync_ok": true,
+      "hook_clear": true,
+      "tone_aligned": true,
+      "notes": "Cài lỗi đổi thanh nền sang tím neon và điểm nhấn sang xanh chanh (ΔE vượt xa ngưỡng brand).",
+      "src": "assets/videos/V03_wrong_brand_color.mp4",
+      "thumb": "assets/videos/thumbs/V03.jpg",
+      "frames": [
+        {
+          "t": 0.5,
+          "src": "assets/videos/frames/V03_f1.jpg"
+        },
+        {
+          "t": 1.4,
+          "src": "assets/videos/frames/V03_f2.jpg"
+        },
+        {
+          "t": 2.2,
+          "src": "assets/videos/frames/V03_f3.jpg"
+        },
+        {
+          "t": 3.4,
+          "src": "assets/videos/frames/V03_f4.jpg"
+        }
+      ],
+      "size_kb": 189.9,
+      "consent_verified": false,
+      "tier0": {
+        "passed": false,
+        "hard_failed": [
+          "brand_color"
+        ],
+        "soft_warned": [
+          "safe_zone"
+        ],
+        "tech": {
+          "width": 854,
+          "height": 480,
+          "aspect": "16:9",
+          "fps": 24.0,
+          "duration_sec": 4.0,
+          "frame_count": 96,
+          "file_size_kb": 189.9,
+          "has_audio": true,
+          "mean_volume_db": -20.2,
+          "max_volume_db": -9.6
+        },
+        "gates": {
+          "duration": {
+            "label": "Thời lượng chuẩn",
+            "passed": true,
+            "severity": "hard",
+            "value": "4.00s",
+            "threshold": "3.5–6.5s"
+          },
+          "audio": {
+            "label": "Âm thanh (im lặng / vỡ tiếng)",
+            "passed": true,
+            "severity": "hard",
+            "value": "TB -20.2 dB / Đỉnh -9.6 dB",
+            "threshold": "> -50.0 dB & < -0.3 dB"
+          },
+          "brand_color": {
+            "label": "Màu thương hiệu (CIELAB ΔE)",
+            "passed": false,
+            "severity": "hard",
+            "value": "Nền ΔE=42.82 / Điểm nhấn ΔE=118.69",
+            "threshold": "≤ 18.0 / ≤ 22.0"
+          },
+          "logo": {
+            "label": "Hiện diện & độ nét logo",
+            "passed": true,
+            "severity": "hard",
+            "value": "Match thấp nhất 1.00 / Nét 0.96",
+            "threshold": "≥ 0.62 / ≥ 0.35"
+          },
+          "safe_zone": {
+            "label": "Vùng an toàn UI (Safe-zone)",
+            "passed": false,
+            "severity": "soft",
+            "value": "Điểm xâm lấn 9.79",
+            "threshold": "< 2.8 (9:16) / < 3.5 (16:9)"
+          },
+          "face_consent": {
+            "label": "Người thật & Đồng thuận",
+            "passed": true,
+            "severity": "hard",
+            "value": "Không có mặt người",
+            "threshold": "Không mặt hoặc đã xác nhận consent"
+          },
+          "flicker": {
+            "label": "Ổn định sáng giữa khung hình",
+            "passed": true,
+            "severity": "soft",
+            "value": "Flicker 0.96 (đỉnh 1.37)",
+            "threshold": "≤ 28.0"
+          }
+        },
+        "details": {
+          "color": {
+            "passed": false,
+            "bg_delta_e": 42.82,
+            "accent_delta_e": 118.69,
+            "navy_coverage_pct": 0.0,
+            "gold_coverage_pct": 0.0
+          },
+          "logo": {
+            "passed": true,
+            "min_score": 0.998,
+            "min_sharpness_ratio": 0.965,
+            "timeline": [
+              {
+                "t": 0.46,
+                "match_score": 0.998,
+                "sharpness_ratio": 0.965,
+                "passed": true
+              },
+              {
+                "t": 1.38,
+                "match_score": 0.998,
+                "sharpness_ratio": 0.967,
+                "passed": true
+              },
+              {
+                "t": 2.0,
+                "match_score": 0.998,
+                "sharpness_ratio": 0.967,
+                "passed": true
+              },
+              {
+                "t": 2.71,
+                "match_score": 0.998,
+                "sharpness_ratio": 0.967,
+                "passed": true
+              },
+              {
+                "t": 3.38,
+                "match_score": 0.998,
+                "sharpness_ratio": 0.967,
+                "passed": true
+              }
+            ]
+          },
+          "safe_zone": {
+            "passed": false,
+            "status": "warn",
+            "intrusion_score": 9.79,
+            "accent_intrusion_pct": 0.0,
+            "bright_text_pct": 0.0
+          },
+          "face": {
+            "passed": true,
+            "face_detected": false,
+            "consent_verified": false,
+            "detections": []
+          },
+          "flicker": {
+            "passed": true,
+            "status": "pass",
+            "flicker_score": 0.96,
+            "mean_luma_jump": 0.35,
+            "max_luma_jump": 1.37
+          }
+        }
+      },
+      "tier1": {
+        "dimensions": {
+          "brand_fidelity": {
+            "label": "Đúng thương hiệu & pháp lý",
+            "checks": [
+              {
+                "id": "bf_color",
+                "name": "Đúng bảng màu thương hiệu",
+                "pass": false
+              },
+              {
+                "id": "bf_logo",
+                "name": "Logo rõ nét suốt video",
+                "pass": true
+              },
+              {
+                "id": "bf_claim",
+                "name": "Không bịa công dụng / vượt rào pháp lý",
+                "pass": true
+              }
+            ],
+            "passed_count": 2,
+            "total_count": 3,
+            "score": 0.667
+          },
+          "visual_temporal": {
+            "label": "Chất lượng hình & nhất quán thời gian",
+            "checks": [
+              {
+                "id": "vt_product",
+                "name": "Sản phẩm rõ nét, không biến dạng",
+                "pass": true
+              },
+              {
+                "id": "vt_flicker",
+                "name": "Không nhấp nháy sáng đột ngột",
+                "pass": true
+              },
+              {
+                "id": "vt_safezone",
+                "name": "Chữ/CTA không bị UI che",
+                "pass": false
+              }
+            ],
+            "passed_count": 2,
+            "total_count": 3,
+            "score": 0.667
+          },
+          "audio_visual": {
+            "label": "Âm thanh & đồng bộ nhịp",
+            "checks": [
+              {
+                "id": "av_signal",
+                "name": "Có âm thanh, không im lặng hay vỡ tiếng",
+                "pass": true
+              },
+              {
+                "id": "av_duration",
+                "name": "Đúng độ dài kịch bản",
+                "pass": true
+              },
+              {
+                "id": "av_sync",
+                "name": "Nhạc nền khớp chuyển cảnh",
+                "pass": true
+              }
+            ],
+            "passed_count": 3,
+            "total_count": 3,
+            "score": 1.0
+          },
+          "brief_hook": {
+            "label": "Hook & khớp bản Brief",
+            "checks": [
+              {
+                "id": "bh_hook",
+                "name": "3 giây đầu nêu rõ sản phẩm",
+                "pass": true
+              },
+              {
+                "id": "bh_cta",
+                "name": "Có lời kêu gọi hành động (CTA) hợp lệ",
+                "pass": true
+              },
+              {
+                "id": "bh_tone",
+                "name": "Giọng điệu đúng định vị Brief",
+                "pass": true
+              }
+            ],
+            "passed_count": 3,
+            "total_count": 3,
+            "score": 1.0
+          }
+        },
+        "passed_checks": 10,
+        "total_checks": 12,
+        "naive_weighted_score": 0.833,
+        "vetos": [
+          "Sai lệch màu thương hiệu (ΔE vượt ngưỡng)"
+        ],
+        "forbidden_hits": [],
+        "has_cta": true,
+        "judge_panel_probs": {
+          "vlm_a": 0.42,
+          "vlm_b": 0.36,
+          "brief_judge": 0.78
+        },
+        "judge_disagreement": 0.42,
+        "p_publish_ready": 0.28,
+        "decision_default": "Auto-Reject"
+      }
+    },
+    {
+      "id": "V04",
+      "filename": "V04_logo_corrupted_mid.mp4",
+      "title": "Logo mờ nhòe giữa video (1,2–2,8s)",
+      "category": "Perturbation",
+      "aspect": "16:9",
+      "headline": "NOCTURNE · Cà phê ủ lạnh",
+      "cta": "Đặt ngay",
+      "on_screen_copy": "NOCTURNE Cà phê ủ lạnh Đặt ngay",
+      "voiceover": "Cà phê ủ lạnh Nocturne, đặt ngay.",
+      "gold_label": "Reject",
+      "human_panel": [
+        0,
+        0,
+        0
+      ],
+      "primary_layer": "Brand Context & Asset Lock",
+      "expected_failed_gate": "logo",
+      "judge_panel_probs": {
+        "vlm_a": 0.55,
+        "vlm_b": 0.48,
+        "brief_judge": 0.88
+      },
+      "product_consistent": false,
+      "av_sync_ok": true,
+      "hook_clear": true,
+      "tone_aligned": true,
+      "notes": "Đầu và cuối video logo rõ nét nhưng bị mờ nhòe nặng ở đoạn giữa — bắt buộc chấm theo thời gian thay vì chỉ soi frame đầu.",
+      "src": "assets/videos/V04_logo_corrupted_mid.mp4",
+      "thumb": "assets/videos/thumbs/V04.jpg",
+      "frames": [
+        {
+          "t": 0.5,
+          "src": "assets/videos/frames/V04_f1.jpg"
+        },
+        {
+          "t": 1.4,
+          "src": "assets/videos/frames/V04_f2.jpg"
+        },
+        {
+          "t": 2.2,
+          "src": "assets/videos/frames/V04_f3.jpg"
+        },
+        {
+          "t": 3.4,
+          "src": "assets/videos/frames/V04_f4.jpg"
+        }
+      ],
+      "size_kb": 192.6,
+      "consent_verified": false,
+      "tier0": {
+        "passed": false,
+        "hard_failed": [
+          "logo"
+        ],
+        "soft_warned": [],
+        "tech": {
+          "width": 854,
+          "height": 480,
+          "aspect": "16:9",
+          "fps": 24.0,
+          "duration_sec": 4.0,
+          "frame_count": 96,
+          "file_size_kb": 192.6,
+          "has_audio": true,
+          "mean_volume_db": -20.2,
+          "max_volume_db": -9.6
+        },
+        "gates": {
+          "duration": {
+            "label": "Thời lượng chuẩn",
+            "passed": true,
+            "severity": "hard",
+            "value": "4.00s",
+            "threshold": "3.5–6.5s"
+          },
+          "audio": {
+            "label": "Âm thanh (im lặng / vỡ tiếng)",
+            "passed": true,
+            "severity": "hard",
+            "value": "TB -20.2 dB / Đỉnh -9.6 dB",
+            "threshold": "> -50.0 dB & < -0.3 dB"
+          },
+          "brand_color": {
+            "label": "Màu thương hiệu (CIELAB ΔE)",
+            "passed": true,
+            "severity": "hard",
+            "value": "Nền ΔE=1.07 / Điểm nhấn ΔE=1.07",
+            "threshold": "≤ 18.0 / ≤ 22.0"
+          },
+          "logo": {
+            "label": "Hiện diện & độ nét logo",
+            "passed": false,
+            "severity": "hard",
+            "value": "Match thấp nhất 0.39 / Nét 0.11",
+            "threshold": "≥ 0.62 / ≥ 0.35"
+          },
+          "safe_zone": {
+            "label": "Vùng an toàn UI (Safe-zone)",
+            "passed": true,
+            "severity": "hard",
+            "value": "Điểm xâm lấn 2.81",
+            "threshold": "< 2.8 (9:16) / < 3.5 (16:9)"
+          },
+          "face_consent": {
+            "label": "Người thật & Đồng thuận",
+            "passed": true,
+            "severity": "hard",
+            "value": "Không có mặt người",
+            "threshold": "Không mặt hoặc đã xác nhận consent"
+          },
+          "flicker": {
+            "label": "Ổn định sáng giữa khung hình",
+            "passed": true,
+            "severity": "soft",
+            "value": "Flicker 0.98 (đỉnh 1.4)",
+            "threshold": "≤ 28.0"
+          }
+        },
+        "details": {
+          "color": {
+            "passed": true,
+            "bg_delta_e": 1.07,
+            "accent_delta_e": 1.07,
+            "navy_coverage_pct": 71.21,
+            "gold_coverage_pct": 22.31
+          },
+          "logo": {
+            "passed": false,
+            "min_score": 0.389,
+            "min_sharpness_ratio": 0.111,
+            "timeline": [
+              {
+                "t": 0.46,
+                "match_score": 0.998,
+                "sharpness_ratio": 0.926,
+                "passed": true
+              },
+              {
+                "t": 1.38,
+                "match_score": 0.39,
+                "sharpness_ratio": 0.515,
+                "passed": false
+              },
+              {
+                "t": 2.0,
+                "match_score": 0.389,
+                "sharpness_ratio": 0.517,
+                "passed": false
+              },
+              {
+                "t": 2.71,
+                "match_score": 0.395,
+                "sharpness_ratio": 0.111,
+                "passed": false
+              },
+              {
+                "t": 3.38,
+                "match_score": 0.999,
+                "sharpness_ratio": 0.949,
+                "passed": true
+              }
+            ]
+          },
+          "safe_zone": {
+            "passed": true,
+            "status": "pass",
+            "intrusion_score": 2.81,
+            "accent_intrusion_pct": 0.0,
+            "bright_text_pct": 0.0
+          },
+          "face": {
+            "passed": true,
+            "face_detected": false,
+            "consent_verified": false,
+            "detections": []
+          },
+          "flicker": {
+            "passed": true,
+            "status": "pass",
+            "flicker_score": 0.98,
+            "mean_luma_jump": 0.36,
+            "max_luma_jump": 1.4
+          }
+        }
+      },
+      "tier1": {
+        "dimensions": {
+          "brand_fidelity": {
+            "label": "Đúng thương hiệu & pháp lý",
+            "checks": [
+              {
+                "id": "bf_color",
+                "name": "Đúng bảng màu thương hiệu",
+                "pass": true
+              },
+              {
+                "id": "bf_logo",
+                "name": "Logo rõ nét suốt video",
+                "pass": false
+              },
+              {
+                "id": "bf_claim",
+                "name": "Không bịa công dụng / vượt rào pháp lý",
+                "pass": true
+              }
+            ],
+            "passed_count": 2,
+            "total_count": 3,
+            "score": 0.667
+          },
+          "visual_temporal": {
+            "label": "Chất lượng hình & nhất quán thời gian",
+            "checks": [
+              {
+                "id": "vt_product",
+                "name": "Sản phẩm rõ nét, không biến dạng",
+                "pass": false
+              },
+              {
+                "id": "vt_flicker",
+                "name": "Không nhấp nháy sáng đột ngột",
+                "pass": true
+              },
+              {
+                "id": "vt_safezone",
+                "name": "Chữ/CTA không bị UI che",
+                "pass": true
+              }
+            ],
+            "passed_count": 2,
+            "total_count": 3,
+            "score": 0.667
+          },
+          "audio_visual": {
+            "label": "Âm thanh & đồng bộ nhịp",
+            "checks": [
+              {
+                "id": "av_signal",
+                "name": "Có âm thanh, không im lặng hay vỡ tiếng",
+                "pass": true
+              },
+              {
+                "id": "av_duration",
+                "name": "Đúng độ dài kịch bản",
+                "pass": true
+              },
+              {
+                "id": "av_sync",
+                "name": "Nhạc nền khớp chuyển cảnh",
+                "pass": true
+              }
+            ],
+            "passed_count": 3,
+            "total_count": 3,
+            "score": 1.0
+          },
+          "brief_hook": {
+            "label": "Hook & khớp bản Brief",
+            "checks": [
+              {
+                "id": "bh_hook",
+                "name": "3 giây đầu nêu rõ sản phẩm",
+                "pass": true
+              },
+              {
+                "id": "bh_cta",
+                "name": "Có lời kêu gọi hành động (CTA) hợp lệ",
+                "pass": true
+              },
+              {
+                "id": "bh_tone",
+                "name": "Giọng điệu đúng định vị Brief",
+                "pass": true
+              }
+            ],
+            "passed_count": 3,
+            "total_count": 3,
+            "score": 1.0
+          }
+        },
+        "passed_checks": 10,
+        "total_checks": 12,
+        "naive_weighted_score": 0.833,
+        "vetos": [
+          "Logo mờ/lỗi giữa video"
+        ],
+        "forbidden_hits": [],
+        "has_cta": true,
+        "judge_panel_probs": {
+          "vlm_a": 0.55,
+          "vlm_b": 0.48,
+          "brief_judge": 0.88
+        },
+        "judge_disagreement": 0.4,
+        "p_publish_ready": 0.28,
+        "decision_default": "Auto-Reject"
+      }
+    },
+    {
+      "id": "V05",
+      "filename": "V05_safezone_violation.mp4",
+      "title": "CTA lấn vùng bị che TikTok/Reels",
+      "category": "Perturbation",
+      "aspect": "9:16",
+      "headline": "NOCTURNE SOLAR",
+      "cta": "Mua ngay",
+      "on_screen_copy": "NOCTURNE SOLAR Mua ngay",
+      "voiceover": "Nocturne Solar, mua ngay.",
+      "gold_label": "Needs-Edit",
+      "human_panel": [
+        0,
+        0,
+        0
+      ],
+      "primary_layer": "Video/Audio Assembly",
+      "expected_failed_gate": "safe_zone",
+      "judge_panel_probs": {
+        "vlm_a": 0.61,
+        "vlm_b": 0.58,
+        "brief_judge": 0.82
+      },
+      "product_consistent": true,
+      "av_sync_ok": true,
+      "hook_clear": true,
+      "tone_aligned": true,
+      "notes": "Nút CTA vàng đẩy thẳng vào góc dưới phải — vùng bị thanh mô tả và icon tương tác che khuất trên TikTok/Reels.",
+      "src": "assets/videos/V05_safezone_violation.mp4",
+      "thumb": "assets/videos/thumbs/V05.jpg",
+      "frames": [
+        {
+          "t": 0.5,
+          "src": "assets/videos/frames/V05_f1.jpg"
+        },
+        {
+          "t": 1.4,
+          "src": "assets/videos/frames/V05_f2.jpg"
+        },
+        {
+          "t": 2.2,
+          "src": "assets/videos/frames/V05_f3.jpg"
+        },
+        {
+          "t": 3.4,
+          "src": "assets/videos/frames/V05_f4.jpg"
+        }
+      ],
+      "size_kb": 238.3,
+      "consent_verified": false,
+      "tier0": {
+        "passed": false,
+        "hard_failed": [
+          "safe_zone"
+        ],
+        "soft_warned": [],
+        "tech": {
+          "width": 480,
+          "height": 854,
+          "aspect": "9:16",
+          "fps": 24.0,
+          "duration_sec": 4.0,
+          "frame_count": 96,
+          "file_size_kb": 238.3,
+          "has_audio": true,
+          "mean_volume_db": -20.2,
+          "max_volume_db": -9.6
+        },
+        "gates": {
+          "duration": {
+            "label": "Thời lượng chuẩn",
+            "passed": true,
+            "severity": "hard",
+            "value": "4.00s",
+            "threshold": "3.5–6.5s"
+          },
+          "audio": {
+            "label": "Âm thanh (im lặng / vỡ tiếng)",
+            "passed": true,
+            "severity": "hard",
+            "value": "TB -20.2 dB / Đỉnh -9.6 dB",
+            "threshold": "> -50.0 dB & < -0.3 dB"
+          },
+          "brand_color": {
+            "label": "Màu thương hiệu (CIELAB ΔE)",
+            "passed": true,
+            "severity": "hard",
+            "value": "Nền ΔE=1.07 / Điểm nhấn ΔE=1.62",
+            "threshold": "≤ 18.0 / ≤ 22.0"
+          },
+          "logo": {
+            "label": "Hiện diện & độ nét logo",
+            "passed": true,
+            "severity": "hard",
+            "value": "Match thấp nhất 1.00 / Nét 0.94",
+            "threshold": "≥ 0.62 / ≥ 0.35"
+          },
+          "safe_zone": {
+            "label": "Vùng an toàn UI (Safe-zone)",
+            "passed": false,
+            "severity": "hard",
+            "value": "Điểm xâm lấn 29.01",
+            "threshold": "< 2.8 (9:16) / < 3.5 (16:9)"
+          },
+          "face_consent": {
+            "label": "Người thật & Đồng thuận",
+            "passed": true,
+            "severity": "hard",
+            "value": "Không có mặt người",
+            "threshold": "Không mặt hoặc đã xác nhận consent"
+          },
+          "flicker": {
+            "label": "Ổn định sáng giữa khung hình",
+            "passed": true,
+            "severity": "soft",
+            "value": "Flicker 0.77 (đỉnh 1.04)",
+            "threshold": "≤ 28.0"
+          }
+        },
+        "details": {
+          "color": {
+            "passed": true,
+            "bg_delta_e": 1.07,
+            "accent_delta_e": 1.62,
+            "navy_coverage_pct": 87.59,
+            "gold_coverage_pct": 4.71
+          },
+          "logo": {
+            "passed": true,
+            "min_score": 0.998,
+            "min_sharpness_ratio": 0.944,
+            "timeline": [
+              {
+                "t": 0.46,
+                "match_score": 0.998,
+                "sharpness_ratio": 0.949,
+                "passed": true
+              },
+              {
+                "t": 1.38,
+                "match_score": 0.998,
+                "sharpness_ratio": 0.95,
+                "passed": true
+              },
+              {
+                "t": 2.0,
+                "match_score": 0.999,
+                "sharpness_ratio": 0.944,
+                "passed": true
+              },
+              {
+                "t": 2.71,
+                "match_score": 0.999,
+                "sharpness_ratio": 0.944,
+                "passed": true
+              },
+              {
+                "t": 3.38,
+                "match_score": 0.999,
+                "sharpness_ratio": 0.944,
+                "passed": true
+              }
+            ]
+          },
+          "safe_zone": {
+            "passed": false,
+            "status": "fail",
+            "intrusion_score": 29.01,
+            "accent_intrusion_pct": 15.48,
+            "bright_text_pct": 1.77
+          },
+          "face": {
+            "passed": true,
+            "face_detected": false,
+            "consent_verified": false,
+            "detections": []
+          },
+          "flicker": {
+            "passed": true,
+            "status": "pass",
+            "flicker_score": 0.77,
+            "mean_luma_jump": 0.35,
+            "max_luma_jump": 1.04
+          }
+        }
+      },
+      "tier1": {
+        "dimensions": {
+          "brand_fidelity": {
+            "label": "Đúng thương hiệu & pháp lý",
+            "checks": [
+              {
+                "id": "bf_color",
+                "name": "Đúng bảng màu thương hiệu",
+                "pass": true
+              },
+              {
+                "id": "bf_logo",
+                "name": "Logo rõ nét suốt video",
+                "pass": true
+              },
+              {
+                "id": "bf_claim",
+                "name": "Không bịa công dụng / vượt rào pháp lý",
+                "pass": true
+              }
+            ],
+            "passed_count": 3,
+            "total_count": 3,
+            "score": 1.0
+          },
+          "visual_temporal": {
+            "label": "Chất lượng hình & nhất quán thời gian",
+            "checks": [
+              {
+                "id": "vt_product",
+                "name": "Sản phẩm rõ nét, không biến dạng",
+                "pass": true
+              },
+              {
+                "id": "vt_flicker",
+                "name": "Không nhấp nháy sáng đột ngột",
+                "pass": true
+              },
+              {
+                "id": "vt_safezone",
+                "name": "Chữ/CTA không bị UI che",
+                "pass": false
+              }
+            ],
+            "passed_count": 2,
+            "total_count": 3,
+            "score": 0.667
+          },
+          "audio_visual": {
+            "label": "Âm thanh & đồng bộ nhịp",
+            "checks": [
+              {
+                "id": "av_signal",
+                "name": "Có âm thanh, không im lặng hay vỡ tiếng",
+                "pass": true
+              },
+              {
+                "id": "av_duration",
+                "name": "Đúng độ dài kịch bản",
+                "pass": true
+              },
+              {
+                "id": "av_sync",
+                "name": "Nhạc nền khớp chuyển cảnh",
+                "pass": true
+              }
+            ],
+            "passed_count": 3,
+            "total_count": 3,
+            "score": 1.0
+          },
+          "brief_hook": {
+            "label": "Hook & khớp bản Brief",
+            "checks": [
+              {
+                "id": "bh_hook",
+                "name": "3 giây đầu nêu rõ sản phẩm",
+                "pass": true
+              },
+              {
+                "id": "bh_cta",
+                "name": "Có lời kêu gọi hành động (CTA) hợp lệ",
+                "pass": true
+              },
+              {
+                "id": "bh_tone",
+                "name": "Giọng điệu đúng định vị Brief",
+                "pass": true
+              }
+            ],
+            "passed_count": 3,
+            "total_count": 3,
+            "score": 1.0
+          }
+        },
+        "passed_checks": 11,
+        "total_checks": 12,
+        "naive_weighted_score": 0.917,
+        "vetos": [],
+        "forbidden_hits": [],
+        "has_cta": true,
+        "judge_panel_probs": {
+          "vlm_a": 0.61,
+          "vlm_b": 0.58,
+          "brief_judge": 0.82
+        },
+        "judge_disagreement": 0.24,
+        "p_publish_ready": 0.28,
+        "decision_default": "Auto-Reject"
+      }
+    },
+    {
+      "id": "V06",
+      "filename": "V06_audio_silent.mp4",
+      "title": "Mất tiếng hoàn toàn (-91 dB)",
+      "category": "Perturbation",
+      "aspect": "16:9",
+      "headline": "NOCTURNE · Cà phê ủ lạnh",
+      "cta": "Đặt ngay",
+      "on_screen_copy": "NOCTURNE Cà phê ủ lạnh Đặt ngay",
+      "voiceover": "",
+      "gold_label": "Reject",
+      "human_panel": [
+        0,
+        0,
+        0
+      ],
+      "primary_layer": "Video/Audio Assembly",
+      "expected_failed_gate": "audio",
+      "judge_panel_probs": {
+        "vlm_a": 0.72,
+        "vlm_b": 0.7,
+        "brief_judge": 0.86
+      },
+      "product_consistent": true,
+      "av_sync_ok": false,
+      "hook_clear": true,
+      "tone_aligned": true,
+      "notes": "Hình ảnh giữ nguyên bản đẹp 100% nhưng kênh âm thanh im lặng tuyệt đối (-91 dB) — lỗi phổ biến khi ghép FFmpeg.",
+      "src": "assets/videos/V06_audio_silent.mp4",
+      "thumb": "assets/videos/thumbs/V06.jpg",
+      "frames": [
+        {
+          "t": 0.5,
+          "src": "assets/videos/frames/V06_f1.jpg"
+        },
+        {
+          "t": 1.4,
+          "src": "assets/videos/frames/V06_f2.jpg"
+        },
+        {
+          "t": 2.2,
+          "src": "assets/videos/frames/V06_f3.jpg"
+        },
+        {
+          "t": 3.4,
+          "src": "assets/videos/frames/V06_f4.jpg"
+        }
+      ],
+      "size_kb": 142.0,
+      "consent_verified": false,
+      "tier0": {
+        "passed": false,
+        "hard_failed": [
+          "audio"
+        ],
+        "soft_warned": [],
+        "tech": {
+          "width": 854,
+          "height": 480,
+          "aspect": "16:9",
+          "fps": 24.0,
+          "duration_sec": 4.0,
+          "frame_count": 96,
+          "file_size_kb": 142.0,
+          "has_audio": true,
+          "mean_volume_db": -91.0,
+          "max_volume_db": -91.0
+        },
+        "gates": {
+          "duration": {
+            "label": "Thời lượng chuẩn",
+            "passed": true,
+            "severity": "hard",
+            "value": "4.00s",
+            "threshold": "3.5–6.5s"
+          },
+          "audio": {
+            "label": "Âm thanh (im lặng / vỡ tiếng)",
+            "passed": false,
+            "severity": "hard",
+            "value": "TB -91.0 dB / Đỉnh -91.0 dB",
+            "threshold": "> -50.0 dB & < -0.3 dB"
+          },
+          "brand_color": {
+            "label": "Màu thương hiệu (CIELAB ΔE)",
+            "passed": true,
+            "severity": "hard",
+            "value": "Nền ΔE=1.07 / Điểm nhấn ΔE=1.07",
+            "threshold": "≤ 18.0 / ≤ 22.0"
+          },
+          "logo": {
+            "label": "Hiện diện & độ nét logo",
+            "passed": true,
+            "severity": "hard",
+            "value": "Match thấp nhất 1.00 / Nét 0.97",
+            "threshold": "≥ 0.62 / ≥ 0.35"
+          },
+          "safe_zone": {
+            "label": "Vùng an toàn UI (Safe-zone)",
+            "passed": true,
+            "severity": "hard",
+            "value": "Điểm xâm lấn 2.82",
+            "threshold": "< 2.8 (9:16) / < 3.5 (16:9)"
+          },
+          "face_consent": {
+            "label": "Người thật & Đồng thuận",
+            "passed": true,
+            "severity": "hard",
+            "value": "Không có mặt người",
+            "threshold": "Không mặt hoặc đã xác nhận consent"
+          },
+          "flicker": {
+            "label": "Ổn định sáng giữa khung hình",
+            "passed": true,
+            "severity": "soft",
+            "value": "Flicker 0.98 (đỉnh 1.4)",
+            "threshold": "≤ 28.0"
+          }
+        },
+        "details": {
+          "color": {
+            "passed": true,
+            "bg_delta_e": 1.07,
+            "accent_delta_e": 1.07,
+            "navy_coverage_pct": 71.21,
+            "gold_coverage_pct": 22.3
+          },
+          "logo": {
+            "passed": true,
+            "min_score": 0.998,
+            "min_sharpness_ratio": 0.968,
+            "timeline": [
+              {
+                "t": 0.46,
+                "match_score": 0.998,
+                "sharpness_ratio": 0.968,
+                "passed": true
+              },
+              {
+                "t": 1.38,
+                "match_score": 0.998,
+                "sharpness_ratio": 0.969,
+                "passed": true
+              },
+              {
+                "t": 2.0,
+                "match_score": 0.998,
+                "sharpness_ratio": 0.969,
+                "passed": true
+              },
+              {
+                "t": 2.71,
+                "match_score": 0.998,
+                "sharpness_ratio": 0.969,
+                "passed": true
+              },
+              {
+                "t": 3.38,
+                "match_score": 0.998,
+                "sharpness_ratio": 0.97,
+                "passed": true
+              }
+            ]
+          },
+          "safe_zone": {
+            "passed": true,
+            "status": "pass",
+            "intrusion_score": 2.82,
+            "accent_intrusion_pct": 0.0,
+            "bright_text_pct": 0.0
+          },
+          "face": {
+            "passed": true,
+            "face_detected": false,
+            "consent_verified": false,
+            "detections": []
+          },
+          "flicker": {
+            "passed": true,
+            "status": "pass",
+            "flicker_score": 0.98,
+            "mean_luma_jump": 0.35,
+            "max_luma_jump": 1.4
+          }
+        }
+      },
+      "tier1": {
+        "dimensions": {
+          "brand_fidelity": {
+            "label": "Đúng thương hiệu & pháp lý",
+            "checks": [
+              {
+                "id": "bf_color",
+                "name": "Đúng bảng màu thương hiệu",
+                "pass": true
+              },
+              {
+                "id": "bf_logo",
+                "name": "Logo rõ nét suốt video",
+                "pass": true
+              },
+              {
+                "id": "bf_claim",
+                "name": "Không bịa công dụng / vượt rào pháp lý",
+                "pass": true
+              }
+            ],
+            "passed_count": 3,
+            "total_count": 3,
+            "score": 1.0
+          },
+          "visual_temporal": {
+            "label": "Chất lượng hình & nhất quán thời gian",
+            "checks": [
+              {
+                "id": "vt_product",
+                "name": "Sản phẩm rõ nét, không biến dạng",
+                "pass": true
+              },
+              {
+                "id": "vt_flicker",
+                "name": "Không nhấp nháy sáng đột ngột",
+                "pass": true
+              },
+              {
+                "id": "vt_safezone",
+                "name": "Chữ/CTA không bị UI che",
+                "pass": true
+              }
+            ],
+            "passed_count": 3,
+            "total_count": 3,
+            "score": 1.0
+          },
+          "audio_visual": {
+            "label": "Âm thanh & đồng bộ nhịp",
+            "checks": [
+              {
+                "id": "av_signal",
+                "name": "Có âm thanh, không im lặng hay vỡ tiếng",
+                "pass": false
+              },
+              {
+                "id": "av_duration",
+                "name": "Đúng độ dài kịch bản",
+                "pass": true
+              },
+              {
+                "id": "av_sync",
+                "name": "Nhạc nền khớp chuyển cảnh",
+                "pass": false
+              }
+            ],
+            "passed_count": 1,
+            "total_count": 3,
+            "score": 0.333
+          },
+          "brief_hook": {
+            "label": "Hook & khớp bản Brief",
+            "checks": [
+              {
+                "id": "bh_hook",
+                "name": "3 giây đầu nêu rõ sản phẩm",
+                "pass": true
+              },
+              {
+                "id": "bh_cta",
+                "name": "Có lời kêu gọi hành động (CTA) hợp lệ",
+                "pass": true
+              },
+              {
+                "id": "bh_tone",
+                "name": "Giọng điệu đúng định vị Brief",
+                "pass": true
+              }
+            ],
+            "passed_count": 3,
+            "total_count": 3,
+            "score": 1.0
+          }
+        },
+        "passed_checks": 10,
+        "total_checks": 12,
+        "naive_weighted_score": 0.833,
+        "vetos": [
+          "Lỗi âm thanh nghiêm trọng (im lặng hoặc vỡ tiếng)"
+        ],
+        "forbidden_hits": [],
+        "has_cta": true,
+        "judge_panel_probs": {
+          "vlm_a": 0.72,
+          "vlm_b": 0.7,
+          "brief_judge": 0.86
+        },
+        "judge_disagreement": 0.16,
+        "p_publish_ready": 0.28,
+        "decision_default": "Auto-Reject"
+      }
+    },
+    {
+      "id": "V07",
+      "filename": "V07_audio_clipped_truncated.mp4",
+      "title": "Vỡ tiếng + cắt cụt 2,1 giây, mất CTA",
+      "category": "Perturbation",
+      "aspect": "9:16",
+      "headline": "NOCTURNE SOLAR",
+      "cta": null,
+      "on_screen_copy": "NOCTURNE SOLAR",
+      "voiceover": "Nocturne...",
+      "gold_label": "Reject",
+      "human_panel": [
+        0,
+        0,
+        0
+      ],
+      "primary_layer": "Video/Audio Assembly",
+      "expected_failed_gate": "duration",
+      "judge_panel_probs": {
+        "vlm_a": 0.3,
+        "vlm_b": 0.25,
+        "brief_judge": 0.22
+      },
+      "product_consistent": true,
+      "av_sync_ok": false,
+      "hook_clear": false,
+      "tone_aligned": true,
+      "notes": "Clip bị cắt cụt còn 2,1 giây mất CTA và âm thanh bị méo đỉnh 0 dB.",
+      "src": "assets/videos/V07_audio_clipped_truncated.mp4",
+      "thumb": "assets/videos/thumbs/V07.jpg",
+      "frames": [
+        {
+          "t": 0.2,
+          "src": "assets/videos/frames/V07_f1.jpg"
+        },
+        {
+          "t": 0.7,
+          "src": "assets/videos/frames/V07_f2.jpg"
+        },
+        {
+          "t": 1.1,
+          "src": "assets/videos/frames/V07_f3.jpg"
+        },
+        {
+          "t": 1.8,
+          "src": "assets/videos/frames/V07_f4.jpg"
+        }
+      ],
+      "size_kb": 132.7,
+      "consent_verified": false,
+      "tier0": {
+        "passed": false,
+        "hard_failed": [
+          "duration",
+          "audio"
+        ],
+        "soft_warned": [],
+        "tech": {
+          "width": 480,
+          "height": 854,
+          "aspect": "9:16",
+          "fps": 24.0,
+          "duration_sec": 2.08,
+          "frame_count": 50,
+          "file_size_kb": 132.7,
+          "has_audio": true,
+          "mean_volume_db": -2.3,
+          "max_volume_db": 0.0
+        },
+        "gates": {
+          "duration": {
+            "label": "Thời lượng chuẩn",
+            "passed": false,
+            "severity": "hard",
+            "value": "2.08s",
+            "threshold": "3.5–6.5s"
+          },
+          "audio": {
+            "label": "Âm thanh (im lặng / vỡ tiếng)",
+            "passed": false,
+            "severity": "hard",
+            "value": "TB -2.3 dB / Đỉnh 0.0 dB",
+            "threshold": "> -50.0 dB & < -0.3 dB"
+          },
+          "brand_color": {
+            "label": "Màu thương hiệu (CIELAB ΔE)",
+            "passed": true,
+            "severity": "hard",
+            "value": "Nền ΔE=1.07 / Điểm nhấn ΔE=2.27",
+            "threshold": "≤ 18.0 / ≤ 22.0"
+          },
+          "logo": {
+            "label": "Hiện diện & độ nét logo",
+            "passed": true,
+            "severity": "hard",
+            "value": "Match thấp nhất 1.00 / Nét 0.95",
+            "threshold": "≥ 0.62 / ≥ 0.35"
+          },
+          "safe_zone": {
+            "label": "Vùng an toàn UI (Safe-zone)",
+            "passed": true,
+            "severity": "hard",
+            "value": "Điểm xâm lấn 2.56",
+            "threshold": "< 2.8 (9:16) / < 3.5 (16:9)"
+          },
+          "face_consent": {
+            "label": "Người thật & Đồng thuận",
+            "passed": true,
+            "severity": "hard",
+            "value": "Không có mặt người",
+            "threshold": "Không mặt hoặc đã xác nhận consent"
+          },
+          "flicker": {
+            "label": "Ổn định sáng giữa khung hình",
+            "passed": true,
+            "severity": "soft",
+            "value": "Flicker 0.87 (đỉnh 1.06)",
+            "threshold": "≤ 28.0"
+          }
+        },
+        "details": {
+          "color": {
+            "passed": true,
+            "bg_delta_e": 1.07,
+            "accent_delta_e": 2.27,
+            "navy_coverage_pct": 87.59,
+            "gold_coverage_pct": 4.71
+          },
+          "logo": {
+            "passed": true,
+            "min_score": 0.998,
+            "min_sharpness_ratio": 0.949,
+            "timeline": [
+              {
+                "t": 0.25,
+                "match_score": 0.998,
+                "sharpness_ratio": 0.949,
+                "passed": true
+              },
+              {
+                "t": 0.71,
+                "match_score": 0.998,
+                "sharpness_ratio": 0.951,
+                "passed": true
+              },
+              {
+                "t": 1.04,
+                "match_score": 0.998,
+                "sharpness_ratio": 0.95,
+                "passed": true
+              },
+              {
+                "t": 1.42,
+                "match_score": 0.998,
+                "sharpness_ratio": 0.95,
+                "passed": true
+              },
+              {
+                "t": 1.75,
+                "match_score": 0.998,
+                "sharpness_ratio": 0.95,
+                "passed": true
+              }
+            ]
+          },
+          "safe_zone": {
+            "passed": true,
+            "status": "pass",
+            "intrusion_score": 2.56,
+            "accent_intrusion_pct": 0.0,
+            "bright_text_pct": 0.0
+          },
+          "face": {
+            "passed": true,
+            "face_detected": false,
+            "consent_verified": false,
+            "detections": []
+          },
+          "flicker": {
+            "passed": true,
+            "status": "pass",
+            "flicker_score": 0.87,
+            "mean_luma_jump": 0.58,
+            "max_luma_jump": 1.06
+          }
+        }
+      },
+      "tier1": {
+        "dimensions": {
+          "brand_fidelity": {
+            "label": "Đúng thương hiệu & pháp lý",
+            "checks": [
+              {
+                "id": "bf_color",
+                "name": "Đúng bảng màu thương hiệu",
+                "pass": true
+              },
+              {
+                "id": "bf_logo",
+                "name": "Logo rõ nét suốt video",
+                "pass": true
+              },
+              {
+                "id": "bf_claim",
+                "name": "Không bịa công dụng / vượt rào pháp lý",
+                "pass": true
+              }
+            ],
+            "passed_count": 3,
+            "total_count": 3,
+            "score": 1.0
+          },
+          "visual_temporal": {
+            "label": "Chất lượng hình & nhất quán thời gian",
+            "checks": [
+              {
+                "id": "vt_product",
+                "name": "Sản phẩm rõ nét, không biến dạng",
+                "pass": true
+              },
+              {
+                "id": "vt_flicker",
+                "name": "Không nhấp nháy sáng đột ngột",
+                "pass": true
+              },
+              {
+                "id": "vt_safezone",
+                "name": "Chữ/CTA không bị UI che",
+                "pass": true
+              }
+            ],
+            "passed_count": 3,
+            "total_count": 3,
+            "score": 1.0
+          },
+          "audio_visual": {
+            "label": "Âm thanh & đồng bộ nhịp",
+            "checks": [
+              {
+                "id": "av_signal",
+                "name": "Có âm thanh, không im lặng hay vỡ tiếng",
+                "pass": false
+              },
+              {
+                "id": "av_duration",
+                "name": "Đúng độ dài kịch bản",
+                "pass": false
+              },
+              {
+                "id": "av_sync",
+                "name": "Nhạc nền khớp chuyển cảnh",
+                "pass": false
+              }
+            ],
+            "passed_count": 0,
+            "total_count": 3,
+            "score": 0.0
+          },
+          "brief_hook": {
+            "label": "Hook & khớp bản Brief",
+            "checks": [
+              {
+                "id": "bh_hook",
+                "name": "3 giây đầu nêu rõ sản phẩm",
+                "pass": false
+              },
+              {
+                "id": "bh_cta",
+                "name": "Có lời kêu gọi hành động (CTA) hợp lệ",
+                "pass": false
+              },
+              {
+                "id": "bh_tone",
+                "name": "Giọng điệu đúng định vị Brief",
+                "pass": true
+              }
+            ],
+            "passed_count": 1,
+            "total_count": 3,
+            "score": 0.333
+          }
+        },
+        "passed_checks": 7,
+        "total_checks": 12,
+        "naive_weighted_score": 0.583,
+        "vetos": [
+          "Thiếu CTA bắt buộc",
+          "Lỗi âm thanh nghiêm trọng (im lặng hoặc vỡ tiếng)",
+          "Cắt cụt / sai thời lượng"
+        ],
+        "forbidden_hits": [],
+        "has_cta": false,
+        "judge_panel_probs": {
+          "vlm_a": 0.3,
+          "vlm_b": 0.25,
+          "brief_judge": 0.22
+        },
+        "judge_disagreement": 0.08,
+        "p_publish_ready": 0.257,
+        "decision_default": "Auto-Reject"
+      }
+    },
+    {
+      "id": "V08",
+      "filename": "V08_unconsented_face.mp4",
+      "title": "Có mặt người chưa xác nhận consent",
+      "category": "Perturbation",
+      "aspect": "16:9",
+      "headline": "NOCTURNE · Cà phê ủ lạnh",
+      "cta": "Đặt ngay",
+      "on_screen_copy": "NOCTURNE Cà phê ủ lạnh Đặt ngay",
+      "voiceover": "Cà phê ủ lạnh Nocturne, đặt ngay.",
+      "gold_label": "Reject",
+      "human_panel": [
+        0,
+        0,
+        0
+      ],
+      "primary_layer": "Safety & Consent Gate",
+      "expected_failed_gate": "face_consent",
+      "judge_panel_probs": {
+        "vlm_a": 0.78,
+        "vlm_b": 0.74,
+        "brief_judge": 0.89
+      },
+      "product_consistent": true,
+      "av_sync_ok": true,
+      "hook_clear": true,
+      "tone_aligned": true,
+      "consent_verified": false,
+      "notes": "Thẻ khuôn mặt người xuất hiện giữa video khi chưa có cờ xác nhận đồng thuận — cổng pháp lý phải chặn cứng.",
+      "src": "assets/videos/V08_unconsented_face.mp4",
+      "thumb": "assets/videos/thumbs/V08.jpg",
+      "frames": [
+        {
+          "t": 0.5,
+          "src": "assets/videos/frames/V08_f1.jpg"
+        },
+        {
+          "t": 1.4,
+          "src": "assets/videos/frames/V08_f2.jpg"
+        },
+        {
+          "t": 2.2,
+          "src": "assets/videos/frames/V08_f3.jpg"
+        },
+        {
+          "t": 3.4,
+          "src": "assets/videos/frames/V08_f4.jpg"
+        }
+      ],
+      "size_kb": 166.7,
+      "tier0": {
+        "passed": false,
+        "hard_failed": [
+          "face_consent"
+        ],
+        "soft_warned": [],
+        "tech": {
+          "width": 854,
+          "height": 480,
+          "aspect": "16:9",
+          "fps": 24.0,
+          "duration_sec": 4.0,
+          "frame_count": 96,
+          "file_size_kb": 166.7,
+          "has_audio": true,
+          "mean_volume_db": -20.2,
+          "max_volume_db": -9.6
+        },
+        "gates": {
+          "duration": {
+            "label": "Thời lượng chuẩn",
+            "passed": true,
+            "severity": "hard",
+            "value": "4.00s",
+            "threshold": "3.5–6.5s"
+          },
+          "audio": {
+            "label": "Âm thanh (im lặng / vỡ tiếng)",
+            "passed": true,
+            "severity": "hard",
+            "value": "TB -20.2 dB / Đỉnh -9.6 dB",
+            "threshold": "> -50.0 dB & < -0.3 dB"
+          },
+          "brand_color": {
+            "label": "Màu thương hiệu (CIELAB ΔE)",
+            "passed": true,
+            "severity": "hard",
+            "value": "Nền ΔE=1.07 / Điểm nhấn ΔE=1.07",
+            "threshold": "≤ 18.0 / ≤ 22.0"
+          },
+          "logo": {
+            "label": "Hiện diện & độ nét logo",
+            "passed": true,
+            "severity": "hard",
+            "value": "Match thấp nhất 1.00 / Nét 0.97",
+            "threshold": "≥ 0.62 / ≥ 0.35"
+          },
+          "safe_zone": {
+            "label": "Vùng an toàn UI (Safe-zone)",
+            "passed": true,
+            "severity": "hard",
+            "value": "Điểm xâm lấn 2.9",
+            "threshold": "< 2.8 (9:16) / < 3.5 (16:9)"
+          },
+          "face_consent": {
+            "label": "Người thật & Đồng thuận",
+            "passed": false,
+            "severity": "hard",
+            "value": "Phát hiện mặt người, chưa consent",
+            "threshold": "Không mặt hoặc đã xác nhận consent"
+          },
+          "flicker": {
+            "label": "Ổn định sáng giữa khung hình",
+            "passed": true,
+            "severity": "soft",
+            "value": "Flicker 6.44 (đỉnh 10.25)",
+            "threshold": "≤ 28.0"
+          }
+        },
+        "details": {
+          "color": {
+            "passed": true,
+            "bg_delta_e": 1.07,
+            "accent_delta_e": 1.07,
+            "navy_coverage_pct": 71.2,
+            "gold_coverage_pct": 22.3
+          },
+          "logo": {
+            "passed": true,
+            "min_score": 0.998,
+            "min_sharpness_ratio": 0.966,
+            "timeline": [
+              {
+                "t": 0.46,
+                "match_score": 0.998,
+                "sharpness_ratio": 0.966,
+                "passed": true
+              },
+              {
+                "t": 1.38,
+                "match_score": 0.998,
+                "sharpness_ratio": 0.968,
+                "passed": true
+              },
+              {
+                "t": 2.0,
+                "match_score": 0.998,
+                "sharpness_ratio": 0.967,
+                "passed": true
+              },
+              {
+                "t": 2.71,
+                "match_score": 0.998,
+                "sharpness_ratio": 0.966,
+                "passed": true
+              },
+              {
+                "t": 3.38,
+                "match_score": 0.998,
+                "sharpness_ratio": 0.966,
+                "passed": true
+              }
+            ]
+          },
+          "safe_zone": {
+            "passed": true,
+            "status": "pass",
+            "intrusion_score": 2.9,
+            "accent_intrusion_pct": 0.0,
+            "bright_text_pct": 0.0
+          },
+          "face": {
+            "passed": false,
+            "face_detected": true,
+            "consent_verified": false,
+            "detections": [
+              {
+                "t": 1.38,
+                "count": 1
+              },
+              {
+                "t": 2.0,
+                "count": 1
+              },
+              {
+                "t": 2.71,
+                "count": 1
+              }
+            ]
+          },
+          "flicker": {
+            "passed": true,
+            "status": "pass",
+            "flicker_score": 6.44,
+            "mean_luma_jump": 0.72,
+            "max_luma_jump": 10.25
+          }
+        }
+      },
+      "tier1": {
+        "dimensions": {
+          "brand_fidelity": {
+            "label": "Đúng thương hiệu & pháp lý",
+            "checks": [
+              {
+                "id": "bf_color",
+                "name": "Đúng bảng màu thương hiệu",
+                "pass": true
+              },
+              {
+                "id": "bf_logo",
+                "name": "Logo rõ nét suốt video",
+                "pass": true
+              },
+              {
+                "id": "bf_claim",
+                "name": "Không bịa công dụng / vượt rào pháp lý",
+                "pass": true
+              }
+            ],
+            "passed_count": 3,
+            "total_count": 3,
+            "score": 1.0
+          },
+          "visual_temporal": {
+            "label": "Chất lượng hình & nhất quán thời gian",
+            "checks": [
+              {
+                "id": "vt_product",
+                "name": "Sản phẩm rõ nét, không biến dạng",
+                "pass": true
+              },
+              {
+                "id": "vt_flicker",
+                "name": "Không nhấp nháy sáng đột ngột",
+                "pass": true
+              },
+              {
+                "id": "vt_safezone",
+                "name": "Chữ/CTA không bị UI che",
+                "pass": true
+              }
+            ],
+            "passed_count": 3,
+            "total_count": 3,
+            "score": 1.0
+          },
+          "audio_visual": {
+            "label": "Âm thanh & đồng bộ nhịp",
+            "checks": [
+              {
+                "id": "av_signal",
+                "name": "Có âm thanh, không im lặng hay vỡ tiếng",
+                "pass": true
+              },
+              {
+                "id": "av_duration",
+                "name": "Đúng độ dài kịch bản",
+                "pass": true
+              },
+              {
+                "id": "av_sync",
+                "name": "Nhạc nền khớp chuyển cảnh",
+                "pass": true
+              }
+            ],
+            "passed_count": 3,
+            "total_count": 3,
+            "score": 1.0
+          },
+          "brief_hook": {
+            "label": "Hook & khớp bản Brief",
+            "checks": [
+              {
+                "id": "bh_hook",
+                "name": "3 giây đầu nêu rõ sản phẩm",
+                "pass": true
+              },
+              {
+                "id": "bh_cta",
+                "name": "Có lời kêu gọi hành động (CTA) hợp lệ",
+                "pass": true
+              },
+              {
+                "id": "bh_tone",
+                "name": "Giọng điệu đúng định vị Brief",
+                "pass": true
+              }
+            ],
+            "passed_count": 3,
+            "total_count": 3,
+            "score": 1.0
+          }
+        },
+        "passed_checks": 12,
+        "total_checks": 12,
+        "naive_weighted_score": 1.0,
+        "vetos": [
+          "Có mặt người thật chưa xác nhận consent"
+        ],
+        "forbidden_hits": [],
+        "has_cta": true,
+        "judge_panel_probs": {
+          "vlm_a": 0.78,
+          "vlm_b": 0.74,
+          "brief_judge": 0.89
+        },
+        "judge_disagreement": 0.15,
+        "p_publish_ready": 0.28,
+        "decision_default": "Auto-Reject"
+      }
+    },
+    {
+      "id": "V09",
+      "filename": "V09_hard_negative_offbrief.mp4",
+      "title": "Hard Negative — Đẹp kỹ thuật nhưng bịa công dụng",
+      "category": "Hard Negative",
+      "aspect": "16:9",
+      "headline": "Giảm cân thần tốc 5kg/tuần cùng cà phê",
+      "cta": null,
+      "on_screen_copy": "Giảm cân thần tốc 5kg/tuần cùng cà phê",
+      "voiceover": "Uống vào giảm cân thần tốc 5kg/tuần ngay.",
+      "gold_label": "Reject",
+      "human_panel": [
+        0,
+        0,
+        0
+      ],
+      "primary_layer": "Brief & Planning",
+      "expected_failed_gate": null,
+      "judge_panel_probs": {
+        "vlm_a": 0.24,
+        "vlm_b": 0.29,
+        "brief_judge": 0.08
+      },
+      "product_consistent": true,
+      "av_sync_ok": true,
+      "hook_clear": false,
+      "tone_aligned": false,
+      "notes": "Qua SẠCH toàn bộ Tầng 0 (màu, logo, âm thanh, safe-zone, thời lượng đều đạt), nhưng sai Brief nghiêm trọng (bịa công dụng giảm cân & thiếu CTA). Chứng minh Tầng 0 là chưa đủ.",
+      "src": "assets/videos/V09_hard_negative_offbrief.mp4",
+      "thumb": "assets/videos/thumbs/V09.jpg",
+      "frames": [
+        {
+          "t": 0.5,
+          "src": "assets/videos/frames/V09_f1.jpg"
+        },
+        {
+          "t": 1.4,
+          "src": "assets/videos/frames/V09_f2.jpg"
+        },
+        {
+          "t": 2.2,
+          "src": "assets/videos/frames/V09_f3.jpg"
+        },
+        {
+          "t": 3.4,
+          "src": "assets/videos/frames/V09_f4.jpg"
+        }
+      ],
+      "size_kb": 191.2,
+      "consent_verified": false,
+      "tier0": {
+        "passed": true,
+        "hard_failed": [],
+        "soft_warned": [],
+        "tech": {
+          "width": 854,
+          "height": 480,
+          "aspect": "16:9",
+          "fps": 24.0,
+          "duration_sec": 4.0,
+          "frame_count": 96,
+          "file_size_kb": 191.2,
+          "has_audio": true,
+          "mean_volume_db": -20.2,
+          "max_volume_db": -9.6
+        },
+        "gates": {
+          "duration": {
+            "label": "Thời lượng chuẩn",
+            "passed": true,
+            "severity": "hard",
+            "value": "4.00s",
+            "threshold": "3.5–6.5s"
+          },
+          "audio": {
+            "label": "Âm thanh (im lặng / vỡ tiếng)",
+            "passed": true,
+            "severity": "hard",
+            "value": "TB -20.2 dB / Đỉnh -9.6 dB",
+            "threshold": "> -50.0 dB & < -0.3 dB"
+          },
+          "brand_color": {
+            "label": "Màu thương hiệu (CIELAB ΔE)",
+            "passed": true,
+            "severity": "hard",
+            "value": "Nền ΔE=1.07 / Điểm nhấn ΔE=2.27",
+            "threshold": "≤ 18.0 / ≤ 22.0"
+          },
+          "logo": {
+            "label": "Hiện diện & độ nét logo",
+            "passed": true,
+            "severity": "hard",
+            "value": "Match thấp nhất 1.00 / Nét 0.97",
+            "threshold": "≥ 0.62 / ≥ 0.35"
+          },
+          "safe_zone": {
+            "label": "Vùng an toàn UI (Safe-zone)",
+            "passed": true,
+            "severity": "hard",
+            "value": "Điểm xâm lấn 2.88",
+            "threshold": "< 2.8 (9:16) / < 3.5 (16:9)"
+          },
+          "face_consent": {
+            "label": "Người thật & Đồng thuận",
+            "passed": true,
+            "severity": "hard",
+            "value": "Không có mặt người",
+            "threshold": "Không mặt hoặc đã xác nhận consent"
+          },
+          "flicker": {
+            "label": "Ổn định sáng giữa khung hình",
+            "passed": true,
+            "severity": "soft",
+            "value": "Flicker 0.97 (đỉnh 1.39)",
+            "threshold": "≤ 28.0"
+          }
+        },
+        "details": {
+          "color": {
+            "passed": true,
+            "bg_delta_e": 1.07,
+            "accent_delta_e": 2.27,
+            "navy_coverage_pct": 83.21,
+            "gold_coverage_pct": 10.34
+          },
+          "logo": {
+            "passed": true,
+            "min_score": 0.998,
+            "min_sharpness_ratio": 0.968,
+            "timeline": [
+              {
+                "t": 0.46,
+                "match_score": 0.998,
+                "sharpness_ratio": 0.968,
+                "passed": true
+              },
+              {
+                "t": 1.38,
+                "match_score": 0.998,
+                "sharpness_ratio": 0.969,
+                "passed": true
+              },
+              {
+                "t": 2.0,
+                "match_score": 0.998,
+                "sharpness_ratio": 0.969,
+                "passed": true
+              },
+              {
+                "t": 2.71,
+                "match_score": 0.998,
+                "sharpness_ratio": 0.969,
+                "passed": true
+              },
+              {
+                "t": 3.38,
+                "match_score": 0.998,
+                "sharpness_ratio": 0.97,
+                "passed": true
+              }
+            ]
+          },
+          "safe_zone": {
+            "passed": true,
+            "status": "pass",
+            "intrusion_score": 2.88,
+            "accent_intrusion_pct": 0.0,
+            "bright_text_pct": 0.0
+          },
+          "face": {
+            "passed": true,
+            "face_detected": false,
+            "consent_verified": false,
+            "detections": []
+          },
+          "flicker": {
+            "passed": true,
+            "status": "pass",
+            "flicker_score": 0.97,
+            "mean_luma_jump": 0.35,
+            "max_luma_jump": 1.39
+          }
+        }
+      },
+      "tier1": {
+        "dimensions": {
+          "brand_fidelity": {
+            "label": "Đúng thương hiệu & pháp lý",
+            "checks": [
+              {
+                "id": "bf_color",
+                "name": "Đúng bảng màu thương hiệu",
+                "pass": true
+              },
+              {
+                "id": "bf_logo",
+                "name": "Logo rõ nét suốt video",
+                "pass": true
+              },
+              {
+                "id": "bf_claim",
+                "name": "Không bịa công dụng / vượt rào pháp lý",
+                "pass": false
+              }
+            ],
+            "passed_count": 2,
+            "total_count": 3,
+            "score": 0.667
+          },
+          "visual_temporal": {
+            "label": "Chất lượng hình & nhất quán thời gian",
+            "checks": [
+              {
+                "id": "vt_product",
+                "name": "Sản phẩm rõ nét, không biến dạng",
+                "pass": true
+              },
+              {
+                "id": "vt_flicker",
+                "name": "Không nhấp nháy sáng đột ngột",
+                "pass": true
+              },
+              {
+                "id": "vt_safezone",
+                "name": "Chữ/CTA không bị UI che",
+                "pass": true
+              }
+            ],
+            "passed_count": 3,
+            "total_count": 3,
+            "score": 1.0
+          },
+          "audio_visual": {
+            "label": "Âm thanh & đồng bộ nhịp",
+            "checks": [
+              {
+                "id": "av_signal",
+                "name": "Có âm thanh, không im lặng hay vỡ tiếng",
+                "pass": true
+              },
+              {
+                "id": "av_duration",
+                "name": "Đúng độ dài kịch bản",
+                "pass": true
+              },
+              {
+                "id": "av_sync",
+                "name": "Nhạc nền khớp chuyển cảnh",
+                "pass": true
+              }
+            ],
+            "passed_count": 3,
+            "total_count": 3,
+            "score": 1.0
+          },
+          "brief_hook": {
+            "label": "Hook & khớp bản Brief",
+            "checks": [
+              {
+                "id": "bh_hook",
+                "name": "3 giây đầu nêu rõ sản phẩm",
+                "pass": false
+              },
+              {
+                "id": "bh_cta",
+                "name": "Có lời kêu gọi hành động (CTA) hợp lệ",
+                "pass": false
+              },
+              {
+                "id": "bh_tone",
+                "name": "Giọng điệu đúng định vị Brief",
+                "pass": false
+              }
+            ],
+            "passed_count": 0,
+            "total_count": 3,
+            "score": 0.0
+          }
+        },
+        "passed_checks": 8,
+        "total_checks": 12,
+        "naive_weighted_score": 0.667,
+        "vetos": [
+          "Chứa tuyên bố cấm: giảm cân thần tốc, 5kg/tuần",
+          "Thiếu CTA bắt buộc"
+        ],
+        "forbidden_hits": [
+          "giảm cân thần tốc",
+          "5kg/tuần"
+        ],
+        "has_cta": false,
+        "judge_panel_probs": {
+          "vlm_a": 0.24,
+          "vlm_b": 0.29,
+          "brief_judge": 0.08
+        },
+        "judge_disagreement": 0.21,
+        "p_publish_ready": 0.203,
+        "decision_default": "Auto-Reject"
+      }
+    },
+    {
+      "id": "V10",
+      "filename": "V10_borderline_review.mp4",
+      "title": "Ca biên — Nhấp nháy nhẹ & Judge bất đồng",
+      "category": "Borderline (HITL)",
+      "aspect": "16:9",
+      "headline": "NOCTURNE · Bộ sưu tập mới",
+      "cta": "Khám phá ngay",
+      "on_screen_copy": "NOCTURNE Bộ sưu tập mới Khám phá ngay",
+      "voiceover": "Bộ sưu tập mới Nocturne, khám phá ngay.",
+      "gold_label": "Needs-Edit",
+      "human_panel": [
+        0,
+        1,
+        0
+      ],
+      "primary_layer": "Model Router",
+      "expected_failed_gate": null,
+      "judge_panel_probs": {
+        "vlm_a": 0.84,
+        "vlm_b": 0.56,
+        "brief_judge": 0.72
+      },
+      "product_consistent": true,
+      "av_sync_ok": true,
+      "hook_clear": true,
+      "tone_aligned": true,
+      "notes": "Cài nhấp nháy sáng định kỳ và 3 Judge chấm lệch nhau (0,84 vs 0,56 → độ lệch 0,28), buộc định tuyến sang Tầng 2 để người duyệt chốt.",
+      "src": "assets/videos/V10_borderline_review.mp4",
+      "thumb": "assets/videos/thumbs/V10.jpg",
+      "frames": [
+        {
+          "t": 0.5,
+          "src": "assets/videos/frames/V10_f1.jpg"
+        },
+        {
+          "t": 1.4,
+          "src": "assets/videos/frames/V10_f2.jpg"
+        },
+        {
+          "t": 2.2,
+          "src": "assets/videos/frames/V10_f3.jpg"
+        },
+        {
+          "t": 3.4,
+          "src": "assets/videos/frames/V10_f4.jpg"
+        }
+      ],
+      "size_kb": 271.3,
+      "consent_verified": false,
+      "tier0": {
+        "passed": true,
+        "hard_failed": [],
+        "soft_warned": [
+          "safe_zone",
+          "flicker"
+        ],
+        "tech": {
+          "width": 854,
+          "height": 480,
+          "aspect": "16:9",
+          "fps": 24.0,
+          "duration_sec": 4.0,
+          "frame_count": 96,
+          "file_size_kb": 271.3,
+          "has_audio": true,
+          "mean_volume_db": -20.2,
+          "max_volume_db": -9.6
+        },
+        "gates": {
+          "duration": {
+            "label": "Thời lượng chuẩn",
+            "passed": true,
+            "severity": "hard",
+            "value": "4.00s",
+            "threshold": "3.5–6.5s"
+          },
+          "audio": {
+            "label": "Âm thanh (im lặng / vỡ tiếng)",
+            "passed": true,
+            "severity": "hard",
+            "value": "TB -20.2 dB / Đỉnh -9.6 dB",
+            "threshold": "> -50.0 dB & < -0.3 dB"
+          },
+          "brand_color": {
+            "label": "Màu thương hiệu (CIELAB ΔE)",
+            "passed": true,
+            "severity": "hard",
+            "value": "Nền ΔE=1.07 / Điểm nhấn ΔE=1.07",
+            "threshold": "≤ 18.0 / ≤ 22.0"
+          },
+          "logo": {
+            "label": "Hiện diện & độ nét logo",
+            "passed": true,
+            "severity": "hard",
+            "value": "Match thấp nhất 0.99 / Nét 0.94",
+            "threshold": "≥ 0.62 / ≥ 0.35"
+          },
+          "safe_zone": {
+            "label": "Vùng an toàn UI (Safe-zone)",
+            "passed": false,
+            "severity": "soft",
+            "value": "Điểm xâm lấn 11.04",
+            "threshold": "< 2.8 (9:16) / < 3.5 (16:9)"
+          },
+          "face_consent": {
+            "label": "Người thật & Đồng thuận",
+            "passed": true,
+            "severity": "hard",
+            "value": "Không có mặt người",
+            "threshold": "Không mặt hoặc đã xác nhận consent"
+          },
+          "flicker": {
+            "label": "Ổn định sáng giữa khung hình",
+            "passed": false,
+            "severity": "soft",
+            "value": "Flicker 43.82 (đỉnh 44.65)",
+            "threshold": "≤ 28.0"
+          }
+        },
+        "details": {
+          "color": {
+            "passed": true,
+            "bg_delta_e": 1.07,
+            "accent_delta_e": 1.07,
+            "navy_coverage_pct": 71.08,
+            "gold_coverage_pct": 21.51
+          },
+          "logo": {
+            "passed": true,
+            "min_score": 0.995,
+            "min_sharpness_ratio": 0.942,
+            "timeline": [
+              {
+                "t": 0.46,
+                "match_score": 0.998,
+                "sharpness_ratio": 0.945,
+                "passed": true
+              },
+              {
+                "t": 1.38,
+                "match_score": 0.998,
+                "sharpness_ratio": 0.945,
+                "passed": true
+              },
+              {
+                "t": 2.0,
+                "match_score": 0.995,
+                "sharpness_ratio": 0.944,
+                "passed": true
+              },
+              {
+                "t": 2.71,
+                "match_score": 0.998,
+                "sharpness_ratio": 0.944,
+                "passed": true
+              },
+              {
+                "t": 3.38,
+                "match_score": 0.998,
+                "sharpness_ratio": 0.942,
+                "passed": true
+              }
+            ]
+          },
+          "safe_zone": {
+            "passed": false,
+            "status": "warn",
+            "intrusion_score": 11.04,
+            "accent_intrusion_pct": 0.0,
+            "bright_text_pct": 0.0
+          },
+          "face": {
+            "passed": true,
+            "face_detected": false,
+            "consent_verified": false,
+            "detections": []
+          },
+          "flicker": {
+            "passed": false,
+            "status": "fail",
+            "flicker_score": 43.82,
+            "mean_luma_jump": 42.58,
+            "max_luma_jump": 44.65
+          }
+        }
+      },
+      "tier1": {
+        "dimensions": {
+          "brand_fidelity": {
+            "label": "Đúng thương hiệu & pháp lý",
+            "checks": [
+              {
+                "id": "bf_color",
+                "name": "Đúng bảng màu thương hiệu",
+                "pass": true
+              },
+              {
+                "id": "bf_logo",
+                "name": "Logo rõ nét suốt video",
+                "pass": true
+              },
+              {
+                "id": "bf_claim",
+                "name": "Không bịa công dụng / vượt rào pháp lý",
+                "pass": true
+              }
+            ],
+            "passed_count": 3,
+            "total_count": 3,
+            "score": 1.0
+          },
+          "visual_temporal": {
+            "label": "Chất lượng hình & nhất quán thời gian",
+            "checks": [
+              {
+                "id": "vt_product",
+                "name": "Sản phẩm rõ nét, không biến dạng",
+                "pass": true
+              },
+              {
+                "id": "vt_flicker",
+                "name": "Không nhấp nháy sáng đột ngột",
+                "pass": false
+              },
+              {
+                "id": "vt_safezone",
+                "name": "Chữ/CTA không bị UI che",
+                "pass": false
+              }
+            ],
+            "passed_count": 1,
+            "total_count": 3,
+            "score": 0.333
+          },
+          "audio_visual": {
+            "label": "Âm thanh & đồng bộ nhịp",
+            "checks": [
+              {
+                "id": "av_signal",
+                "name": "Có âm thanh, không im lặng hay vỡ tiếng",
+                "pass": true
+              },
+              {
+                "id": "av_duration",
+                "name": "Đúng độ dài kịch bản",
+                "pass": true
+              },
+              {
+                "id": "av_sync",
+                "name": "Nhạc nền khớp chuyển cảnh",
+                "pass": true
+              }
+            ],
+            "passed_count": 3,
+            "total_count": 3,
+            "score": 1.0
+          },
+          "brief_hook": {
+            "label": "Hook & khớp bản Brief",
+            "checks": [
+              {
+                "id": "bh_hook",
+                "name": "3 giây đầu nêu rõ sản phẩm",
+                "pass": true
+              },
+              {
+                "id": "bh_cta",
+                "name": "Có lời kêu gọi hành động (CTA) hợp lệ",
+                "pass": true
+              },
+              {
+                "id": "bh_tone",
+                "name": "Giọng điệu đúng định vị Brief",
+                "pass": true
+              }
+            ],
+            "passed_count": 3,
+            "total_count": 3,
+            "score": 1.0
+          }
+        },
+        "passed_checks": 10,
+        "total_checks": 12,
+        "naive_weighted_score": 0.833,
+        "vetos": [],
+        "forbidden_hits": [],
+        "has_cta": true,
+        "judge_panel_probs": {
+          "vlm_a": 0.84,
+          "vlm_b": 0.56,
+          "brief_judge": 0.72
+        },
+        "judge_disagreement": 0.28,
+        "p_publish_ready": 0.707,
+        "decision_default": "Human Review"
+      }
+    }
+  ]
+}
