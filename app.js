@@ -261,7 +261,7 @@ function renderValidationTab() {
       <div class="table-wrap">
         <table>
           <tbody>
-            <tr><td>Tỷ lệ tự xử lý (Coverage)</td><td class="mono"><strong>${c.coverage_pct.toFixed(1)}%</strong></td></tr>
+            <tr><td>Tỷ lệ tự xử lý (Coverage)</td><td class="mono"><strong>${c.coveragePct.toFixed(1)}%</strong></td></tr>
             <tr><td>Tỷ lệ đẩy người duyệt</td><td class="mono"><strong>${c.humanRatePct.toFixed(1)}%</strong></td></tr>
             <tr><td>Precision@Publish</td><td class="mono"><strong>${(c.precision * 100).toFixed(1)}%</strong></td></tr>
             <tr><td>False Positive Rate (FPR)</td><td class="mono"><strong>${(c.fpr * 100).toFixed(1)}%</strong></td></tr>
