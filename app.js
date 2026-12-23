@@ -54,12 +54,14 @@ function renderHeaderPills() {
 function shortModelLabel(modelUsed) {
   if (!modelUsed) return "";
   const s = String(modelUsed);
+  if (s.includes("Hybrid")) return "Hybrid (AI+Gốc)";
   if (s.includes("Veo 3.1 Lite")) return "Veo 3.1 Lite";
   if (s.includes("Seedance")) return "Seedance 2.5";
+  if (s.includes("Hailuo")) return "Hailuo 3 Max";
   if (s.includes("Wan 3.0")) return "Wan 3.0";
   if (s.includes("HappyWan")) return "HappyWan";
   if (s.includes("Perturbation")) return "Perturbation";
-  if (s.includes("Gốc")) return "Clip gốc";
+  if (s.includes("Gốc") || s.includes("Clip gốc")) return "Clip gốc";
   return s.slice(0, 16);
 }
 
@@ -184,6 +186,15 @@ function renderVideoDetail() {
     <div style="margin-top:10px; display:flex; gap:6px; flex-wrap:wrap; align-items:center;">
       <strong style="font-size:0.86rem;">Logo theo thời gian:</strong> ${logoTimeline}
     </div>
+    ${
+      t0.details.packaging_ocr
+        ? `<div class="callout ${t0.details.packaging_ocr.passed ? "" : "warn"}" style="margin:10px 0 0; padding:9px 12px; font-size:0.86rem;">
+            <strong>Windows OCR đọc trên bao bì (đã che logo/tiêu đề/CTA tự ghép):</strong>
+            ${esc(t0.details.packaging_ocr.reason)}<br>
+            <span class="mono" style="font-size:0.8rem; color:#27272a;">"${esc(t0.details.packaging_ocr.ocr_snippet || "(không có chữ)")}"</span>
+          </div>`
+        : ""
+    }
 
     <h3>Bảng điểm Tầng 1 (12 tiêu chí neo hành vi, 3 Judge)</h3>
     <div class="grid-2">${dimBlocks}</div>
@@ -250,7 +261,7 @@ function calcConfusion(approveThr, rejectThr, maxDisagree) {
     const dis = it.tier1.judge_disagreement;
     let pred;
     if (hardFail) pred = "Auto-Reject";
-    else if (p >= approveThr && dis <= maxDisagree && it.tier0.soft_warned.length === 0) pred = "Auto-Approve";
+    else if (p >= approveThr && dis <= maxDisagree && !it.tier0.soft_warned.includes("flicker") && !it.tier0.soft_warned.includes("packaging_ocr")) pred = "Auto-Approve";
     else if (p < rejectThr) pred = "Auto-Reject";
     else pred = "Human Review";
 
@@ -493,7 +504,7 @@ function renderCodeJson() {
 async function boot() {
   initTabs();
   try {
-    const res = await fetch("data/eval_results.json?v=3");
+    const res = await fetch("data/eval_results.json?v=4");
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     DATA = await res.json();
     renderHeaderPills();

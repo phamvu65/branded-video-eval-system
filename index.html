@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Hệ thống Eval cho Video Thương hiệu AI</title>
-  <link rel="stylesheet" href="styles.css?v=3">
+  <link rel="stylesheet" href="styles.css?v=4">
 </head>
 <body>
   <header class="topbar">
@@ -12,7 +12,7 @@
       <div class="hero-row">
         <div class="title-block">
           <h1>Hệ thống Eval cho Video Thương hiệu Sinh bằng AI</h1>
-          <p>Thiết kế phễu 3 tầng, kiểm định thực nghiệm trên 12 video Viên ngậm gừng (Thiên Tâm Phúc: 6 biến thể AI tạo thật trên Vita Dream + 2 clip gốc + 4 biến thể cài lỗi), hiển thị prompt tạo dưới mỗi demo và vòng phản hồi sửa Agent.</p>
+          <p>Thiết kế phễu 3 tầng + Windows OCR đọc chữ bao bì, kiểm định thực nghiệm trên 15 video Viên ngậm gừng (6 clip AI Vita Dream + 2 giải pháp Hybrid + 2 clip gốc + 5 biến thể cài lỗi), kèm prompt tạo dưới mỗi demo.</p>
         </div>
         <div class="status-pills" id="header-pills">
           <span class="pill info">Đang tải dữ liệu...</span>
@@ -83,7 +83,7 @@
                 <td>12 tiêu chí nhị phân trên 4 trục (Đúng brand, Hình &amp; thời gian, Khớp hình–tiếng, Hook &amp; Brief) từ hội đồng 3 Judge (VLM-A, VLM-B, Brief Judge).</td>
                 <td>Vài giây, tốn token VLM/ASR</td>
                 <td>Xác suất <code>p(Publish-Ready)</code>, độ lệch Judge và danh sách veto</td>
-                <td>Bắt các ca <em>Hard Negative</em> đẹp kỹ thuật nhưng bịa công dụng y tế, thiếu CTA hoặc sai chữ AI trên nhãn sản phẩm (ví dụ <code>V06</code>, <code>V12</code>).</td>
+                <td>Bắt các ca <em>Hard Negative</em> đẹp kỹ thuật nhưng bịa công dụng y tế, thiếu CTA hoặc sai chữ AI trên nhãn sản phẩm (ví dụ <code>V04</code>, <code>V05</code>, <code>V06</code>, <code>V09</code>, <code>V15</code>).</td>
               </tr>
               <tr>
                 <td><strong>Tầng 2 · Human Review</strong></td>
@@ -96,7 +96,7 @@
           </table>
         </div>
         <div class="callout warn">
-          <strong>Điểm đánh đổi thực tế:</strong> Không nên dùng một mô hình tự chấm sản phẩm do chính nó vừa tạo (dễ thiên vị). Đồng thời, mục tiêu tối ưu chính phải là kéo <strong>FPR (tỷ lệ đăng nhầm video lỗi)</strong> xuống sát 0, kể cả khi phải đẩy thêm một số ca biên sang người duyệt.
+          <strong>Phát hiện thực nghiệm thẳng thắn về lỗi chữ bao bì tiếng Việt:</strong> Trong đợt chạy đầu tiên với <code>Hailuo 3 Max</code> (480p, 15s), <strong>cả 4/4 video AI tự vẽ lại hũ sản phẩm (<code>V04</code>–<code>V07</code>) đều không đạt chuẩn xuất bản</strong>: chữ tiếng Việt nhỏ trên nhãn cong bị méo nặng (<code>"THAN DOC THENE NHEIEN"</code>, <code>"THÈN TÂM PHÚC"</code>, <code>"Đối Tím"</code>). Bản Eval v1 đã <strong>bỏ sót lỗi này</strong> vì chỉ kiểm tra logo ghép ngoài mà chưa đọc OCR bao bì. Bản v2 đã bổ sung <strong>cổng <code>Windows OCR</code> đọc trực tiếp chữ trên nhãn</strong> (che lớp overlay), chấm trượt trung thực toàn bộ <code>V04</code>–<code>V07</code> và sửa kiến trúc Agent sang <strong>Hybrid: B-roll AI không chữ + ghép cảnh sản phẩm thật sắc nét</strong> (<code>V01</code>, <code>V02</code>) để đạt <code>Publish-Ready</code> thật.
         </div>
       </div>
     </section>
@@ -104,8 +104,8 @@
     <!-- TAB 2: LIVE DEMO -->
     <section id="tab-demo" class="tab-panel">
       <div class="card">
-        <h2>Kiểm tra trực tiếp bộ 12 video benchmark Viên ngậm gừng</h2>
-        <p style="color:var(--muted); margin-top:-4px;">Chọn bất kỳ video nào bên trái để xem video thật, 4 khung hình lấy mẫu, số đo Tầng 0 tính trực tiếp bằng FFmpeg/OpenCV, bảng điểm Tầng 1, tầng Agent cần sửa và <strong>prompt tạo nguyên văn</strong> ngay phía dưới để đối chiếu.</p>
+        <h2>Kiểm tra trực tiếp bộ 15 video benchmark Viên ngậm gừng</h2>
+        <p style="color:var(--muted); margin-top:-4px;">Chọn bất kỳ video nào bên trái để xem video thật, 4 khung hình lấy mẫu, số đo Tầng 0 tính trực tiếp bằng FFmpeg/OpenCV, chuỗi <strong>Windows OCR đọc trên bao bì</strong>, bảng điểm Tầng 1, tầng Agent cần sửa và <strong>prompt tạo nguyên văn</strong> ngay phía dưới.</p>
         <div class="demo-layout">
           <div class="video-list" id="video-list"></div>
           <div id="video-detail"></div>
@@ -120,12 +120,12 @@
       <div class="card">
         <h2>So sánh Tầng 0 đơn lẻ với phễu 3 tầng</h2>
         <div id="val-comparison"></div>
-        <p style="font-size:0.88rem; color:var(--muted); margin:10px 0 0;">Lưu ý: các chỉ số <code>κ = 1,0</code> và <code>FPR = 0%</code> dưới đây tính trên bộ benchmark thực nghiệm 12 video Viên ngậm gừng để kiểm chứng đường ống đo thật. Khi đưa ra sản xuất (200–500+ video đa ngành), độ đồng thuận sẽ thấp hơn và cần hiệu chỉnh lại ngưỡng định kỳ.</p>
+        <p style="font-size:0.88rem; color:var(--muted); margin:10px 0 0;">Lưu ý: các chỉ số <code>α = 0,874</code>, <code>κ = 0,762</code> và <code>FPR = 0,0%</code> được tính thật trên 15 video Viên ngậm gừng. Đáng chú ý, ca <code>V03</code> (clip gốc <code>vd7.mp4</code>) bị chặn bảo thủ (False Negative: <code>5/6</code> từ khóa khớp, <code>0</code> lỗi chữ) vì phần lớn khung hình chỉ quay đĩa kẹo gừng mà không lộ nhãn hũ — minh chứng đúng trade-off ưu tiên kéo <strong>FPR = 0%</strong> và giới hạn của OCR tiếng Anh mặc định trên Windows.</p>
       </div>
 
       <div class="card">
         <h2>Thử chỉnh ngưỡng quyết định (Risk–Coverage tương tác)</h2>
-        <p style="color:var(--muted); margin-top:-4px;">Kéo thanh ngưỡng để xem ma trận nhầm lẫn, tỷ lệ đăng nhầm (FPR), tỷ lệ tự xử lý và khối lượng việc đẩy sang người duyệt thay đổi ngay trên bộ 12 video.</p>
+        <p style="color:var(--muted); margin-top:-4px;">Kéo thanh ngưỡng để xem ma trận nhầm lẫn, tỷ lệ đăng nhầm (FPR), tỷ lệ tự xử lý và khối lượng việc đẩy sang người duyệt thay đổi ngay trên bộ 15 video.</p>
         <div class="slider-row">
           <label for="thr-approve"><strong>Ngưỡng tự duyệt (≥):</strong></label>
           <input type="range" id="thr-approve" min="0.45" max="0.95" step="0.05" value="0.85">
@@ -216,14 +216,15 @@
 ├── day2-dream-harness/       # Lưu trữ bài Day 2
 └── day3-branded-video-eval/  # Bài Day 3 (hiện tại)
     ├── eval_engine/
-    │   ├── build_corpus.py   # Dựng 12 video Viên ngậm gừng (6 clip Vita Dream + 2 gốc + 4 lỗi)
-    │   ├── tier0_gates.py    # FFmpeg + OpenCV kiểm tra kỹ thuật, màu ΔE, logo, safe-zone, mặt
+    │   ├── build_corpus.py   # Dựng 15 video Viên ngậm gừng (Hybrid + Hailuo/Veo + gốc + lỗi)
+    │   ├── ocr_check.py      # Windows WinRT OCR đọc chữ bao bì (che overlay tự ghép)
+    │   ├── tier0_gates.py    # FFmpeg + OpenCV kiểm tra kỹ thuật, màu ΔE, logo, safe-zone, mặt, OCR
     │   ├── tier1_rubric.py   # Rubric 12 tiêu chí + luật phủ quyết + độ lệch Judge
     │   ├── validation.py     # α, κ, Brier/ECE, Risk–Coverage, Perturbation Suite
     │   ├── attribution.py    # Quy lỗi Pareto &amp; cổng CI/CD
     │   └── run_eval.py       # Chạy toàn bộ pipeline → data/eval_results.json
     ├── assets/diagrams/      # Sơ đồ 6 vùng (SVG + PNG)
-    ├── assets/videos/        # 12 MP4 demo + ảnh bìa + khung hình
+    ├── assets/videos/        # 15 MP4 demo + ảnh bìa + khung hình
     └── index.html, styles.css, app.js</pre>
       </div>
 
@@ -232,7 +233,7 @@
         <pre class="code-block">python challenges/day3-branded-video-eval/eval_engine/build_corpus.py
 python challenges/day3-branded-video-eval/eval_engine/run_eval.py
 python -m http.server 8000 --directory challenges/day3-branded-video-eval</pre>
-        <p style="margin-bottom:0;">Lưu ý thực tế về giới hạn dữ liệu demo: bộ 12 video Viên ngậm gừng này đủ để chứng minh đường ống đo pixel/âm thanh thật, Hard Negative (công dụng y tế sai sự thật, lỗi chữ nhãn AI), giới hạn của bộ quét mặt cổ điển Haar Cascade và cơ chế quy lỗi kèm prompt đối chiếu. Khi đưa vào sản xuất cần mở rộng Golden Set lên tối thiểu 200–500 video đa ngành, nhiều giọng nói và tỷ lệ khung hình thật.</p>
+        <p style="margin-bottom:0;">Lưu ý thực tế về giới hạn dữ liệu demo: bộ 15 video Viên ngậm gừng này chứng minh rõ ràng giới hạn của model tạo video 480p với chữ tiếng Việt trên bao bì, giá trị của cổng Windows OCR kết hợp khóa cảnh sản phẩm thật (Hybrid Asset Lock), và cơ chế quy lỗi kèm prompt đối chiếu. Khi đưa vào sản xuất cần mở rộng Golden Set lên tối thiểu 200–500 video đa ngành và dùng VLM/OCR chuyên tiếng Việt (ví dụ PaddleOCR/Gemini Vision) thay cho WinRT OCR mặc định.</p>
       </div>
 
       <div class="card">
@@ -246,6 +247,6 @@ python -m http.server 8000 --directory challenges/day3-branded-video-eval</pre>
     </footer>
   </main>
 
-  <script src="app.js?v=3"></script>
+  <script src="app.js?v=4"></script>
 </body>
 </html>

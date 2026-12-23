@@ -15,6 +15,7 @@ SHARED_DIR = Path(__file__).resolve().parents[2] / "shared"
 if str(SHARED_DIR) not in sys.path:
     sys.path.insert(0, str(SHARED_DIR))
 from ffmpeg_path import get_ffmpeg
+from ocr_check import inspect_packaging_ocr
 
 
 def hex_to_lab(hex_color: str) -> np.ndarray:
@@ -339,6 +340,9 @@ def run_tier0(
     safe = check_safe_zone(rep_frame, tech["aspect"], brand_kit)
     face = check_face_and_consent(frames, consent_verified)
     flicker = check_temporal_flicker(video_path, brand_kit["video"]["max_flicker_score"])
+    # Run real Windows WinRT OCR on packaging frames across the full 15s timeline (masks out composited overlays)
+    ocr_frames = extract_frames_at_ratios(video_path, [0.18, 0.35, 0.50, 0.62, 0.85])
+    pkg_ocr = inspect_packaging_ocr(ocr_frames, tech["aspect"])
 
     audio_ok = (
         tech["has_audio"]
@@ -401,6 +405,17 @@ def run_tier0(
             "value": f"Flicker {flicker['flicker_score']} (đỉnh {flicker['max_luma_jump']})",
             "threshold": f"≤ {brand_kit['video']['max_flicker_score']}",
         },
+        "packaging_ocr": {
+            "label": "Chữ trên bao bì (Windows OCR)",
+            "passed": pkg_ocr["passed"],
+            "severity": "soft",
+            "value": (
+                f"Khớp {pkg_ocr['matched_count']} từ · Lỗi: {', '.join(pkg_ocr['corrupt_hits'][:3])}"
+                if pkg_ocr["corrupt_hits"]
+                else f"Khớp {pkg_ocr['matched_count']} từ khóa chuẩn"
+            ),
+            "threshold": "≥ 6 từ khớp & 0 mẫu lỗi chữ AI",
+        },
     }
 
     hard_failed = [k for k, g in gates.items() if g["severity"] == "hard" and not g["passed"]]
@@ -418,6 +433,7 @@ def run_tier0(
             "safe_zone": safe,
             "face": face,
             "flicker": flicker,
+            "packaging_ocr": pkg_ocr,
         },
     }
 

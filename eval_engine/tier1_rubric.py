@@ -19,6 +19,10 @@ def evaluate_tier1(
     forbidden_hits = [c for c in brand_kit["brief"]["forbidden_claims"] if c.lower() in copy_text]
     has_cta = any(cta.lower() in copy_text for cta in brand_kit["brief"]["required_cta"])
 
+    pkg_ocr_gate = tier0["gates"].get("packaging_ocr", {"passed": True})
+    pkg_ocr_detail = tier0.get("details", {}).get("packaging_ocr", {})
+    pkg_text_ok = bool(pkg_ocr_gate.get("passed", True)) and bool(meta.get("product_consistent", True))
+
     # Structured 12 checks across 4 dimensions
     dimensions = {
         "brand_fidelity": {
@@ -32,7 +36,7 @@ def evaluate_tier1(
         "visual_temporal": {
             "label": "Chất lượng hình & nhất quán thời gian",
             "checks": [
-                {"id": "vt_product", "name": "Sản phẩm rõ nét, không biến dạng", "pass": bool(meta.get("product_consistent", True))},
+                {"id": "vt_product", "name": "Sản phẩm & chữ bao bì rõ nét (OCR)", "pass": pkg_text_ok},
                 {"id": "vt_flicker", "name": "Không nhấp nháy sáng đột ngột", "pass": bool(tier0["gates"]["flicker"]["passed"])},
                 {"id": "vt_safezone", "name": "Chữ/CTA không bị UI che", "pass": bool(tier0["gates"]["safe_zone"]["passed"])},
             ],
@@ -84,7 +88,10 @@ def evaluate_tier1(
         vetos.append("Lỗi âm thanh nghiêm trọng (im lặng hoặc vỡ tiếng)")
     if not tier0["gates"]["duration"]["passed"]:
         vetos.append("Cắt cụt / sai thời lượng")
-    if not meta.get("product_consistent", True):
+    if not pkg_ocr_gate.get("passed", True):
+        snippet = pkg_ocr_detail.get("reason", "Chữ bao bì không đạt ngưỡng OCR")
+        vetos.append(f"Lỗi chữ tiếng Việt trên bao bì sản phẩm ({snippet})")
+    elif not meta.get("product_consistent", True):
         vetos.append("Sai lệch sản phẩm hoặc lỗi chữ AI trên bao bì")
 
     # Judge ensemble probabilities from rubric + metadata uncertainty

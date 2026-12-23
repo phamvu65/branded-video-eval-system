@@ -45,8 +45,10 @@ def main() -> None:
     attribution = compute_attribution_and_cicd(results)
 
     # Exact credits spent in AN-Lab:
-    # 4638.1626 + 4513.83048 + 6032.64576 + 3832.65672 (4x 15s Hailuo 3 Max) + 1099.0 (1x 4s Veo 3.1 Lite)
-    dream_credits_used = 20116
+    # 4638.1626 + 4513.83048 + 6032.64576 + 3832.65672 (4x Hailuo 3 Max redraw)
+    # + 3838.24584 + 3829.65288 (2x Hailuo 3 Max text-free B-roll)
+    # + 1099.0 (1x 4s Veo 3.1 Lite) = 27,784.19
+    dream_credits_used = 27784
 
     payload = {
         "brand_kit": brand_kit,
@@ -58,7 +60,7 @@ def main() -> None:
             "tier0_passed": sum(1 for r in results if r["tier0"]["passed"]),
             "dream_credits_used": dream_credits_used,
             "dream_credit_cap": 30000,
-            "source_clips": "4 video 15s thật (Hailuo 3 Max 480p) + 1 video 4s thật (Veo 3.1 Lite 720p) từ Vita Dream + 2 clip gốc thư mục Viên ngậm gừng (VD31, VD18) + 5 biến thể cài lỗi/biên",
+            "source_clips": "6 video 15s thật (Hailuo 3 Max 480p: 4 vẽ lại bao bì + 2 B-roll không chữ) + 1 video 4s thật (Veo 3.1 Lite 720p) + 3 clip gốc thư mục Viên ngậm gừng (VD13, vd7, VD31, VD18) + biến thể Hybrid & cài lỗi",
         },
         "validation": validation,
         "attribution": attribution,
