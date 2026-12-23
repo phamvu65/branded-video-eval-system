@@ -39,12 +39,12 @@ function initTabs() {
 function shortModelLabel(modelUsed) {
   if (!modelUsed) return "";
   const s = String(modelUsed);
-  if (s.includes("Hybrid")) return "Hybrid";
+  if (s.includes("Ghép") || s.includes("Hybrid")) return "AI + video/ảnh gốc";
   if (s.includes("Veo 3.1 Lite")) return "Veo 3.1 Lite";
   if (s.includes("Hailuo")) return "Hailuo 3 Max";
-  if (s.includes("Perturbation")) return "Cài lỗi";
-  if (s.includes("Clip gốc")) return "Clip gốc";
-  return s.slice(0, 14);
+  if (s.includes("Thử") || s.includes("Perturbation")) return "Thử bắt lỗi";
+  if (s.includes("Video gốc") || s.includes("Clip gốc")) return "Video gốc";
+  return s.slice(0, 16);
 }
 
 function renderVideoList() {
@@ -145,13 +145,14 @@ function renderVideoDetail() {
     </div>
 
     <div class="player-stage">
-      <video src="${esc(v.src)}" poster="${esc(v.thumb)}" controls playsinline preload="metadata"></video>
+      <video src="${esc(v.src)}?v=6" poster="${esc(v.thumb)}" controls playsinline preload="metadata"></video>
     </div>
 
     <div class="keyframe-strip">
       ${v.frames.map((f) => `<div class="kf-box"><img src="${esc(f.src)}" alt="frame ${f.t}s"><span>${f.t}s</span></div>`).join("")}
     </div>
 
+    <p><strong>Cách tạo video:</strong> ${esc(v.source_ref || v.model_used || "")}</p>
     <p><strong>Nhận xét:</strong> ${esc(v.notes)}</p>
     <p><strong>Tầng Agent liên quan:</strong> ${layerTxt}</p>
     ${vetosHtml}
@@ -481,7 +482,7 @@ function renderCodeJson() {
 async function boot() {
   initTabs();
   try {
-    const res = await fetch("data/eval_results.json?v=5");
+    const res = await fetch("data/eval_results.json?v=6");
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     DATA = await res.json();
     renderVideoList();
