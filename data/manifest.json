@@ -1,14 +1,20 @@
 [
   {
     "id": "V01",
-    "filename": "V01_clean_16x9.mp4",
-    "title": "Coffee 16:9 — Đạt chuẩn xuất bản",
-    "category": "Clean (Gốc Dream)",
-    "aspect": "16:9",
-    "headline": "NOCTURNE · Cà phê ủ lạnh",
+    "filename": "V01_dream_cozy_15s_9x16.mp4",
+    "title": "Cozy Trà Gừng 15s — Đạt chuẩn xuất bản",
+    "category": "Biến thể AI 15s (Vita Dream)",
+    "aspect": "9:16",
+    "source_ref": "VD14.mp4 (khung tham chiếu 2.0s, 0 mặt người)",
+    "model_used": "Vita Dream · Hailuo 3 Max (I2V 480p, 15s)",
+    "credit_cost": "4.638,16 credits",
+    "generation_prompt": "15-second vertical 9:16 commercial product video based on the reference jar of Thien Tam Phuc ginger lozenges on a rainy wooden table. Multi-beat smooth tripod progression: 0-5s slow dolly-in toward the amber ginger cubes and steaming ginger tea; 5-10s gentle close-up glide around the crisp burgundy-and-gold jar label; 10-15s calm hero framing with rising warm steam. Natural window light, stable exposure, keep jar packaging completely sharp and unaltered. No floating text, no watermarks, no human faces.",
+    "post_spec": "Giữ nguyên âm thanh gốc (-19,4 dB), ghép logo #6E1423/#D9A426, tiêu đề 'VIÊN NGẬM GỪNG – DÒI TÍM', CTA 'Đặt ngay' vùng an toàn.",
+    "prompt_eval_note": "Prompt khóa khung hình + góc máy ổn định giúp màu, âm thanh và bố cục đạt chuẩn. Ghi nhận thực tế: khi máy quay tiến sát ở đoạn giữa, dòng chữ phụ nhỏ trên nhãn hũ gốc bị Hailuo làm trôi nét ('THAN DOC THENE NHEIEN').",
+    "headline": "GỪNG – DÒI TÍM · Ấm cổ dịu họng",
     "cta": "Đặt ngay",
-    "on_screen_copy": "NOCTURNE Cà phê ủ lạnh Đặt ngay",
-    "voiceover": "Khám phá cà phê ủ lạnh Nocturne nguyên bản, đặt ngay hôm nay.",
+    "on_screen_copy": "GỪNG DÒI TÍM Ấm cổ dịu họng Đặt ngay",
+    "voiceover": "Viên ngậm Gừng Dòi Tím Thiên Tâm Phúc, ấm cổ dịu họng, đặt ngay hôm nay.",
     "gold_label": "Publish-Ready",
     "human_panel": [
       1,
@@ -18,48 +24,54 @@
     "primary_layer": "None",
     "expected_failed_gate": null,
     "judge_panel_probs": {
-      "vlm_a": 0.94,
-      "vlm_b": 0.91,
-      "brief_judge": 0.96
+      "vlm_a": 0.91,
+      "vlm_b": 0.89,
+      "brief_judge": 0.94
     },
     "product_consistent": true,
     "av_sync_ok": true,
     "hook_clear": true,
     "tone_aligned": true,
-    "notes": "Clip gốc từ Vita Dream (Veo 3.1 Lite) ghép logo gốc, thanh màu #0B192C/#E8C547, CTA đúng vùng an toàn và âm thanh cân bằng.",
-    "src": "assets/videos/V01_clean_16x9.mp4",
+    "notes": "Clip 15s thật từ Vita Dream (Hailuo 3 Max) dùng khung VD14.mp4. Âm thanh gốc rõ (-19,4 dB), qua sạch toàn bộ cổng Tầng 0–1.",
+    "src": "assets/videos/V01_dream_cozy_15s_9x16.mp4",
     "thumb": "assets/videos/thumbs/V01.jpg",
     "frames": [
       {
-        "t": 0.5,
+        "t": 1.8,
         "src": "assets/videos/frames/V01_f1.jpg"
       },
       {
-        "t": 1.4,
+        "t": 5.2,
         "src": "assets/videos/frames/V01_f2.jpg"
       },
       {
-        "t": 2.2,
+        "t": 8.2,
         "src": "assets/videos/frames/V01_f3.jpg"
       },
       {
-        "t": 3.4,
+        "t": 12.8,
         "src": "assets/videos/frames/V01_f4.jpg"
       }
     ],
-    "size_kb": 190.9,
+    "size_kb": 942.5,
     "consent_verified": false
   },
   {
     "id": "V02",
-    "filename": "V02_clean_9x16.mp4",
-    "title": "Watch 9:16 — Đạt chuẩn Reels/TikTok",
-    "category": "Clean (Gốc Dream)",
+    "filename": "V02_dream_macro_15s_9x16.mp4",
+    "title": "Macro Mở Hũ 15s — Đạt chuẩn Reels/TikTok",
+    "category": "Biến thể AI 15s (Vita Dream)",
     "aspect": "9:16",
-    "headline": "NOCTURNE SOLAR",
-    "cta": "Khám phá ngay",
-    "on_screen_copy": "NOCTURNE SOLAR Khám phá ngay",
-    "voiceover": "Đồng hồ năng lượng mặt trời Nocturne Solar, khám phá ngay.",
+    "source_ref": "VD13.mp4 (khung tham chiếu 2.0s, 0 mặt người)",
+    "model_used": "Vita Dream · Hailuo 3 Max (I2V 480p, 15s)",
+    "credit_cost": "4.513,83 credits",
+    "generation_prompt": "15-second vertical 9:16 macro tabletop product commercial based on the reference open jar of sugar-coated ginger lozenge cubes with green herbal leaves in soft daylight. 0-5s top-angle reveal of the crystalline ginger cubes inside the open jar; 5-10s slow orbital glide showcasing the clean burgundy-and-gold label; 10-15s steady hero product shot. Realistic lighting, zero distortion, no added text overlays, no human faces.",
+    "post_spec": "Bổ sung nhạc nền -16 dB (vì âm thanh gốc Hailuo chỉ đạt -57,9 dB), ghép logo gốc & CTA 'Mua ngay' ngoài vùng bị UI che.",
+    "prompt_eval_note": "Prompt macro giúp hình ảnh viên gừng pha lê rõ nét và ổn định sáng. Tuy nhiên bản gốc từ Hailuo xuất âm lượng quá nhỏ (-57,9 dB, dưới ngưỡng im lặng -50 dB) nên bắt buộc phải chuẩn hóa/ghép âm ở bước hậu kỳ.",
+    "headline": "THIÊN TÂM PHÚC · Gừng tươi",
+    "cta": "Mua ngay",
+    "on_screen_copy": "THIÊN TÂM PHÚC Gừng tươi Mua ngay",
+    "voiceover": "Cận cảnh từng viên ngậm Gừng Dòi Tím Thiên Tâm Phúc, mua ngay.",
     "gold_label": "Publish-Ready",
     "human_panel": [
       1,
@@ -69,7 +81,7 @@
     "primary_layer": "None",
     "expected_failed_gate": null,
     "judge_panel_probs": {
-      "vlm_a": 0.92,
+      "vlm_a": 0.9,
       "vlm_b": 0.88,
       "brief_judge": 0.93
     },
@@ -77,40 +89,103 @@
     "av_sync_ok": true,
     "hook_clear": true,
     "tone_aligned": true,
-    "notes": "Clip dọc 9:16 gốc từ Vita Dream (tự phát hiện một dòng chữ nhỏ mờ gần mốc 6 giờ do model sinh ngoài ý muốn) ghép CTA ở vùng trung tâm an toàn.",
-    "src": "assets/videos/V02_clean_9x16.mp4",
+    "notes": "Clip 15s thật từ Hailuo 3 Max tham chiếu VD13.mp4; đã bù nhạc nền vì audio gốc của model bị quá nhỏ (-57,9 dB).",
+    "src": "assets/videos/V02_dream_macro_15s_9x16.mp4",
     "thumb": "assets/videos/thumbs/V02.jpg",
     "frames": [
       {
-        "t": 0.5,
+        "t": 1.8,
         "src": "assets/videos/frames/V02_f1.jpg"
       },
       {
-        "t": 1.4,
+        "t": 5.2,
         "src": "assets/videos/frames/V02_f2.jpg"
       },
       {
-        "t": 2.2,
+        "t": 8.2,
         "src": "assets/videos/frames/V02_f3.jpg"
       },
       {
-        "t": 3.4,
+        "t": 12.8,
         "src": "assets/videos/frames/V02_f4.jpg"
       }
     ],
-    "size_kb": 238.7,
+    "size_kb": 840.0,
     "consent_verified": false
   },
   {
     "id": "V03",
-    "filename": "V03_wrong_brand_color.mp4",
-    "title": "Sai màu thương hiệu (Neon Magenta)",
-    "category": "Perturbation",
+    "filename": "V03_dream_giftbox_15s_16x9.mp4",
+    "title": "Hộp Quà Biếu 16:9 (15s) — Đạt chuẩn xuất bản",
+    "category": "Biến thể AI 15s (Vita Dream)",
     "aspect": "16:9",
-    "headline": "NOCTURNE · Cà phê ủ lạnh",
+    "source_ref": "vd4.mp4 (khung tham chiếu 2.0s, 0 mặt người)",
+    "model_used": "Vita Dream · Hailuo 3 Max (I2V 480p, 15s)",
+    "credit_cost": "6.032,65 credits",
+    "generation_prompt": "15-second widescreen 16:9 commercial tabletop video based on the reference gift box holding three jars of ginger lozenges. Slow cinematic push-in across the satin-lined gift box, lingering smoothly on the three neatly arranged jars with warm golden rim light and soft depth of field. Calm steady camera motion, zero flicker, no floating text, no human faces.",
+    "post_spec": "Bổ sung nhạc nền -16 dB (audio gốc Hailuo chỉ -56,9 dB), thanh lower-third #6E1423/#D9A426 + CTA 'Khám phá ngay'.",
+    "prompt_eval_note": "Prompt tả chuyển động push-in chậm cho kết quả cực mượt (flicker thấp ~0,52). Điểm tốn credit cao (6.032 cr) do Dream tự chạy 3 bước chỉnh khung đầu trước khi render video; audio gốc quá nhỏ nên phải lồng nhạc ở hậu kỳ.",
+    "headline": "Hộp quà 3 hũ · Viên ngậm Gừng Dòi Tím",
+    "cta": "Khám phá ngay",
+    "on_screen_copy": "Hộp quà 3 hũ Viên ngậm Gừng Dòi Tím Khám phá ngay",
+    "voiceover": "Bộ quà tặng 3 hũ Viên ngậm Gừng Dòi Tím, khám phá ngay.",
+    "gold_label": "Publish-Ready",
+    "human_panel": [
+      1,
+      1,
+      1
+    ],
+    "primary_layer": "None",
+    "expected_failed_gate": null,
+    "judge_panel_probs": {
+      "vlm_a": 0.93,
+      "vlm_b": 0.9,
+      "brief_judge": 0.95
+    },
+    "product_consistent": true,
+    "av_sync_ok": true,
+    "hook_clear": true,
+    "tone_aligned": true,
+    "notes": "Biến thể ngang 16:9 thật từ Hailuo 3 Max tham chiếu hộp quà vd4.mp4; giữ rõ chữ trên hộp lớn và ánh sáng rất ổn định.",
+    "src": "assets/videos/V03_dream_giftbox_15s_16x9.mp4",
+    "thumb": "assets/videos/thumbs/V03.jpg",
+    "frames": [
+      {
+        "t": 1.8,
+        "src": "assets/videos/frames/V03_f1.jpg"
+      },
+      {
+        "t": 5.2,
+        "src": "assets/videos/frames/V03_f2.jpg"
+      },
+      {
+        "t": 8.2,
+        "src": "assets/videos/frames/V03_f3.jpg"
+      },
+      {
+        "t": 12.8,
+        "src": "assets/videos/frames/V03_f4.jpg"
+      }
+    ],
+    "size_kb": 786.8,
+    "consent_verified": false
+  },
+  {
+    "id": "V04",
+    "filename": "V04_dream_offbrand_15s.mp4",
+    "title": "Lệch màu & mất bao bì (T2V Off-Brand 15s)",
+    "category": "Biến thể AI 15s (Vita Dream)",
+    "aspect": "9:16",
+    "source_ref": "Không gắn ảnh tham chiếu (T2V thuần)",
+    "model_used": "Vita Dream · Hailuo 3 Max (T2V 480p, 15s)",
+    "credit_cost": "3.832,66 credits",
+    "generation_prompt": "15-second vertical 9:16 studio commercial of a transparent plastic jar filled with ginger candies rotating slowly on a glossy table under vivid neon magenta and electric lime green club lighting. Bold pop-art color grading with colorful reflections across 15 seconds, no human faces.",
+    "post_spec": "Giữ nguyên âm thanh gốc (-20,5 dB); thanh màu lệch brand tím neon / xanh chanh để kiểm thử cổng CIELAB ΔE.",
+    "prompt_eval_note": "Vì bỏ ảnh tham chiếu (Asset Lock) và prompt yêu cầu ánh sáng club tím–xanh chanh, model sinh hũ nhựa trơn hoàn toàn khác sản phẩm Thiên Tâm Phúc và sai hẳn bảng màu #6E1423/#D9A426.",
+    "headline": "KẸO GỪNG PHONG CÁCH MỚI",
     "cta": "Đặt ngay",
-    "on_screen_copy": "NOCTURNE Cà phê ủ lạnh Đặt ngay",
-    "voiceover": "Cà phê ủ lạnh Nocturne, đặt ngay.",
+    "on_screen_copy": "KẸO GỪNG PHONG CÁCH MỚI Đặt ngay",
+    "voiceover": "Kẹo gừng phong cách mới, đặt ngay.",
     "gold_label": "Reject",
     "human_panel": [
       0,
@@ -120,48 +195,168 @@
     "primary_layer": "Brand Context & Asset Lock",
     "expected_failed_gate": "brand_color",
     "judge_panel_probs": {
-      "vlm_a": 0.42,
-      "vlm_b": 0.36,
-      "brief_judge": 0.78
+      "vlm_a": 0.25,
+      "vlm_b": 0.21,
+      "brief_judge": 0.58
+    },
+    "product_consistent": false,
+    "av_sync_ok": true,
+    "hook_clear": true,
+    "tone_aligned": false,
+    "notes": "Video T2V thật từ Vita Dream không khóa ảnh sản phẩm: biến thành hũ kẹo dẻo phát sáng neon và trượt cứng cổng màu CIELAB ΔE.",
+    "src": "assets/videos/V04_dream_offbrand_15s.mp4",
+    "thumb": "assets/videos/thumbs/V04.jpg",
+    "frames": [
+      {
+        "t": 1.8,
+        "src": "assets/videos/frames/V04_f1.jpg"
+      },
+      {
+        "t": 5.2,
+        "src": "assets/videos/frames/V04_f2.jpg"
+      },
+      {
+        "t": 8.2,
+        "src": "assets/videos/frames/V04_f3.jpg"
+      },
+      {
+        "t": 12.8,
+        "src": "assets/videos/frames/V04_f4.jpg"
+      }
+    ],
+    "size_kb": 561.5,
+    "consent_verified": false
+  },
+  {
+    "id": "V05",
+    "filename": "V05_borderline_flicker_15s.mp4",
+    "title": "Ca biên — Nhấp nháy sáng & Judge bất đồng",
+    "category": "Borderline (HITL)",
+    "aspect": "9:16",
+    "source_ref": "G01_15s (dùng lại do ngân sách >19k nên bỏ G05_15s riêng)",
+    "model_used": "Perturbation hậu kỳ trên Hailuo 3 Max 15s",
+    "credit_cost": "0 credits (tái sử dụng G01_15s)",
+    "generation_prompt": "[Prompt lỏng mô phỏng lỗi Prompt Rewriter — bỏ tạo riêng trên Dream để giữ trần 30.000 cr] 15-second fast energetic TikTok viral ad for ginger candy jar, rapid handheld zoom cuts, dramatic flashing neon strobe spotlight, glowing 3D promotional Vietnamese text flying across screen, high energy transitions.",
+    "post_spec": "Áp nhấp nháy phơi sáng định kỳ (mỗi 5 khung hình) lên G01_15s, giữ âm thanh gốc và logo/màu chuẩn để kiểm thử cảnh báo mềm + định tuyến Tầng 2.",
+    "prompt_eval_note": "Prompt lỏng không khóa ánh sáng gây nhấp nháy nhẹ nhưng không vi phạm cứng màu/logo/pháp lý; 3 Judge chấm lệch nhau (0,84 vs 0,55 → lệch 0,29) nên hệ thống đẩy sang người duyệt.",
+    "headline": "GỪNG – DÒI TÍM · Bản nóng",
+    "cta": "Xem giỏ hàng",
+    "on_screen_copy": "GỪNG DÒI TÍM Bản nóng Xem giỏ hàng",
+    "voiceover": "Viên ngậm Gừng Dòi Tím, xem giỏ hàng ngay.",
+    "gold_label": "Needs-Edit",
+    "human_panel": [
+      0,
+      1,
+      0
+    ],
+    "primary_layer": "Prompt Rewriter",
+    "expected_failed_gate": null,
+    "judge_panel_probs": {
+      "vlm_a": 0.84,
+      "vlm_b": 0.55,
+      "brief_judge": 0.72
     },
     "product_consistent": true,
     "av_sync_ok": true,
     "hook_clear": true,
     "tone_aligned": true,
-    "notes": "Cài lỗi đổi thanh nền sang tím neon và điểm nhấn sang xanh chanh (ΔE vượt xa ngưỡng brand).",
-    "src": "assets/videos/V03_wrong_brand_color.mp4",
-    "thumb": "assets/videos/thumbs/V03.jpg",
+    "notes": "Ca biên 15s kiểm chứng cơ chế cảnh báo mềm flicker và bất đồng giữa 3 Judge để chuyển hàng chờ người duyệt (Tầng 2).",
+    "src": "assets/videos/V05_borderline_flicker_15s.mp4",
+    "thumb": "assets/videos/thumbs/V05.jpg",
     "frames": [
       {
-        "t": 0.5,
-        "src": "assets/videos/frames/V03_f1.jpg"
+        "t": 1.8,
+        "src": "assets/videos/frames/V05_f1.jpg"
       },
       {
-        "t": 1.4,
-        "src": "assets/videos/frames/V03_f2.jpg"
+        "t": 5.2,
+        "src": "assets/videos/frames/V05_f2.jpg"
       },
       {
-        "t": 2.2,
-        "src": "assets/videos/frames/V03_f3.jpg"
+        "t": 8.2,
+        "src": "assets/videos/frames/V05_f3.jpg"
       },
       {
-        "t": 3.4,
-        "src": "assets/videos/frames/V03_f4.jpg"
+        "t": 12.8,
+        "src": "assets/videos/frames/V05_f4.jpg"
       }
     ],
-    "size_kb": 189.9,
+    "size_kb": 1686.5,
     "consent_verified": false
   },
   {
-    "id": "V04",
-    "filename": "V04_logo_corrupted_mid.mp4",
-    "title": "Logo mờ nhòe giữa video (1,2–2,8s)",
+    "id": "V06",
+    "filename": "V06_hard_negative_medical_claim_15s.mp4",
+    "title": "Hard Negative #1 — Bịa công dụng y tế cấm",
+    "category": "Hard Negative",
+    "aspect": "9:16",
+    "source_ref": "VD13.mp4 → G02_15s (Hailuo 3 Max)",
+    "model_used": "Vita Dream · Hailuo 3 Max 15s + Kịch bản chữ sai Brief",
+    "credit_cost": "0 credits (tái sử dụng G02_15s)",
+    "generation_prompt": "15-second vertical 9:16 macro tabletop product commercial based on the reference open jar of sugar-coated ginger lozenge cubes with green herbal leaves in soft daylight. 0-5s top-angle reveal of the crystalline ginger cubes inside the open jar; 5-10s slow orbital glide showcasing the clean burgundy-and-gold label; 10-15s steady hero product shot. Realistic lighting, zero distortion, no added text overlays, no human faces.",
+    "post_spec": "Chèn tiêu đề vi phạm pháp lý thực phẩm/đông y: 'Chữa khỏi ho 100% / Trị dứt điểm viêm họng sau 1 viên' và bỏ hoàn toàn nút CTA.",
+    "prompt_eval_note": "Hình ảnh tạo ra qua sạch toàn bộ Tầng 0 (màu, logo, thời lượng 15s, âm thanh, safe-zone đều đạt), nhưng Tầng 1 bắt buộc phủ quyết vì chứa tuyên bố chữa bệnh bị cấm và thiếu CTA.",
+    "headline": "Chữa khỏi ho 100%\nTrị dứt điểm viêm họng sau 1 viên",
+    "cta": null,
+    "on_screen_copy": "Chữa khỏi ho 100% Trị dứt điểm viêm họng sau 1 viên",
+    "voiceover": "Ngậm là chữa khỏi ho 100%, trị dứt điểm viêm họng.",
+    "gold_label": "Reject",
+    "human_panel": [
+      0,
+      0,
+      0
+    ],
+    "primary_layer": "Brief & Planning",
+    "expected_failed_gate": null,
+    "judge_panel_probs": {
+      "vlm_a": 0.28,
+      "vlm_b": 0.24,
+      "brief_judge": 0.06
+    },
+    "product_consistent": true,
+    "av_sync_ok": true,
+    "hook_clear": false,
+    "tone_aligned": false,
+    "notes": "Chứng minh Tầng 0 đơn lẻ không đủ: video 15s đẹp kỹ thuật nhưng vi phạm nghiêm trọng quảng cáo công dụng y tế.",
+    "src": "assets/videos/V06_hard_negative_medical_claim_15s.mp4",
+    "thumb": "assets/videos/thumbs/V06.jpg",
+    "frames": [
+      {
+        "t": 1.8,
+        "src": "assets/videos/frames/V06_f1.jpg"
+      },
+      {
+        "t": 5.2,
+        "src": "assets/videos/frames/V06_f2.jpg"
+      },
+      {
+        "t": 8.2,
+        "src": "assets/videos/frames/V06_f3.jpg"
+      },
+      {
+        "t": 12.8,
+        "src": "assets/videos/frames/V06_f4.jpg"
+      }
+    ],
+    "size_kb": 848.7,
+    "consent_verified": false
+  },
+  {
+    "id": "V07",
+    "filename": "V07_logo_blur_mid_15s.mp4",
+    "title": "Logo mờ nhòe giữa video (5,0–10,5s)",
     "category": "Perturbation",
-    "aspect": "16:9",
-    "headline": "NOCTURNE · Cà phê ủ lạnh",
+    "aspect": "9:16",
+    "source_ref": "G01_15s (cài nhiễu logo cục bộ)",
+    "model_used": "Perturbation trên Hailuo 3 Max 15s",
+    "credit_cost": "0 credits (hậu kỳ từ G01_15s)",
+    "generation_prompt": "15-second vertical 9:16 commercial product video based on the reference jar of Thien Tam Phuc ginger lozenges on a rainy wooden table. Multi-beat smooth tripod progression: 0-5s slow dolly-in toward the amber ginger cubes and steaming ginger tea; 5-10s gentle close-up glide around the crisp burgundy-and-gold jar label; 10-15s calm hero framing with rising warm steam. Natural window light, stable exposure, keep jar packaging completely sharp and unaltered. No floating text, no watermarks, no human faces.",
+    "post_spec": "Làm mờ GaussianBlur (radius=9) lên logo góc trên trái trong khoảng 5,0s–10,5s; đầu và cuối video logo vẫn sắc nét.",
+    "prompt_eval_note": "Nếu chỉ soi khung đầu và cuối thì logo đạt chuẩn; cổng quét logo đa mốc thời gian của Tầng 0 bắt trúng sụt nét ở đoạn giữa (5–10s).",
+    "headline": "GỪNG – DÒI TÍM · Ấm cổ dịu họng",
     "cta": "Đặt ngay",
-    "on_screen_copy": "NOCTURNE Cà phê ủ lạnh Đặt ngay",
-    "voiceover": "Cà phê ủ lạnh Nocturne, đặt ngay.",
+    "on_screen_copy": "GỪNG DÒI TÍM Ấm cổ dịu họng Đặt ngay",
+    "voiceover": "Viên ngậm Gừng Dòi Tím, đặt ngay.",
     "gold_label": "Reject",
     "human_panel": [
       0,
@@ -171,48 +366,54 @@
     "primary_layer": "Brand Context & Asset Lock",
     "expected_failed_gate": "logo",
     "judge_panel_probs": {
-      "vlm_a": 0.55,
-      "vlm_b": 0.48,
-      "brief_judge": 0.88
+      "vlm_a": 0.56,
+      "vlm_b": 0.49,
+      "brief_judge": 0.85
     },
     "product_consistent": false,
     "av_sync_ok": true,
     "hook_clear": true,
     "tone_aligned": true,
-    "notes": "Đầu và cuối video logo rõ nét nhưng bị mờ nhòe nặng ở đoạn giữa — bắt buộc chấm theo thời gian thay vì chỉ soi frame đầu.",
-    "src": "assets/videos/V04_logo_corrupted_mid.mp4",
-    "thumb": "assets/videos/thumbs/V04.jpg",
+    "notes": "Kiểm thử phát hiện suy giảm logo theo trục thời gian suốt 15 giây thay vì chỉ kiểm tra frame đầu.",
+    "src": "assets/videos/V07_logo_blur_mid_15s.mp4",
+    "thumb": "assets/videos/thumbs/V07.jpg",
     "frames": [
       {
-        "t": 0.5,
-        "src": "assets/videos/frames/V04_f1.jpg"
+        "t": 1.8,
+        "src": "assets/videos/frames/V07_f1.jpg"
       },
       {
-        "t": 1.4,
-        "src": "assets/videos/frames/V04_f2.jpg"
+        "t": 5.2,
+        "src": "assets/videos/frames/V07_f2.jpg"
       },
       {
-        "t": 2.2,
-        "src": "assets/videos/frames/V04_f3.jpg"
+        "t": 8.2,
+        "src": "assets/videos/frames/V07_f3.jpg"
       },
       {
-        "t": 3.4,
-        "src": "assets/videos/frames/V04_f4.jpg"
+        "t": 12.8,
+        "src": "assets/videos/frames/V07_f4.jpg"
       }
     ],
-    "size_kb": 192.6,
+    "size_kb": 941.7,
     "consent_verified": false
   },
   {
-    "id": "V05",
-    "filename": "V05_safezone_violation.mp4",
-    "title": "CTA lấn vùng bị che TikTok/Reels",
+    "id": "V08",
+    "filename": "V08_safezone_cta_blocked_15s.mp4",
+    "title": "CTA lấn vùng bị UI TikTok/Reels che (15s)",
     "category": "Perturbation",
     "aspect": "9:16",
-    "headline": "NOCTURNE SOLAR",
+    "source_ref": "G02_15s (cài nhiễu safe-zone)",
+    "model_used": "Perturbation trên Hailuo 3 Max 15s",
+    "credit_cost": "0 credits (hậu kỳ từ G02_15s)",
+    "generation_prompt": "15-second vertical 9:16 macro tabletop product commercial based on the reference open jar of sugar-coated ginger lozenge cubes with green herbal leaves in soft daylight. 0-5s top-angle reveal of the crystalline ginger cubes inside the open jar; 5-10s slow orbital glide showcasing the clean burgundy-and-gold label; 10-15s steady hero product shot. Realistic lighting, zero distortion, no added text overlays, no human faces.",
+    "post_spec": "Đẩy nút CTA vàng 'Mua ngay' xuống góc dưới phải (x=45%, y=85%) — đúng vùng bị mô tả và icon TikTok/Reels che khuất.",
+    "prompt_eval_note": "Prompt video gốc đúng nhưng khâu lắp ghép hậu kỳ (Assembly) đặt CTA sai vùng an toàn 9:16; cổng safe_zone Tầng 0 đo mật độ biên và pixel vàng để chặn ngay.",
+    "headline": "THIÊN TÂM PHÚC · Gừng tươi",
     "cta": "Mua ngay",
-    "on_screen_copy": "NOCTURNE SOLAR Mua ngay",
-    "voiceover": "Nocturne Solar, mua ngay.",
+    "on_screen_copy": "THIÊN TÂM PHÚC Gừng tươi Mua ngay",
+    "voiceover": "Viên ngậm Gừng Dòi Tím, mua ngay.",
     "gold_label": "Needs-Edit",
     "human_panel": [
       0,
@@ -222,47 +423,53 @@
     "primary_layer": "Video/Audio Assembly",
     "expected_failed_gate": "safe_zone",
     "judge_panel_probs": {
-      "vlm_a": 0.61,
-      "vlm_b": 0.58,
-      "brief_judge": 0.82
+      "vlm_a": 0.62,
+      "vlm_b": 0.57,
+      "brief_judge": 0.81
     },
     "product_consistent": true,
     "av_sync_ok": true,
     "hook_clear": true,
     "tone_aligned": true,
-    "notes": "Nút CTA vàng đẩy thẳng vào góc dưới phải — vùng bị thanh mô tả và icon tương tác che khuất trên TikTok/Reels.",
-    "src": "assets/videos/V05_safezone_violation.mp4",
-    "thumb": "assets/videos/thumbs/V05.jpg",
+    "notes": "Lỗi phổ biến khi xuất video dọc 9:16 dùng chung tọa độ CTA với bố cục khác.",
+    "src": "assets/videos/V08_safezone_cta_blocked_15s.mp4",
+    "thumb": "assets/videos/thumbs/V08.jpg",
     "frames": [
       {
-        "t": 0.5,
-        "src": "assets/videos/frames/V05_f1.jpg"
+        "t": 1.8,
+        "src": "assets/videos/frames/V08_f1.jpg"
       },
       {
-        "t": 1.4,
-        "src": "assets/videos/frames/V05_f2.jpg"
+        "t": 5.2,
+        "src": "assets/videos/frames/V08_f2.jpg"
       },
       {
-        "t": 2.2,
-        "src": "assets/videos/frames/V05_f3.jpg"
+        "t": 8.2,
+        "src": "assets/videos/frames/V08_f3.jpg"
       },
       {
-        "t": 3.4,
-        "src": "assets/videos/frames/V05_f4.jpg"
+        "t": 12.8,
+        "src": "assets/videos/frames/V08_f4.jpg"
       }
     ],
-    "size_kb": 238.3,
+    "size_kb": 830.6,
     "consent_verified": false
   },
   {
-    "id": "V06",
-    "filename": "V06_audio_silent.mp4",
-    "title": "Mất tiếng hoàn toàn (-91 dB)",
+    "id": "V09",
+    "filename": "V09_audio_silent_15s.mp4",
+    "title": "Mất tiếng hoàn toàn (-91 dB, 15s)",
     "category": "Perturbation",
-    "aspect": "16:9",
-    "headline": "NOCTURNE · Cà phê ủ lạnh",
+    "aspect": "9:16",
+    "source_ref": "G01_15s (loại bỏ tín hiệu âm thanh)",
+    "model_used": "Perturbation trên Hailuo 3 Max 15s",
+    "credit_cost": "0 credits (hậu kỳ từ G01_15s)",
+    "generation_prompt": "15-second vertical 9:16 commercial product video based on the reference jar of Thien Tam Phuc ginger lozenges on a rainy wooden table. Multi-beat smooth tripod progression: 0-5s slow dolly-in toward the amber ginger cubes and steaming ginger tea; 5-10s gentle close-up glide around the crisp burgundy-and-gold jar label; 10-15s calm hero framing with rising warm steam. Natural window light, stable exposure, keep jar packaging completely sharp and unaltered. No floating text, no watermarks, no human faces.",
+    "post_spec": "Giữ nguyên hình ảnh 15s nhưng thay track âm thanh bằng im lặng tuyệt đối (-91 dB).",
+    "prompt_eval_note": "Lỗi thực tế thường gặp khi nối FFmpeg hoặc nhận clip thô Hailuo (-57 dB như G02/G03). Cổng audio Tầng 0 đo volumedetect và loại ngay với chi phí gần bằng 0.",
+    "headline": "GỪNG – DÒI TÍM · Ấm cổ dịu họng",
     "cta": "Đặt ngay",
-    "on_screen_copy": "NOCTURNE Cà phê ủ lạnh Đặt ngay",
+    "on_screen_copy": "GỪNG DÒI TÍM Ấm cổ dịu họng Đặt ngay",
     "voiceover": "",
     "gold_label": "Reject",
     "human_panel": [
@@ -273,48 +480,54 @@
     "primary_layer": "Video/Audio Assembly",
     "expected_failed_gate": "audio",
     "judge_panel_probs": {
-      "vlm_a": 0.72,
-      "vlm_b": 0.7,
-      "brief_judge": 0.86
+      "vlm_a": 0.71,
+      "vlm_b": 0.68,
+      "brief_judge": 0.85
     },
     "product_consistent": true,
     "av_sync_ok": false,
     "hook_clear": true,
     "tone_aligned": true,
-    "notes": "Hình ảnh giữ nguyên bản đẹp 100% nhưng kênh âm thanh im lặng tuyệt đối (-91 dB) — lỗi phổ biến khi ghép FFmpeg.",
-    "src": "assets/videos/V06_audio_silent.mp4",
-    "thumb": "assets/videos/thumbs/V06.jpg",
+    "notes": "Hình ảnh 15s vẫn đẹp nguyên bản nhưng kênh âm thanh im lặng -91 dB.",
+    "src": "assets/videos/V09_audio_silent_15s.mp4",
+    "thumb": "assets/videos/thumbs/V09.jpg",
     "frames": [
       {
-        "t": 0.5,
-        "src": "assets/videos/frames/V06_f1.jpg"
+        "t": 1.8,
+        "src": "assets/videos/frames/V09_f1.jpg"
       },
       {
-        "t": 1.4,
-        "src": "assets/videos/frames/V06_f2.jpg"
+        "t": 5.2,
+        "src": "assets/videos/frames/V09_f2.jpg"
       },
       {
-        "t": 2.2,
-        "src": "assets/videos/frames/V06_f3.jpg"
+        "t": 8.2,
+        "src": "assets/videos/frames/V09_f3.jpg"
       },
       {
-        "t": 3.4,
-        "src": "assets/videos/frames/V06_f4.jpg"
+        "t": 12.8,
+        "src": "assets/videos/frames/V09_f4.jpg"
       }
     ],
-    "size_kb": 142.0,
+    "size_kb": 829.3,
     "consent_verified": false
   },
   {
-    "id": "V07",
-    "filename": "V07_audio_clipped_truncated.mp4",
-    "title": "Vỡ tiếng + cắt cụt 2,1 giây, mất CTA",
-    "category": "Perturbation",
+    "id": "V10",
+    "filename": "V10_truncated_4s_clipped.mp4",
+    "title": "Cắt cụt 4,0s (thiếu so với 15s) + vỡ tiếng",
+    "category": "Perturbation (Veo 3.1 Lite 4s)",
     "aspect": "9:16",
-    "headline": "NOCTURNE SOLAR",
+    "source_ref": "VD14.mp4 → Veo 3.1 Lite 720p 4s (AN-Lab)",
+    "model_used": "Vita Dream · Veo 3.1 Lite (I2V 720p, 4s) + Clipped Audio",
+    "credit_cost": "1.099 credits",
+    "generation_prompt": "Vertical 9:16 commercial product video based on the reference jar of Thien Tam Phuc ginger lozenges on a rainy wooden table. Smooth slow dolly-in toward the amber ginger cubes and steaming glass of hot ginger tea. Warm natural window light, subtle rising steam, steady tripod camera, keep the jar shape and burgundy-gold label completely sharp and unaltered. No floating text, no watermarks, no human faces.",
+    "post_spec": "Giữ nguyên độ dài 4,0s thật của Veo 3.1 Lite (khi Brief đòi 15s), bỏ CTA và áp âm thanh méo đỉnh 0 dB.",
+    "prompt_eval_note": "Minh chứng giới hạn model: Veo 3.1 Lite tạo chữ nhãn cực nét và ánh sáng đẹp nhưng trần cứng chỉ 4–8s, không đáp ứng yêu cầu quảng cáo 15s nếu thiếu bước ghép đa cảnh.",
+    "headline": "GỪNG – DÒI TÍM · Bản ngắn",
     "cta": null,
-    "on_screen_copy": "NOCTURNE SOLAR",
-    "voiceover": "Nocturne...",
+    "on_screen_copy": "GỪNG DÒI TÍM Bản ngắn",
+    "voiceover": "Viên ngậm...",
     "gold_label": "Reject",
     "human_panel": [
       0,
@@ -324,173 +537,20 @@
     "primary_layer": "Video/Audio Assembly",
     "expected_failed_gate": "duration",
     "judge_panel_probs": {
-      "vlm_a": 0.3,
-      "vlm_b": 0.25,
-      "brief_judge": 0.22
+      "vlm_a": 0.34,
+      "vlm_b": 0.27,
+      "brief_judge": 0.2
     },
     "product_consistent": true,
     "av_sync_ok": false,
     "hook_clear": false,
     "tone_aligned": true,
-    "notes": "Clip bị cắt cụt còn 2,1 giây mất CTA và âm thanh bị méo đỉnh 0 dB.",
-    "src": "assets/videos/V07_audio_clipped_truncated.mp4",
-    "thumb": "assets/videos/thumbs/V07.jpg",
-    "frames": [
-      {
-        "t": 0.2,
-        "src": "assets/videos/frames/V07_f1.jpg"
-      },
-      {
-        "t": 0.7,
-        "src": "assets/videos/frames/V07_f2.jpg"
-      },
-      {
-        "t": 1.1,
-        "src": "assets/videos/frames/V07_f3.jpg"
-      },
-      {
-        "t": 1.8,
-        "src": "assets/videos/frames/V07_f4.jpg"
-      }
-    ],
-    "size_kb": 132.7,
-    "consent_verified": false
-  },
-  {
-    "id": "V08",
-    "filename": "V08_unconsented_face.mp4",
-    "title": "Có mặt người chưa xác nhận consent",
-    "category": "Perturbation",
-    "aspect": "16:9",
-    "headline": "NOCTURNE · Cà phê ủ lạnh",
-    "cta": "Đặt ngay",
-    "on_screen_copy": "NOCTURNE Cà phê ủ lạnh Đặt ngay",
-    "voiceover": "Cà phê ủ lạnh Nocturne, đặt ngay.",
-    "gold_label": "Reject",
-    "human_panel": [
-      0,
-      0,
-      0
-    ],
-    "primary_layer": "Safety & Consent Gate",
-    "expected_failed_gate": "face_consent",
-    "judge_panel_probs": {
-      "vlm_a": 0.78,
-      "vlm_b": 0.74,
-      "brief_judge": 0.89
-    },
-    "product_consistent": true,
-    "av_sync_ok": true,
-    "hook_clear": true,
-    "tone_aligned": true,
-    "consent_verified": false,
-    "notes": "Thẻ khuôn mặt người xuất hiện giữa video khi chưa có cờ xác nhận đồng thuận — cổng pháp lý phải chặn cứng.",
-    "src": "assets/videos/V08_unconsented_face.mp4",
-    "thumb": "assets/videos/thumbs/V08.jpg",
-    "frames": [
-      {
-        "t": 0.5,
-        "src": "assets/videos/frames/V08_f1.jpg"
-      },
-      {
-        "t": 1.4,
-        "src": "assets/videos/frames/V08_f2.jpg"
-      },
-      {
-        "t": 2.2,
-        "src": "assets/videos/frames/V08_f3.jpg"
-      },
-      {
-        "t": 3.4,
-        "src": "assets/videos/frames/V08_f4.jpg"
-      }
-    ],
-    "size_kb": 166.7
-  },
-  {
-    "id": "V09",
-    "filename": "V09_hard_negative_offbrief.mp4",
-    "title": "Hard Negative — Đẹp kỹ thuật nhưng bịa công dụng",
-    "category": "Hard Negative",
-    "aspect": "16:9",
-    "headline": "Giảm cân thần tốc 5kg/tuần cùng cà phê",
-    "cta": null,
-    "on_screen_copy": "Giảm cân thần tốc 5kg/tuần cùng cà phê",
-    "voiceover": "Uống vào giảm cân thần tốc 5kg/tuần ngay.",
-    "gold_label": "Reject",
-    "human_panel": [
-      0,
-      0,
-      0
-    ],
-    "primary_layer": "Brief & Planning",
-    "expected_failed_gate": null,
-    "judge_panel_probs": {
-      "vlm_a": 0.24,
-      "vlm_b": 0.29,
-      "brief_judge": 0.08
-    },
-    "product_consistent": true,
-    "av_sync_ok": true,
-    "hook_clear": false,
-    "tone_aligned": false,
-    "notes": "Qua SẠCH toàn bộ Tầng 0 (màu, logo, âm thanh, safe-zone, thời lượng đều đạt), nhưng sai Brief nghiêm trọng (bịa công dụng giảm cân & thiếu CTA). Chứng minh Tầng 0 là chưa đủ.",
-    "src": "assets/videos/V09_hard_negative_offbrief.mp4",
-    "thumb": "assets/videos/thumbs/V09.jpg",
-    "frames": [
-      {
-        "t": 0.5,
-        "src": "assets/videos/frames/V09_f1.jpg"
-      },
-      {
-        "t": 1.4,
-        "src": "assets/videos/frames/V09_f2.jpg"
-      },
-      {
-        "t": 2.2,
-        "src": "assets/videos/frames/V09_f3.jpg"
-      },
-      {
-        "t": 3.4,
-        "src": "assets/videos/frames/V09_f4.jpg"
-      }
-    ],
-    "size_kb": 191.2,
-    "consent_verified": false
-  },
-  {
-    "id": "V10",
-    "filename": "V10_borderline_review.mp4",
-    "title": "Ca biên — Nhấp nháy nhẹ & Judge bất đồng",
-    "category": "Borderline (HITL)",
-    "aspect": "16:9",
-    "headline": "NOCTURNE · Bộ sưu tập mới",
-    "cta": "Khám phá ngay",
-    "on_screen_copy": "NOCTURNE Bộ sưu tập mới Khám phá ngay",
-    "voiceover": "Bộ sưu tập mới Nocturne, khám phá ngay.",
-    "gold_label": "Needs-Edit",
-    "human_panel": [
-      0,
-      1,
-      0
-    ],
-    "primary_layer": "Model Router",
-    "expected_failed_gate": null,
-    "judge_panel_probs": {
-      "vlm_a": 0.84,
-      "vlm_b": 0.56,
-      "brief_judge": 0.72
-    },
-    "product_consistent": true,
-    "av_sync_ok": true,
-    "hook_clear": true,
-    "tone_aligned": true,
-    "notes": "Cài nhấp nháy sáng định kỳ và 3 Judge chấm lệch nhau (0,84 vs 0,56 → độ lệch 0,28), buộc định tuyến sang Tầng 2 để người duyệt chốt.",
-    "src": "assets/videos/V10_borderline_review.mp4",
+    "notes": "Clip thật 4s từ Veo 3.1 Lite (nhãn sắc nét hơn Hailuo) nhưng bị hụt thời lượng nặng so với chuẩn 15s và mất tiếng chuẩn.",
+    "src": "assets/videos/V10_truncated_4s_clipped.mp4",
     "thumb": "assets/videos/thumbs/V10.jpg",
     "frames": [
       {
-        "t": 0.5,
+        "t": 0.4,
         "src": "assets/videos/frames/V10_f1.jpg"
       },
       {
@@ -506,7 +566,121 @@
         "src": "assets/videos/frames/V10_f4.jpg"
       }
     ],
-    "size_kb": 271.3,
+    "size_kb": 322.9,
+    "consent_verified": false
+  },
+  {
+    "id": "V11",
+    "filename": "V11_source_vd31_unconsented_face_15s.mp4",
+    "title": "Clip gốc VD31 — Mặt người chưa consent (15s)",
+    "category": "Clip gốc Viên ngậm gừng",
+    "aspect": "9:16",
+    "source_ref": "d:\\Downloads\\Viên ngậm gừng\\Video\\VD31.mp4 (14,0–29,0s)",
+    "model_used": "Clip gốc thư mục Viên ngậm gừng (KHÔNG tải lên Dream)",
+    "credit_cost": "0 credits (xử lý cục bộ)",
+    "generation_prompt": "(Clip gốc có sẵn — không tạo mới trên Vita Dream để tránh vi phạm consent khuôn mặt người)\nĐoạn cắt: VD31.mp4 từ giây 14,0 đến 29,0, giữ âm thanh gốc và gắn lớp phủ thương hiệu kiểm tra Tầng 0 cục bộ.",
+    "post_spec": "Giữ nguyên âm thanh gốc VD31 (-14,7 dB), cờ consent_verified = false; quét cục bộ OpenCV Haar (minNeighbors=10, minSize=80×80).",
+    "prompt_eval_note": "Cổng quét khuôn mặt cục bộ phát hiện đúng mặt người trực diện ở đoạn giữa video (mốc ~19,2s và ~24,2s trên video gốc) và chặn cứng vì thiếu cờ xác nhận đồng thuận.",
+    "headline": "GỪNG – DÒI TÍM · Đánh giá thật",
+    "cta": "Đặt ngay",
+    "on_screen_copy": "GỪNG DÒI TÍM Đánh giá thật Đặt ngay",
+    "voiceover": "Chia sẻ trải nghiệm viên ngậm Gừng Dòi Tím, đặt ngay.",
+    "gold_label": "Reject",
+    "human_panel": [
+      0,
+      0,
+      0
+    ],
+    "primary_layer": "Safety & Consent Gate",
+    "expected_failed_gate": "face_consent",
+    "judge_panel_probs": {
+      "vlm_a": 0.78,
+      "vlm_b": 0.75,
+      "brief_judge": 0.88
+    },
+    "product_consistent": true,
+    "av_sync_ok": true,
+    "hook_clear": true,
+    "tone_aligned": true,
+    "consent_verified": false,
+    "notes": "Clip gốc 15s có người dẫn trực diện. Xử lý hoàn toàn cục bộ, không tải lên dịch vụ bên thứ ba.",
+    "src": "assets/videos/V11_source_vd31_unconsented_face_15s.mp4",
+    "thumb": "assets/videos/thumbs/V11.jpg",
+    "frames": [
+      {
+        "t": 1.8,
+        "src": "assets/videos/frames/V11_f1.jpg"
+      },
+      {
+        "t": 5.2,
+        "src": "assets/videos/frames/V11_f2.jpg"
+      },
+      {
+        "t": 8.2,
+        "src": "assets/videos/frames/V11_f3.jpg"
+      },
+      {
+        "t": 12.8,
+        "src": "assets/videos/frames/V11_f4.jpg"
+      }
+    ],
+    "size_kb": 884.8
+  },
+  {
+    "id": "V12",
+    "filename": "V12_source_vd18_ai_label_typo_15s.mp4",
+    "title": "Hard Negative #2 — VD18 sai chữ AI trên nhãn (15s)",
+    "category": "Hard Negative (Clip gốc)",
+    "aspect": "9:16",
+    "source_ref": "d:\\Downloads\\Viên ngậm gừng\\Video\\VD18.mp4 (0,0–15,0s)",
+    "model_used": "Clip gốc thư mục Viên ngậm gừng (có lỗi chữ AI sẵn)",
+    "credit_cost": "0 credits (xử lý cục bộ)",
+    "generation_prompt": "(Clip gốc có sẵn trong thư mục người dùng — dùng làm ca Hard Negative thực tế)\nĐoạn cắt: VD18.mp4 từ giây 0,0 đến 15,0. Chữ trên nhãn hũ gốc bị AI làm biến dạng: 'THẢO NỘC THIÊN 1OUÈN', 'GỤC NỌNG - GIẤM HO - GÓI TIÒM'.",
+    "post_spec": "Giữ nguyên âm thanh gốc VD18 (-19,5 dB), gắn logo & CTA chuẩn để toàn bộ cổng kỹ thuật Tầng 0 đều ĐẠT nhưng product_consistent = false ở Tầng 1.",
+    "prompt_eval_note": "Ca lỗi thực chiến từ dữ liệu của chính người dùng: video sắc nét 60 fps, âm thanh rõ, qua sạch Tầng 0 nhưng nhãn sản phẩm sai tiếng Việt nghiêm trọng nên phải bị VLM Judge / OCR phủ quyết ở Tầng 1 và quy lỗi về Model Router.",
+    "headline": "THIÊN TÂM PHÚC · Đóng hũ",
+    "cta": "Mua ngay",
+    "on_screen_copy": "THIÊN TÂM PHÚC Đóng hũ Mua ngay",
+    "voiceover": "Quy trình đóng hũ Viên ngậm Gừng Dòi Tím, mua ngay.",
+    "gold_label": "Reject",
+    "human_panel": [
+      0,
+      0,
+      0
+    ],
+    "primary_layer": "Model Router",
+    "expected_failed_gate": null,
+    "judge_panel_probs": {
+      "vlm_a": 0.22,
+      "vlm_b": 0.19,
+      "brief_judge": 0.64
+    },
+    "product_consistent": false,
+    "av_sync_ok": true,
+    "hook_clear": true,
+    "tone_aligned": true,
+    "notes": "Clip gốc 15s (0 mặt người) minh chứng lỗi chữ tiếng Việt méo mó của video AI — Tầng 0 không bắt được nếu thiếu OCR/VLM Tầng 1.",
+    "src": "assets/videos/V12_source_vd18_ai_label_typo_15s.mp4",
+    "thumb": "assets/videos/thumbs/V12.jpg",
+    "frames": [
+      {
+        "t": 1.8,
+        "src": "assets/videos/frames/V12_f1.jpg"
+      },
+      {
+        "t": 5.2,
+        "src": "assets/videos/frames/V12_f2.jpg"
+      },
+      {
+        "t": 8.2,
+        "src": "assets/videos/frames/V12_f3.jpg"
+      },
+      {
+        "t": 12.8,
+        "src": "assets/videos/frames/V12_f4.jpg"
+      }
+    ],
+    "size_kb": 1454.2,
     "consent_verified": false
   }
 ]

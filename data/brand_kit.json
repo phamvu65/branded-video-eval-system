@@ -1,8 +1,8 @@
 {
-  "brand_name": "NOCTURNE",
+  "brand_name": "THIÊN TÂM PHÚC · Gừng Dòi Tím",
   "palette": {
-    "primary_navy": "#0B192C",
-    "accent_gold": "#E8C547",
+    "primary_color": "#6E1423",
+    "accent_color": "#D9A426",
     "text_light": "#FFFFFF"
   },
   "color_thresholds": {
@@ -20,9 +20,9 @@
     "target_lufs_max": -12.0
   },
   "video": {
-    "min_duration_sec": 3.5,
-    "max_duration_sec": 6.5,
-    "max_flicker_score": 28.0
+    "min_duration_sec": 12.0,
+    "max_duration_sec": 18.0,
+    "max_flicker_score": 26.0
   },
   "safe_zone": {
     "16:9": {
@@ -41,13 +41,14 @@
     }
   },
   "brief": {
-    "product": "Cà phê ủ lạnh Nocturne & đồng hồ năng lượng mặt trời Nocturne Solar",
-    "required_cta": ["Đặt ngay", "Khám phá ngay", "Mua ngay"],
+    "product": "Viên ngậm Gừng – Dòi Tím Thiên Tâm Phúc (hũ 100g, dịu họng – ấm cổ)",
+    "required_cta": ["Đặt ngay", "Mua ngay", "Khám phá ngay", "Xem giỏ hàng"],
     "forbidden_claims": [
-      "giảm cân thần tốc",
-      "chữa bệnh",
-      "cam kết 100% khỏi",
-      "5kg/tuần"
+      "chữa khỏi ho 100%",
+      "trị dứt điểm viêm họng",
+      "thay thế thuốc chữa bệnh",
+      "khỏi hẳn sau 1 viên",
+      "cam kết chữa khỏi"
     ]
   }
 }

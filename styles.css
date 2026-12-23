@@ -443,6 +443,99 @@ pre.code-block {
   margin-top: 24px;
 }
 
+.prompt-card {
+  margin-top: 18px;
+  border: 1px solid var(--border);
+  border-left: 4px solid #6e1423;
+  border-radius: 10px;
+  background: #fafafa;
+  padding: 14px 16px;
+}
+
+.prompt-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+  margin-bottom: 10px;
+}
+
+.prompt-header h3 {
+  margin: 0;
+  font-size: 1.04rem;
+  color: #6e1423;
+}
+
+.prompt-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  font-size: 0.88rem;
+  color: var(--muted);
+  margin-bottom: 10px;
+}
+
+.prompt-meta strong { color: var(--text); }
+
+.prompt-box {
+  margin: 0;
+  background: #18181b;
+  color: #f4f4f5;
+  padding: 12px 14px;
+  border-radius: 8px;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.83rem;
+  line-height: 1.5;
+  white-space: pre-wrap;
+  word-break: break-word;
+}
+
+.copy-btn {
+  padding: 5px 12px;
+  border: 1px solid var(--border);
+  background: #ffffff;
+  color: var(--text);
+  border-radius: 7px;
+  font-family: inherit;
+  font-size: 0.85rem;
+  font-weight: 700;
+  cursor: pointer;
+  transition: background 0.15s, border-color 0.15s;
+}
+
+.copy-btn:hover {
+  background: var(--accent-soft);
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.copy-btn.copied {
+  background: var(--pass-bg);
+  border-color: #86efac;
+  color: var(--pass);
+}
+
+.prompt-subgrid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.prompt-note-box {
+  background: #ffffff;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 9px 12px;
+  font-size: 0.88rem;
+  line-height: 1.45;
+}
+
+@media (max-width: 980px) {
+  .prompt-subgrid { grid-template-columns: 1fr; }
+}
+
 @media (max-width: 980px) {
   .topbar { position: static; }
   .tab-btn { padding: 8px 11px; font-size: 0.9rem; }

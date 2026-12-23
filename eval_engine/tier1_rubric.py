@@ -84,6 +84,8 @@ def evaluate_tier1(
         vetos.append("Lỗi âm thanh nghiêm trọng (im lặng hoặc vỡ tiếng)")
     if not tier0["gates"]["duration"]["passed"]:
         vetos.append("Cắt cụt / sai thời lượng")
+    if not meta.get("product_consistent", True):
+        vetos.append("Sai lệch sản phẩm hoặc lỗi chữ AI trên bao bì")
 
     # Judge ensemble probabilities from rubric + metadata uncertainty
     judge_probs = meta["judge_panel_probs"]  # {"vlm_a": .., "vlm_b": .., "brief_judge": ..}

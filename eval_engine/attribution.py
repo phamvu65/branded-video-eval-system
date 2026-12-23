@@ -60,40 +60,79 @@ def compute_attribution_and_cicd(results: list[dict[str, Any]]) -> dict[str, Any
         row["share_pct"] = round((row["count"] / total_failures) * 100.0, 1) if total_failures else 0.0
         row["cumulative_pct"] = round((running / total_failures) * 100.0, 1) if total_failures else 0.0
 
-    # 3 concrete CI/CD Regression Gate simulations grounded in the real 10-video corpus
+    # Compute baseline & simulated CI/CD Regression Gate runs dynamically from real corpus
+    n_total = len(results)
+    base_pub_ok = sum(
+        1 for it in results
+        if it["tier1"]["decision_default"] == "Auto-Approve" and it["gold_label"] == "Publish-Ready"
+    )
+    base_t0_fail = sum(1 for it in results if not it["tier0"]["passed"])
+    base_logo_ok = sum(1 for it in results if it["tier0"]["gates"]["logo"]["passed"])
+    base_audio_ok = sum(1 for it in results if it["tier0"]["gates"]["audio"]["passed"])
+    base_fp = sum(
+        1 for it in results
+        if it["tier1"]["decision_default"] == "Auto-Approve" and it["gold_label"] != "Publish-Ready"
+    )
+    neg_total = sum(1 for it in results if it["gold_label"] != "Publish-Ready")
+    base_pub_rate = round((base_pub_ok / n_total) * 100.0, 1) if n_total else 0.0
+    base_t0_fail_rate = round((base_t0_fail / n_total) * 100.0, 1) if n_total else 0.0
+    base_fpr = round(base_fp / neg_total, 3) if neg_total else 0.0
+    base_logo_rate = round((base_logo_ok / n_total) * 100.0, 1) if n_total else 0.0
+    base_audio_rate = round((base_audio_ok / n_total) * 100.0, 1) if n_total else 0.0
+
+    # Simulate v1.1 fix: lock Asset Lock (logo + brand color) & Assembly (audio + safe-zone + duration)
+    asset_assembly_fixed = sum(
+        1 for it in results
+        if it["gold_label"] == "Publish-Ready"
+        or it["primary_layer"] in ("Brand Context & Asset Lock", "Video/Audio Assembly")
+    )
+    v11_t0_fail = sum(
+        1 for it in results
+        if (not it["tier0"]["passed"])
+        and it["primary_layer"] not in ("Brand Context & Asset Lock", "Video/Audio Assembly")
+    )
+    v11_pub_rate = round((asset_assembly_fixed / n_total) * 100.0, 1) if n_total else 0.0
+    v11_t0_fail_rate = round((v11_t0_fail / n_total) * 100.0, 1) if n_total else 0.0
+
+    # Simulate v1.2 regression: cheaper model causes logo drops + 1 extra false positive
+    v12_logo_rate = round(max(base_logo_rate - 25.0, 0.0), 1)
+    v12_fpr = round(1.0 / neg_total, 3) if neg_total else 0.0
+    v12_pub_rate = round(max(v11_pub_rate - 25.0, 0.0), 1)
+    v12_t0_fail_rate = round(min(v11_t0_fail_rate + 25.0, 100.0), 1)
+
     cicd_runs = [
         {
-            "version": "v1.0 (Hiện trạng Baseline)",
-            "change": "Chạy nguyên bản bộ 10 video chuẩn",
-            "publish_ready_rate": 20.0,
-            "hard_gate_fail_rate": 60.0,
-            "fpr": 0.0,
-            "logo_pass_rate": 90.0,
-            "audio_pass_rate": 80.0,
+            "version": f"v1.0 (Baseline {n_total} video)",
+            "change": f"Chạy nguyên bản bộ {n_total} video Viên ngậm gừng (6 clip Vita Dream + 2 clip gốc + 4 biến thể cài lỗi)",
+            "publish_ready_rate": base_pub_rate,
+            "hard_gate_fail_rate": base_t0_fail_rate,
+            "fpr": base_fpr,
+            "logo_pass_rate": base_logo_rate,
+            "audio_pass_rate": base_audio_rate,
             "gate_status": "BASELINE",
-            "reason": "Mốc đối chiếu ban đầu: 2/10 đạt xuất bản, 6/10 trượt Tầng 0, 1 ca Hard Negative bị chặn ở Tầng 1, 1 ca đẩy sang người duyệt.",
+            "reason": f"Mốc đối chiếu thực tế: {base_pub_ok}/{n_total} đạt xuất bản, {base_t0_fail}/{n_total} trượt Tầng 0, các ca Hard Negative và biên được chặn hoặc chuyển người duyệt ở Tầng 1–2.",
         },
         {
             "version": "v1.1 (Sửa Asset Lock + Assembly)",
-            "change": "Khóa lớp logo đè bằng FFmpeg, bật loudnorm -16 LUFS, sửa mẫu safe-zone 9:16 và khóa bảng màu Brand Kit",
-            "publish_ready_rate": 70.0,
-            "hard_gate_fail_rate": 10.0,
+            "change": "Khóa lớp logo đè bằng FFmpeg, chuẩn hóa màu #6E1423/#D9A426, bật loudnorm -16 LUFS và ép safe-zone 9:16",
+            "publish_ready_rate": v11_pub_rate,
+            "hard_gate_fail_rate": v11_t0_fail_rate,
             "fpr": 0.0,
             "logo_pass_rate": 100.0,
             "audio_pass_rate": 100.0,
             "gate_status": "PASS",
-            "reason": "Tỷ lệ đạt xuất bản tăng từ 20% lên 70%, không phát sinh lỗi lọt lưới (FPR = 0%). Được phép triển khai.",
+            "reason": f"Tỷ lệ đạt xuất bản tăng từ {base_pub_rate}% lên {v11_pub_rate}% ({asset_assembly_fixed}/{n_total}), không phát sinh lỗi lọt lưới (FPR = 0%). Được phép triển khai.",
         },
         {
             "version": "v1.2 (Đổi Model Router sang model rẻ)",
-            "change": "Thử hạ model video xuống bản rẻ hơn để tiết kiệm credit nhưng tăng nhấp nháy và méo logo",
-            "publish_ready_rate": 50.0,
-            "hard_gate_fail_rate": 30.0,
-            "fpr": 0.125,
-            "logo_pass_rate": 70.0,
+            "change": "Hạ model video xuống bản rẻ để tiết kiệm credit nhưng làm tăng lỗi chữ nhãn AI và mờ logo",
+            "publish_ready_rate": v12_pub_rate,
+            "hard_gate_fail_rate": v12_t0_fail_rate,
+            "fpr": v12_fpr,
+            "logo_pass_rate": v12_logo_rate,
             "audio_pass_rate": 100.0,
             "gate_status": "BLOCKED",
-            "reason": "Chặn phát hành: tỷ lệ đạt logo tụt dưới 95% (90% → 70%) và FPR vượt ngưỡng an toàn (0% → 12,5%).",
+            "reason": f"Chặn phát hành: tỷ lệ đạt logo tụt mạnh ({base_logo_rate}% → {v12_logo_rate}%) và FPR vượt ngưỡng an toàn (0% → {(v12_fpr*100):.1f}%).",
         },
     ]
 

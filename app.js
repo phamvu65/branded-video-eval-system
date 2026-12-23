@@ -39,12 +39,28 @@ function initTabs() {
 function renderHeaderPills() {
   const v = DATA.validation;
   const el = document.getElementById("header-pills");
+  const credPill = DATA.summary.dream_credits_used != null
+    ? `<span class="pill info">Dream: ${Number(DATA.summary.dream_credits_used).toLocaleString("vi-VN")} / 30.000 cr</span>`
+    : "";
   el.innerHTML = `
     <span class="pill info">${DATA.summary.total_videos} video benchmark</span>
+    ${credPill}
     <span class="pill pass">Perturbation ${v.perturbation_sanity.passed}/${v.perturbation_sanity.total} (${v.perturbation_sanity.rate_pct}%)</span>
     <span class="pill pass">FPR mặc định ${(v.default_confusion.fpr * 100).toFixed(1)}%</span>
     <span class="pill warn">Cần người ${v.default_confusion.human_review}/${DATA.summary.total_videos}</span>
   `;
+}
+
+function shortModelLabel(modelUsed) {
+  if (!modelUsed) return "";
+  const s = String(modelUsed);
+  if (s.includes("Veo 3.1 Lite")) return "Veo 3.1 Lite";
+  if (s.includes("Seedance")) return "Seedance 2.5";
+  if (s.includes("Wan 3.0")) return "Wan 3.0";
+  if (s.includes("HappyWan")) return "HappyWan";
+  if (s.includes("Perturbation")) return "Perturbation";
+  if (s.includes("Gốc")) return "Clip gốc";
+  return s.slice(0, 16);
 }
 
 function renderVideoList() {
@@ -52,11 +68,12 @@ function renderVideoList() {
   list.innerHTML = DATA.videos
     .map((v) => {
       const dec = v.tier1.decision_default;
+      const mLabel = shortModelLabel(v.model_used);
       return `
         <button class="vid-item ${v.id === selectedVideoId ? "active" : ""}" data-id="${v.id}">
           <img src="${esc(v.thumb)}" alt="${esc(v.id)}">
           <div class="meta">
-            <div class="vid-id">${esc(v.id)} · ${esc(v.tier0.tech.aspect)} · ${v.tier0.tech.duration_sec}s</div>
+            <div class="vid-id">${esc(v.id)}${mLabel ? " · " + esc(mLabel) : ""} · ${esc(v.tier0.tech.aspect)} · ${v.tier0.tech.duration_sec}s</div>
             <div class="vid-title">${esc(v.title)}</div>
             <span class="badge ${badgeClass(dec)}">${esc(decisionLabel(dec))}</span>
           </div>
@@ -173,7 +190,53 @@ function renderVideoDetail() {
     <div style="margin-top:10px; font-size:0.88rem; color:var(--muted);">
       Xác suất từng Judge: VLM-A = <strong>${t1.judge_panel_probs.vlm_a}</strong> · VLM-B = <strong>${t1.judge_panel_probs.vlm_b}</strong> · Brief Judge = <strong>${t1.judge_panel_probs.brief_judge}</strong>
     </div>
+
+    <div class="prompt-card">
+      <div class="prompt-header">
+        <h3>Prompt tạo video &amp; thông số để đánh giá (${esc(v.id)})</h3>
+        <button class="copy-btn" type="button" id="copy-prompt-btn">Sao chép prompt</button>
+      </div>
+      <div class="prompt-meta">
+        <span><strong>Nguồn tham chiếu:</strong> ${esc(v.source_ref || "Không ghi rõ")}</span>
+        <span><strong>Model / Công cụ:</strong> ${esc(v.model_used || "Không ghi rõ")}</span>
+        <span><strong>Chi phí credit:</strong> ${esc(v.credit_cost != null ? v.credit_cost : "0")}</span>
+      </div>
+      <pre class="prompt-box" id="active-prompt-text">${esc(v.generation_prompt || "(Chưa có prompt tạo)")}</pre>
+      <div class="prompt-subgrid">
+        <div class="prompt-note-box">
+          <strong>Hậu kỳ / kịch bản chữ áp dụng:</strong><br>
+          ${esc(v.post_spec || "Giữ nguyên clip đầu ra và ghép lớp thương hiệu chuẩn.")}
+        </div>
+        <div class="prompt-note-box">
+          <strong>Đối chiếu Prompt → Kết quả Eval:</strong><br>
+          ${esc(v.prompt_eval_note || v.notes)}
+        </div>
+      </div>
+    </div>
   `;
+
+  const copyBtn = document.getElementById("copy-prompt-btn");
+  if (copyBtn) {
+    copyBtn.addEventListener("click", async () => {
+      const txt = v.generation_prompt || "";
+      try {
+        await navigator.clipboard.writeText(txt);
+      } catch (_e) {
+        const ta = document.createElement("textarea");
+        ta.value = txt;
+        document.body.appendChild(ta);
+        ta.select();
+        document.execCommand("copy");
+        document.body.removeChild(ta);
+      }
+      copyBtn.textContent = "Đã sao chép";
+      copyBtn.classList.add("copied");
+      setTimeout(() => {
+        copyBtn.textContent = "Sao chép prompt";
+        copyBtn.classList.remove("copied");
+      }, 1800);
+    });
+  }
 }
 
 function calcConfusion(approveThr, rejectThr, maxDisagree) {
@@ -218,15 +281,21 @@ function renderValidationTab() {
     <div class="kpi-card"><div class="kpi-label">Perturbation Suite</div><div class="kpi-val">${val.perturbation_sanity.rate_pct}%</div><div class="kpi-note">Bắt ${val.perturbation_sanity.passed}/${val.perturbation_sanity.total} lỗi cài sẵn</div></div>
   `;
 
+  const negTotal = DATA.videos.filter((x) => x.gold_label !== "Publish-Ready").length;
+  const leakedT0 = DATA.videos.filter((x) => x.tier0.passed && x.gold_label !== "Publish-Ready");
+  const leakedIds = leakedT0.map((x) => `<code>${esc(x.id)}</code>`).join(", ");
+  const rejectedT1 = leakedT0.filter((x) => x.tier1.decision_default === "Auto-Reject").map((x) => `<code>${esc(x.id)}</code>`).join(", ");
+  const hitlT2 = leakedT0.filter((x) => x.tier1.decision_default === "Human Review").map((x) => `<code>${esc(x.id)}</code>`).join(", ");
+
   document.getElementById("val-comparison").innerHTML = `
     <div class="grid-2">
       <div class="callout warn" style="margin:0;">
         <strong>Nếu chỉ chạy Tầng 0 (kỹ thuật):</strong><br>
-        Để lọt <strong>${val.tier0_only_fp}/8</strong> video lỗi (FPR = <strong>${(val.tier0_only_fpr * 100).toFixed(1)}%</strong>), vì <code>V09</code> (bịa công dụng giảm cân &amp; mất CTA) và <code>V10</code> (ca biên nhấp nháy) vẫn vượt qua các cổng cứng.
+        Để lọt <strong>${val.tier0_only_fp}/${negTotal}</strong> video lỗi (FPR = <strong>${(val.tier0_only_fpr * 100).toFixed(1)}%</strong>), gồm ${leakedIds || "không có"} — các ca đẹp kỹ thuật nhưng vi phạm công dụng y tế, lỗi chữ nhãn AI hoặc bất đồng Judge.
       </div>
       <div class="callout" style="margin:0;">
         <strong>Khi chạy đủ phễu 3 tầng + veto:</strong><br>
-        Chặn cứng <code>V09</code> ở Tầng 1 và đẩy <code>V10</code> sang người duyệt ở Tầng 2. FPR giảm còn <strong>${(cm.fpr * 100).toFixed(1)}%</strong> với ${cm.coverage_pct.toFixed(0)}% lưu lượng tự động.
+        Chặn cứng ${rejectedT1 || "các ca vi phạm"} ở Tầng 1 và đẩy ${hitlT2 || "các ca biên"} sang người duyệt ở Tầng 2. FPR giảm còn <strong>${(cm.fpr * 100).toFixed(1)}%</strong> với ${cm.coverage_pct.toFixed(0)}% lưu lượng tự động.
       </div>
     </div>
   `;
@@ -424,7 +493,7 @@ function renderCodeJson() {
 async function boot() {
   initTabs();
   try {
-    const res = await fetch("data/eval_results.json");
+    const res = await fetch("data/eval_results.json?v=3");
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     DATA = await res.json();
     renderHeaderPills();

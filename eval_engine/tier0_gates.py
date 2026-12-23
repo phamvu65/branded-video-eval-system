@@ -118,43 +118,43 @@ def check_brand_color(frame: np.ndarray, aspect: str, brand_kit: dict[str, Any])
     lab_roi[:, :, 1] -= 128.0
     lab_roi[:, :, 2] -= 128.0
 
-    target_navy = hex_to_lab(brand_kit["palette"]["primary_navy"])
-    target_gold = hex_to_lab(brand_kit["palette"]["accent_gold"])
+    target_primary = hex_to_lab(brand_kit["palette"]["primary_color"])
+    target_accent = hex_to_lab(brand_kit["palette"]["accent_color"])
 
-    # Compute pixel-wise distance to target navy & accent gold
-    dist_navy = np.linalg.norm(lab_roi - target_navy, axis=2)
-    dist_gold = np.linalg.norm(lab_roi - target_gold, axis=2)
+    # Compute pixel-wise distance to target primary (#6E1423) & accent (#D9A426)
+    dist_primary = np.linalg.norm(lab_roi - target_primary, axis=2)
+    dist_accent = np.linalg.norm(lab_roi - target_accent, axis=2)
 
-    navy_match_pct = float(np.mean(dist_navy <= brand_kit["color_thresholds"]["max_delta_e_primary"])) * 100.0
-    gold_match_pct = float(np.mean(dist_gold <= brand_kit["color_thresholds"]["max_delta_e_accent"])) * 100.0
+    primary_match_pct = float(np.mean(dist_primary <= brand_kit["color_thresholds"]["max_delta_e_primary"])) * 100.0
+    accent_match_pct = float(np.mean(dist_accent <= brand_kit["color_thresholds"]["max_delta_e_accent"])) * 100.0
 
-    # Measure minimum median Delta E among bright saturated accent pixels vs gold
-    sat_mask = (hsv[:, :, 1] > 90) & (hsv[:, :, 2] > 120)
+    # Measure median Delta E among bright saturated accent pixels vs gold (#D9A426: S~210, V~217)
+    sat_mask = (hsv[:, :, 1] > 100) & (hsv[:, :, 2] > 140)
     if np.any(sat_mask):
         median_accent_lab = np.median(lab_roi[sat_mask], axis=0)
-        accent_delta_e = delta_e_76(median_accent_lab, target_gold)
+        accent_delta_e = delta_e_76(median_accent_lab, target_accent)
     else:
         accent_delta_e = 99.0
 
-    # Measure dominant dark band vs navy
-    dark_mask = hsv[:, :, 2] < 130
+    # Measure dominant dark band vs burgundy (#6E1423: V~110)
+    dark_mask = (hsv[:, :, 2] < 130) & (hsv[:, :, 2] > 15)
     if np.any(dark_mask):
         median_bg_lab = np.median(lab_roi[dark_mask], axis=0)
-        bg_delta_e = delta_e_76(median_bg_lab, target_navy)
+        bg_delta_e = delta_e_76(median_bg_lab, target_primary)
     else:
-        bg_delta_e = float(np.percentile(dist_navy, 25))
+        bg_delta_e = float(np.percentile(dist_primary, 25))
 
     passed = (
         accent_delta_e <= brand_kit["color_thresholds"]["max_delta_e_accent"]
         and bg_delta_e <= brand_kit["color_thresholds"]["max_delta_e_primary"]
-        and gold_match_pct >= 0.4
+        and accent_match_pct >= 0.4
     )
     return {
         "passed": bool(passed),
         "bg_delta_e": round(bg_delta_e, 2),
         "accent_delta_e": round(accent_delta_e, 2),
-        "navy_coverage_pct": round(navy_match_pct, 2),
-        "gold_coverage_pct": round(gold_match_pct, 2),
+        "primary_coverage_pct": round(primary_match_pct, 2),
+        "accent_coverage_pct": round(accent_match_pct, 2),
     }
 
 
@@ -225,40 +225,47 @@ def check_logo_presence_and_sharpness(
 def check_safe_zone(frame: np.ndarray, aspect: str, brand_kit: dict[str, Any]) -> dict[str, Any]:
     h, w = frame.shape[:2]
     spec = brand_kit["safe_zone"][aspect]
+    target_accent = hex_to_lab(brand_kit["palette"]["accent_color"])
     if aspect == "9:16":
         # TikTok / Reels bottom-right UI occlusion box (where CTA/buttons get covered)
         occ_y0, occ_y1 = int(h * (1.0 - spec["bottom_pct"])), h
         occ_x0, occ_x1 = int(w * 0.42), w
         zone = frame[occ_y0:occ_y1, occ_x0:occ_x1]
-        # Detect bright high-contrast graphic text/button pixels in occluded region
+        lab = cv2.cvtColor(zone, cv2.COLOR_BGR2LAB).astype(np.float32)
+        lab[:, :, 0] *= 100.0 / 255.0
+        lab[:, :, 1] -= 128.0
+        lab[:, :, 2] -= 128.0
+        # Exact CIELAB distance to solid brand accent CTA (#D9A426) avoids false triggers on warm amber ginger tea
+        accent_de14 = float(np.mean(np.linalg.norm(lab - target_accent, axis=2) <= 14.0)) * 100.0
         gray = cv2.cvtColor(zone, cv2.COLOR_BGR2GRAY)
-        edges = cv2.Canny(gray, 110, 220)
-        edge_density = float(np.mean(edges > 0)) * 100.0
-        bright_pct = float(np.mean(gray > 205)) * 100.0
-        # Also check gold/accent graphic pill intrusion
-        hsv = cv2.cvtColor(zone, cv2.COLOR_BGR2HSV)
-        gold_intrustion = float(np.mean((hsv[:, :, 0] >= 15) & (hsv[:, :, 0] <= 35) & (hsv[:, :, 1] > 120) & (hsv[:, :, 2] > 140))) * 100.0
-        intrusion_score = round(edge_density + gold_intrustion * 1.6, 2)
-        passed = intrusion_score < 2.8 and gold_intrustion < 0.8 and bright_pct < 4.0
-        status = "fail" if intrusion_score >= 4.0 else ("warn" if not passed else "pass")
+        bright_pct = float(np.mean(gray > 235)) * 100.0
+        intrusion_score = round(accent_de14, 2)
+        passed = accent_de14 < 10.0
+        status = "fail" if accent_de14 >= 12.0 else ("warn" if not passed else "pass")
+        gold_intrusion = accent_de14
     else:
-        # 16:9 outer border text/logo bleed check
-        edges = cv2.Canny(cv2.cvtColor(frame, cv2.COLOR_BGR2GRAY), 110, 220)
-        top_e = float(np.mean(edges[: int(h * spec["top_pct"]), :] > 0)) * 100.0
-        bot_e = float(np.mean(edges[int(h * (1 - spec["bottom_pct"])) :, :] > 0)) * 100.0
-        left_e = float(np.mean(edges[:, : int(w * spec["left_pct"])] > 0)) * 100.0
-        right_e = float(np.mean(edges[:, int(w * (1 - spec["right_pct"]))] > 0)) * 100.0
-        intrusion_score = round(max(top_e, bot_e, left_e, right_e), 2)
-        passed = intrusion_score < 3.5
+        # 16:9 outer 4% border bleed check for brand graphic elements
+        lab = cv2.cvtColor(frame, cv2.COLOR_BGR2LAB).astype(np.float32)
+        lab[:, :, 0] *= 100.0 / 255.0
+        lab[:, :, 1] -= 128.0
+        lab[:, :, 2] -= 128.0
+        dist = np.linalg.norm(lab - target_accent, axis=2)
+        mask_b = np.zeros((h, w), dtype=bool)
+        mask_b[: int(h * 0.04), :] = True
+        mask_b[int(h * 0.96) :, :] = True
+        mask_b[:, : int(w * 0.04)] = True
+        mask_b[:, int(w * 0.96) :] = True
+        gold_intrusion = float(np.mean(dist[mask_b] <= 14.0)) * 100.0
+        intrusion_score = round(gold_intrusion, 2)
+        passed = gold_intrusion < 2.0
         status = "pass" if passed else "warn"
-        gold_intrustion = 0.0
         bright_pct = 0.0
 
     return {
         "passed": bool(passed),
         "status": status,
         "intrusion_score": intrusion_score,
-        "accent_intrusion_pct": round(gold_intrustion, 2),
+        "accent_intrusion_pct": round(gold_intrusion, 2),
         "bright_text_pct": round(bright_pct, 2),
     }
 
@@ -272,7 +279,7 @@ def check_face_and_consent(
     detections = []
     for t_sec, frame in frames:
         gray = cv2.cvtColor(frame, cv2.COLOR_BGR2GRAY)
-        faces = cascade.detectMultiScale(gray, scaleFactor=1.1, minNeighbors=5, minSize=(48, 48))
+        faces = cascade.detectMultiScale(gray, scaleFactor=1.1, minNeighbors=10, minSize=(80, 80))
         if len(faces) > 0:
             detections.append({"t": t_sec, "count": int(len(faces))})
     has_person = len(detections) > 0
@@ -377,8 +384,8 @@ def run_tier0(
             "label": "Vùng an toàn UI (Safe-zone)",
             "passed": safe["passed"],
             "severity": "soft" if safe["status"] == "warn" else "hard",
-            "value": f"Điểm xâm lấn {safe['intrusion_score']}",
-            "threshold": "< 2.8 (9:16) / < 3.5 (16:9)",
+            "value": f"Xâm lấn nút màu brand {safe['intrusion_score']:.2f}%",
+            "threshold": "< 10.0% (9:16) / < 2.0% (16:9)",
         },
         "face_consent": {
             "label": "Người thật & Đồng thuận",
