@@ -3,27 +3,19 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Hệ thống Eval cho Video Thương hiệu AI</title>
-  <link rel="stylesheet" href="styles.css?v=4">
+  <title>Hệ thống đánh giá video quảng cáo thương hiệu AI</title>
+  <link rel="stylesheet" href="styles.css?v=5">
 </head>
 <body>
-  <header class="topbar">
-    <div class="topbar-inner">
-      <div class="hero-row">
-        <div class="title-block">
-          <h1>Hệ thống Eval cho Video Thương hiệu Sinh bằng AI</h1>
-          <p>Thiết kế phễu 3 tầng + Windows OCR đọc chữ bao bì, kiểm định thực nghiệm trên 15 video Viên ngậm gừng (6 clip AI Vita Dream + 2 giải pháp Hybrid + 2 clip gốc + 5 biến thể cài lỗi), kèm prompt tạo dưới mỗi demo.</p>
-        </div>
-        <div class="status-pills" id="header-pills">
-          <span class="pill info">Đang tải dữ liệu...</span>
-        </div>
-      </div>
-      <nav class="tabs" role="tablist" aria-label="Điều hướng chính">
-        <button class="tab-btn active" data-tab="arch" role="tab">1. Kiến trúc &amp; Nguyên tắc</button>
-        <button class="tab-btn" data-tab="demo" role="tab">2. Demo Eval Trực tiếp</button>
-        <button class="tab-btn" data-tab="val" role="tab">3. Kiểm định Eval</button>
-        <button class="tab-btn" data-tab="loop" role="tab">4. Vòng Cải tiến Agent</button>
-        <button class="tab-btn" data-tab="code" role="tab">5. Mã nguồn &amp; Môi trường</button>
+  <header class="site-header">
+    <div class="header-inner">
+      <h1>Hệ thống đánh giá video quảng cáo thương hiệu AI</h1>
+      <p class="site-subtitle">Phễu kiểm tra 3 tầng có luật phủ quyết, thử nghiệm trên 15 video Viên ngậm gừng Thiên Tâm Phúc.</p>
+      <nav class="tabs" role="tablist" aria-label="Điều hướng">
+        <button class="tab-btn active" data-tab="arch" role="tab">1. Kiến trúc Eval</button>
+        <button class="tab-btn" data-tab="demo" role="tab">2. Demo 15 video</button>
+        <button class="tab-btn" data-tab="val" role="tab">3. Kiểm định</button>
+        <button class="tab-btn" data-tab="loop" role="tab">4. Cải tiến Agent &amp; Mã nguồn</button>
       </nav>
     </div>
   </header>
@@ -31,21 +23,13 @@
   <main class="container">
     <!-- TAB 1: ARCHITECTURE -->
     <section id="tab-arch" class="tab-panel active">
-      <div class="card">
-        <h2>Tóm tắt đề xuất</h2>
-        <p>Chấm điểm trung bình cộng không dùng được cho video quảng cáo thương hiệu. Một clip quay đẹp đến mấy nhưng sai mã màu brand, mờ logo nửa giây, mất tiếng, bị nút TikTok che chữ CTA hoặc dính mặt người chưa có consent thì vẫn không đăng được.</p>
-        <p>Vì vậy hệ thống này dùng <strong>phễu 3 tầng có luật phủ quyết</strong>: chặn sớm bằng kiểm tra kỹ thuật tất định ở Tầng 0 (rẻ, nhanh), chấm nội dung/đúng Brief/thời gian ở Tầng 1 bằng đa Judge có đo độ bất đồng, và chỉ đẩy các ca mơ hồ sang người duyệt ở Tầng 2. Mỗi lỗi đều gắn mã về đúng 1 trong 5 tầng Agent để đội kỹ thuật biết sửa chỗ nào thay vì chỉ nhìn một con số tổng 7/10.</p>
-        <div class="callout">
-          <strong>Ba câu hỏi đề bài và cách hệ thống giải quyết:</strong>
-          <ul style="margin:6px 0 0; padding-left:20px;">
-            <li><strong>Thiết kế:</strong> Phễu Tầng 0 (FFmpeg/OpenCV) → Tầng 1 (12 tiêu chí neo hành vi, 4 trục, veto cứng) → Tầng 2 (duyệt có chọn lọc).</li>
-            <li><strong>Kiểm định:</strong> Đo <em>FPR</em> (đăng nhầm video lỗi), độ đồng thuận người chấm (<em>Krippendorff's α</em>, <em>Cohen's κ</em>), độ hiệu chỉnh (<em>Brier/ECE</em>), <em>Hard Negative</em> và bộ <em>Perturbation Sanity</em> cài lỗi có kiểm soát.</li>
-            <li><strong>Cải tiến Agent:</strong> Xếp hạng lỗi theo Pareto về 5 tầng kiến trúc (Brief, Brand Asset Lock, Model Router, Prompt Rewriter, Assembly) và chặn hồi quy qua cổng CI/CD.</li>
-          </ul>
-        </div>
+      <div class="section">
+        <h2>Tóm tắt</h2>
+        <p>Video quảng cáo thương hiệu không chấm bằng điểm trung bình cộng được. Một clip quay đẹp nhưng sai màu brand, mờ logo nửa giây, mất tiếng, sai chữ tiếng Việt trên bao bì hoặc có mặt người chưa xin phép thì vẫn không thể đăng.</p>
+        <p>Hệ thống này dùng <strong>phễu 3 tầng có luật phủ quyết</strong>: chặn sớm các lỗi kỹ thuật và chữ bao bì ở Tầng 0, chấm độ khớp Brief và pháp lý ở Tầng 1, rồi chỉ đẩy các ca mơ hồ sang người duyệt ở Tầng 2. Mỗi video bị loại đều gắn mã lỗi về đúng <strong>1 trong 6 tầng kiến trúc Agent</strong> để biết cần sửa ở đâu.</p>
       </div>
 
-      <div class="card">
+      <div class="section">
         <h2>Sơ đồ kiến trúc 6 vùng</h2>
         <div class="diagram-wrap">
           <a href="assets/diagrams/eval_architecture.svg" target="_blank" rel="noopener">
@@ -53,59 +37,56 @@
           </a>
         </div>
         <p style="font-size:0.9rem; color:var(--muted); margin:0;">
-          Bấm vào ảnh để mở bản vector gốc (<a href="assets/diagrams/eval_architecture.svg" target="_blank" rel="noopener">eval_architecture.svg</a>). Sơ đồ tách riêng luồng kiểm tra Tầng 0 (cam), gọi Judge/VLM (tím), duyệt của người (xanh lá), dữ liệu chuẩn (xám), theo dõi độ trôi (hồng) và phản hồi sửa Agent (xanh dương).
+          Mở bản vector gốc: <a href="assets/diagrams/eval_architecture.svg" target="_blank" rel="noopener">eval_architecture.svg</a>.
         </p>
       </div>
 
-      <div class="card">
-        <h2>Cấu trúc 3 tầng đánh giá và lý do phải dùng luật phủ quyết</h2>
+      <div class="section">
+        <h2>Ba tầng đánh giá</h2>
         <div class="table-wrap">
           <table>
             <thead>
               <tr>
                 <th>Tầng</th>
-                <th>Thành phần kiểm tra</th>
-                <th>Chi phí &amp; độ trễ</th>
-                <th>Đầu ra</th>
-                <th>Vì sao không gộp trung bình</th>
+                <th>Kiểm tra gì</th>
+                <th>Chi phí</th>
+                <th>Quyết định</th>
               </tr>
             </thead>
             <tbody>
               <tr>
-                <td><strong>Tầng 0 · Hard Gates</strong></td>
-                <td>Thời lượng, FPS, âm lượng/im lặng/vỡ tiếng, màu CIELAB ΔE, logo theo thời gian, safe-zone 16:9 &amp; 9:16, phát hiện mặt người và consent, nhấp nháy sáng.</td>
-                <td>&lt; 1 giây/video, gần như miễn phí</td>
-                <td>Đạt / Trượt cứng / Cảnh báo mềm</td>
-                <td>Trượt 1 lỗi kỹ thuật hoặc pháp lý là loại thẳng, tránh lãng phí tiền gọi Judge và chặn rủi ro ngay đầu phễu.</td>
+                <td><strong>Tầng 0 · Kiểm tra tự động</strong></td>
+                <td>Thời lượng, FPS, âm lượng (im lặng / vỡ tiếng), màu CIELAB ΔE, logo theo trục thời gian, vùng an toàn 9:16 &amp; 16:9, quét mặt người chưa consent, nhấp nháy sáng và <strong>Windows OCR đọc chữ trên bao bì</strong>.</td>
+                <td>&lt; 1 giây/video</td>
+                <td>Loại thẳng lỗi cứng, cảnh báo lỗi mềm cho tầng sau.</td>
               </tr>
               <tr>
-                <td><strong>Tầng 1 · Multimodal Judge</strong></td>
-                <td>12 tiêu chí nhị phân trên 4 trục (Đúng brand, Hình &amp; thời gian, Khớp hình–tiếng, Hook &amp; Brief) từ hội đồng 3 Judge (VLM-A, VLM-B, Brief Judge).</td>
-                <td>Vài giây, tốn token VLM/ASR</td>
-                <td>Xác suất <code>p(Publish-Ready)</code>, độ lệch Judge và danh sách veto</td>
-                <td>Bắt các ca <em>Hard Negative</em> đẹp kỹ thuật nhưng bịa công dụng y tế, thiếu CTA hoặc sai chữ AI trên nhãn sản phẩm (ví dụ <code>V04</code>, <code>V05</code>, <code>V06</code>, <code>V09</code>, <code>V15</code>).</td>
+                <td><strong>Tầng 1 · Rubric &amp; Phủ quyết</strong></td>
+                <td>12 tiêu chí nhị phân chia 4 trục (Thương hiệu &amp; pháp lý, Hình &amp; chữ bao bì, Âm thanh &amp; nhịp, Hook &amp; Brief) từ 3 Judge (VLM-A, VLM-B, Brief Judge).</td>
+                <td>Vài giây</td>
+                <td>Phủ quyết nếu sai công dụng y tế, thiếu CTA hoặc lỗi chữ bao bì; đo độ bất đồng Judge.</td>
               </tr>
               <tr>
-                <td><strong>Tầng 2 · Human Review</strong></td>
-                <td>Brand Manager / Creative Director chỉ xem ca có độ bất đồng Judge cao, cảnh báo mềm hoặc điểm nằm giữa ngưỡng từ chối và tự duyệt.</td>
-                <td>Tập trung &lt; 15% lưu lượng</td>
-                <td>Nhãn chuẩn cuối cùng + tín hiệu Override</td>
-                <td>Giữ người duyệt tập trung vào ca thật sự cần thẩm định và làm dữ liệu hiệu chỉnh định kỳ cho Eval.</td>
+                <td><strong>Tầng 2 · Người duyệt</strong></td>
+                <td>Chỉ xử lý các ca có cảnh báo mềm, độ lệch giữa các Judge cao hoặc xác suất nằm giữa ngưỡng loại và tự duyệt.</td>
+                <td>Chỉ ca biên</td>
+                <td>Chốt nhãn cuối cùng và lưu làm dữ liệu hiệu chỉnh định kỳ.</td>
               </tr>
             </tbody>
           </table>
         </div>
-        <div class="callout warn">
-          <strong>Phát hiện thực nghiệm thẳng thắn về lỗi chữ bao bì tiếng Việt:</strong> Trong đợt chạy đầu tiên với <code>Hailuo 3 Max</code> (480p, 15s), <strong>cả 4/4 video AI tự vẽ lại hũ sản phẩm (<code>V04</code>–<code>V07</code>) đều không đạt chuẩn xuất bản</strong>: chữ tiếng Việt nhỏ trên nhãn cong bị méo nặng (<code>"THAN DOC THENE NHEIEN"</code>, <code>"THÈN TÂM PHÚC"</code>, <code>"Đối Tím"</code>). Bản Eval v1 đã <strong>bỏ sót lỗi này</strong> vì chỉ kiểm tra logo ghép ngoài mà chưa đọc OCR bao bì. Bản v2 đã bổ sung <strong>cổng <code>Windows OCR</code> đọc trực tiếp chữ trên nhãn</strong> (che lớp overlay), chấm trượt trung thực toàn bộ <code>V04</code>–<code>V07</code> và sửa kiến trúc Agent sang <strong>Hybrid: B-roll AI không chữ + ghép cảnh sản phẩm thật sắc nét</strong> (<code>V01</code>, <code>V02</code>) để đạt <code>Publish-Ready</code> thật.
+
+        <div class="note warn">
+          <strong>Kết quả chính rút ra từ thử nghiệm:</strong> Khi dùng <code>Hailuo 3 Max</code> (480p, 15s) tự vẽ lại hũ sản phẩm, <strong>0/4 video đạt chuẩn xuất bản</strong> (<code>V04</code>–<code>V07</code>) do sai chữ tiếng Việt nhỏ trên nhãn cong (<code>"THAN DOC THENE NHEIEN"</code>, <code>"THÈN TÂM PHÚC"</code>, <code>"Đối Tím"</code>). Bản Eval đầu tiên đã bỏ sót lỗi này vì chỉ kiểm tra logo ghép ngoài. Sau khi thêm cổng <strong>Windows OCR</strong> đọc trực tiếp chữ bao bì và chuyển sang quy trình <strong>Hybrid</strong> (B-roll AI không chữ + cảnh/packshot hũ quay từ <code>VD13.mp4</code>), cả <strong>2/2 video Hybrid</strong> (<code>V01</code>, <code>V02</code>) đều qua sạch mọi cổng.
         </div>
       </div>
     </section>
 
-    <!-- TAB 2: LIVE DEMO -->
+    <!-- TAB 2: DEMO 15 VIDEO -->
     <section id="tab-demo" class="tab-panel">
-      <div class="card">
-        <h2>Kiểm tra trực tiếp bộ 15 video benchmark Viên ngậm gừng</h2>
-        <p style="color:var(--muted); margin-top:-4px;">Chọn bất kỳ video nào bên trái để xem video thật, 4 khung hình lấy mẫu, số đo Tầng 0 tính trực tiếp bằng FFmpeg/OpenCV, chuỗi <strong>Windows OCR đọc trên bao bì</strong>, bảng điểm Tầng 1, tầng Agent cần sửa và <strong>prompt tạo nguyên văn</strong> ngay phía dưới.</p>
+      <div class="section">
+        <h2>Bộ 15 video Viên ngậm gừng (<code>V01</code>–<code>V15</code>)</h2>
+        <p class="lead-note">Chọn từng video bên trái để xem hình, kết quả đo Tầng 0, chuỗi OCR đọc trên bao bì, bảng điểm Tầng 1 và prompt tạo tương ứng ở phía dưới.</p>
         <div class="demo-layout">
           <div class="video-list" id="video-list"></div>
           <div id="video-detail"></div>
@@ -113,19 +94,27 @@
       </div>
     </section>
 
-    <!-- TAB 3: VALIDATION LAB -->
+    <!-- TAB 3: VALIDATION -->
     <section id="tab-val" class="tab-panel">
-      <div class="grid-6" id="val-kpis"></div>
-
-      <div class="card">
-        <h2>So sánh Tầng 0 đơn lẻ với phễu 3 tầng</h2>
-        <div id="val-comparison"></div>
-        <p style="font-size:0.88rem; color:var(--muted); margin:10px 0 0;">Lưu ý: các chỉ số <code>α = 0,874</code>, <code>κ = 0,762</code> và <code>FPR = 0,0%</code> được tính thật trên 15 video Viên ngậm gừng. Đáng chú ý, ca <code>V03</code> (clip gốc <code>vd7.mp4</code>) bị chặn bảo thủ (False Negative: <code>5/6</code> từ khóa khớp, <code>0</code> lỗi chữ) vì phần lớn khung hình chỉ quay đĩa kẹo gừng mà không lộ nhãn hũ — minh chứng đúng trade-off ưu tiên kéo <strong>FPR = 0%</strong> và giới hạn của OCR tiếng Anh mặc định trên Windows.</p>
+      <div class="section">
+        <h2>Chỉ số kiểm định tổng quan</h2>
+        <div class="stat-row" id="val-kpis"></div>
+        <div class="note">
+          <strong>Ranh giới dữ liệu đo và dữ liệu kiểm thử:</strong> Toàn bộ số đo Tầng 0 (FFmpeg, OpenCV, Haar face, CIELAB ΔE, Windows OCR) được chạy trực tiếp trên 15 tệp MP4. Điểm xác suất của 3 Judge (<code>vlm_a</code>, <code>vlm_b</code>, <code>brief_judge</code>) và nhãn 3 người duyệt (<code>human_panel</code>) trong mã nguồn là bộ nhãn kịch bản dùng để kiểm thử logic phủ quyết, độ nhạy ngưỡng và định tuyến Tầng 2.
+        </div>
+        <p style="font-size:0.93rem; color:var(--muted); margin-bottom:0;">
+          Ca <code>V03</code> (clip gốc <code>vd7.mp4</code>) là một ca từ chối bảo thủ (False Negative): khớp <code>5/6</code> từ khóa, <code>0</code> lỗi chữ, bị chặn do phần lớn khung hình chỉ quay đĩa kẹo mà không lộ nhãn hũ. Đây là giới hạn thực tế của OCR tiếng Anh mặc định trên Windows khi ưu tiên giữ <strong>FPR = 0%</strong>.
+        </p>
       </div>
 
-      <div class="card">
-        <h2>Thử chỉnh ngưỡng quyết định (Risk–Coverage tương tác)</h2>
-        <p style="color:var(--muted); margin-top:-4px;">Kéo thanh ngưỡng để xem ma trận nhầm lẫn, tỷ lệ đăng nhầm (FPR), tỷ lệ tự xử lý và khối lượng việc đẩy sang người duyệt thay đổi ngay trên bộ 15 video.</p>
+      <div class="section">
+        <h2>So sánh chỉ chạy Tầng 0 và phễu 3 tầng</h2>
+        <div id="val-comparison"></div>
+      </div>
+
+      <div class="section">
+        <h2>Điều chỉnh ngưỡng quyết định</h2>
+        <p class="lead-note">Kéo các thanh bên dưới để xem ma trận nhầm lẫn và tỷ lệ đăng nhầm lỗi thay đổi trực tiếp trên 15 video.</p>
         <div class="slider-row">
           <label for="thr-approve"><strong>Ngưỡng tự duyệt (≥):</strong></label>
           <input type="range" id="thr-approve" min="0.45" max="0.95" step="0.05" value="0.85">
@@ -144,7 +133,7 @@
 
         <div class="grid-2" style="margin-top:16px;">
           <div>
-            <h3 style="margin-top:0;">Ma trận nhầm lẫn trực tiếp</h3>
+            <h3 style="margin-top:0;">Ma trận nhầm lẫn</h3>
             <div id="live-cm"></div>
           </div>
           <div>
@@ -153,100 +142,121 @@
           </div>
         </div>
 
-        <h3>Đường cong Risk–Coverage (FPR so với Tỷ lệ tự xử lý)</h3>
+        <h3>Đường cong Risk–Coverage</h3>
         <div id="rc-chart"></div>
       </div>
 
-      <div class="card">
-        <h2>Kiểm thử nhiễu nhân tạo (Perturbation Sanity Suite)</h2>
-        <p style="color:var(--muted); margin-top:-4px;">Mỗi lỗi được cài có kiểm soát vào clip gốc phải kích hoạt đúng cổng kiểm tra tương ứng. Nếu Eval không bắt được lỗi cài sẵn, hệ thống không đủ tin cậy để đưa vào sản xuất.</p>
+      <div class="section">
+        <h2>Kiểm thử 6 lỗi cài sẵn (Perturbation)</h2>
+        <p class="lead-note">Mỗi lỗi cài có kiểm soát phải kích hoạt đúng cổng kiểm tra tương ứng ở Tầng 0.</p>
         <div class="table-wrap" id="sanity-table"></div>
       </div>
 
-      <div class="card">
-        <h2>Theo dõi trôi ngoài thực tế (Production Drift)</h2>
+      <div class="section">
+        <h2>Quy tắc theo dõi khi vận hành</h2>
         <div class="grid-3">
-          <div class="kpi-card">
-            <div class="kpi-label">Human Override Rate</div>
-            <div class="kpi-val">&lt; 5%</div>
-            <div class="kpi-note">Tỷ lệ người dùng từ chối/sửa video mà Eval chấm tự duyệt. Vượt 5% thì khóa tự duyệt.</div>
+          <div class="rule-box">
+            <div class="rule-label">Tỷ lệ người bác kết quả tự duyệt</div>
+            <div class="rule-val">&lt; 5%</div>
+            <div class="rule-note">Vượt ngưỡng này thì khóa tạm chế độ tự duyệt để rà soát lại rubric.</div>
           </div>
-          <div class="kpi-card">
-            <div class="kpi-label">Lấy mẫu ngẫu nhiên (Shadow)</div>
-            <div class="kpi-val">5% / tuần</div>
-            <div class="kpi-note">Người duyệt chấm lại ngẫu nhiên các video đã qua cổng để phát hiện lỗi mù mới.</div>
+          <div class="rule-box">
+            <div class="rule-label">Lấy mẫu kiểm tra lại</div>
+            <div class="rule-val">5% / tuần</div>
+            <div class="rule-note">Chấm lại ngẫu nhiên video đã qua cổng để phát hiện lỗi mới.</div>
           </div>
-          <div class="kpi-card">
-            <div class="kpi-label">Đồng thuận bộ chuẩn vàng</div>
-            <div class="kpi-val">α ≥ 0,75</div>
-            <div class="kpi-note">Nếu chính 3 người duyệt chấm lệch nhau, phải viết lại rubric trước khi chỉnh AI Judge.</div>
+          <div class="rule-box">
+            <div class="rule-label">Độ đồng thuận bộ chuẩn vàng</div>
+            <div class="rule-val">α ≥ 0,75</div>
+            <div class="rule-note">Nếu người duyệt lệch nhau nhiều, cần viết lại định nghĩa tiêu chí trước khi chỉnh Judge.</div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- TAB 4: IMPROVEMENT LOOP -->
+    <!-- TAB 4: IMPROVEMENT LOOP & CODE -->
     <section id="tab-loop" class="tab-panel">
-      <div class="card">
-        <h2>Xếp hạng lỗi theo Pareto về 5 tầng kiến trúc Agent</h2>
-        <p style="color:var(--muted); margin-top:-4px;">Bấm vào từng thanh bên dưới để lọc đúng danh sách video lỗi và xem phương án sửa kỹ thuật tương ứng.</p>
-        <div id="pareto-chart"></div>
-        <div id="pareto-detail" style="margin-top:16px;"></div>
+      <div class="section">
+        <h2>Vòng lặp cải tiến thực nghiệm đã chạy (từ kết quả Eval)</h2>
+        <p class="lead-note">Ví dụ cụ thể về cách Eval phát hiện điểm mù và dẫn tới quyết định sửa kiến trúc tạo video. Tổng credit Vita Dream sử dụng: <strong>27.784 / 30.000 credits</strong>.</p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>Đợt</th>
+                <th>Cách tạo video</th>
+                <th>Lỗi Eval phát hiện</th>
+                <th>Thay đổi kiến trúc</th>
+                <th>Tỷ lệ đạt xuất bản</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr>
+                <td><strong>Đợt 1</strong></td>
+                <td><code>Hailuo 3 Max</code> 480p tự vẽ lại hũ &amp; hộp quà (<code>V04</code>–<code>V07</code>)</td>
+                <td>Sai chữ tiếng Việt trên nhãn cong, lệch màu T2V, audio gốc quá nhỏ (<code>-57 dB</code>)</td>
+                <td>Thêm cổng <code>Windows OCR</code> đọc bao bì; bỏ cách bắt model AI tự vẽ lại nhãn</td>
+                <td><span class="badge reject">0 / 4 đạt</span></td>
+              </tr>
+              <tr>
+                <td><strong>Đợt 2</strong></td>
+                <td><strong>Hybrid</strong>: B-roll AI không chữ (<code>G05</code>, <code>G06</code>) + cảnh/packshot hũ quay từ <code>VD13.mp4</code> (<code>V01</code>, <code>V02</code>)</td>
+                <td>Không lỗi chữ bao bì; chỉ cần bù nhạc nền <code>-16 dB</code> và dời nút CTA tránh đè nhãn</td>
+                <td>Khóa bao bì ở bước hậu kỳ (compositing), chuẩn hóa âm thanh, dời CTA góc dưới trái</td>
+                <td><span class="badge approve">2 / 2 đạt</span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
       </div>
 
-      <div class="card">
-        <h2>Mô phỏng cổng hồi quy CI/CD khi nâng cấp Agent</h2>
-        <p style="color:var(--muted); margin-top:-4px;">Mọi bản sửa prompt, Brand Kit hoặc Model Router đều phải chạy lại trên Golden Set trước khi triển khai.</p>
+      <div class="section">
+        <h2>Phân bổ lỗi theo 6 tầng kiến trúc Agent (Pareto)</h2>
+        <p class="lead-note">Bấm từng thanh để lọc danh sách video lỗi và xem hướng xử lý tương ứng.</p>
+        <div id="pareto-chart"></div>
+        <div id="pareto-detail" style="margin-top:14px;"></div>
+      </div>
+
+      <div class="section">
+        <h2>Minh họa cổng chặn hồi quy CI/CD</h2>
+        <p class="lead-note"><code>v1.0</code> tính trực tiếp từ bộ 15 video hiện tại; <code>v1.1</code> và <code>v1.2</code> là kịch bản minh họa khi sửa lỗi hoặc hạ model.</p>
         <div class="cicd-tabs" id="cicd-buttons"></div>
         <div id="cicd-detail"></div>
       </div>
-    </section>
 
-    <!-- TAB 5: CODE & SHARED WORKSPACE -->
-    <section id="tab-code" class="tab-panel">
-      <div class="card">
-        <h2>Môi trường làm chung cho các thử thách</h2>
-        <p>Tất cả tài nguyên dùng chung (FFmpeg, xuất sơ đồ SVG → PNG qua trình duyệt ẩn, đẩy repo lên GitHub Pages) được tách gọn vào <code>challenges/shared/</code> để dùng lại xuyên suốt các ngày mà không đụng mã nguồn chính của workspace.</p>
-        <pre class="code-block">challenges/
-├── README.md
-├── shared/
-│   ├── ffmpeg_path.py        # Dò FFmpeg dùng chung
-│   ├── render_svg.py         # Xuất SVG → PNG (2x) và chụp màn hình kiểm tra UI
-│   └── gh_publish.py         # Tự động tạo repo công khai &amp; bật GitHub Pages
-├── day2-dream-harness/       # Lưu trữ bài Day 2
-└── day3-branded-video-eval/  # Bài Day 3 (hiện tại)
-    ├── eval_engine/
-    │   ├── build_corpus.py   # Dựng 15 video Viên ngậm gừng (Hybrid + Hailuo/Veo + gốc + lỗi)
-    │   ├── ocr_check.py      # Windows WinRT OCR đọc chữ bao bì (che overlay tự ghép)
-    │   ├── tier0_gates.py    # FFmpeg + OpenCV kiểm tra kỹ thuật, màu ΔE, logo, safe-zone, mặt, OCR
-    │   ├── tier1_rubric.py   # Rubric 12 tiêu chí + luật phủ quyết + độ lệch Judge
-    │   ├── validation.py     # α, κ, Brier/ECE, Risk–Coverage, Perturbation Suite
-    │   ├── attribution.py    # Quy lỗi Pareto &amp; cổng CI/CD
-    │   └── run_eval.py       # Chạy toàn bộ pipeline → data/eval_results.json
-    ├── assets/diagrams/      # Sơ đồ 6 vùng (SVG + PNG)
-    ├── assets/videos/        # 15 MP4 demo + ảnh bìa + khung hình
-    └── index.html, styles.css, app.js</pre>
-      </div>
-
-      <div class="card">
-        <h2>Cách chạy lại và tái lập số liệu</h2>
-        <pre class="code-block">python challenges/day3-branded-video-eval/eval_engine/build_corpus.py
-python challenges/day3-branded-video-eval/eval_engine/run_eval.py
-python -m http.server 8000 --directory challenges/day3-branded-video-eval</pre>
-        <p style="margin-bottom:0;">Lưu ý thực tế về giới hạn dữ liệu demo: bộ 15 video Viên ngậm gừng này chứng minh rõ ràng giới hạn của model tạo video 480p với chữ tiếng Việt trên bao bì, giá trị của cổng Windows OCR kết hợp khóa cảnh sản phẩm thật (Hybrid Asset Lock), và cơ chế quy lỗi kèm prompt đối chiếu. Khi đưa vào sản xuất cần mở rộng Golden Set lên tối thiểu 200–500 video đa ngành và dùng VLM/OCR chuyên tiếng Việt (ví dụ PaddleOCR/Gemini Vision) thay cho WinRT OCR mặc định.</p>
-      </div>
-
-      <div class="card">
-        <h2>Dữ liệu đầu ra thật (<code>data/eval_results.json</code> — rút gọn)</h2>
-        <pre class="code-block" id="json-preview">Đang tải JSON...</pre>
+      <div class="section">
+        <h2>Mã nguồn &amp; cách chạy lại</h2>
+        <p>Kho mã nguồn GitHub: <a href="https://github.com/phamvu65/branded-video-eval-system" target="_blank" rel="noopener">github.com/phamvu65/branded-video-eval-system</a></p>
+        <div class="table-wrap" style="margin-bottom:14px;">
+          <table>
+            <thead>
+              <tr><th>Tệp</th><th>Vai trò</th></tr>
+            </thead>
+            <tbody>
+              <tr><td class="mono">eval_engine/build_corpus.py</td><td>Dựng 15 video MP4 từ các clip Vita Dream, video gốc và biến thể cài lỗi</td></tr>
+              <tr><td class="mono">eval_engine/ocr_check.py</td><td>Che lớp overlay tự ghép và gọi Windows WinRT OCR kiểm tra chữ trên bao bì</td></tr>
+              <tr><td class="mono">eval_engine/tier0_gates.py</td><td>Đo FFmpeg &amp; OpenCV: thời lượng, âm thanh, màu ΔE, logo, safe-zone, mặt, flicker, OCR</td></tr>
+              <tr><td class="mono">eval_engine/tier1_rubric.py</td><td>Chấm 12 tiêu chí (4 trục), luật phủ quyết và độ lệch Judge</td></tr>
+              <tr><td class="mono">eval_engine/validation.py</td><td>Tính α, κ, Brier/ECE, đường cong Risk–Coverage và Perturbation Suite</td></tr>
+              <tr><td class="mono">eval_engine/attribution.py</td><td>Tổng hợp Pareto 6 tầng Agent và dữ liệu cổng CI/CD</td></tr>
+              <tr><td class="mono">eval_engine/run_eval.py</td><td>Chạy toàn bộ pipeline và xuất <code>data/eval_results.json</code></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <pre class="code-block">python eval_engine/build_corpus.py
+python eval_engine/run_eval.py
+python -m http.server 8000</pre>
+        <p style="font-size:0.9rem; color:var(--muted); margin-top:10px;">
+          Khi mở rộng cho sản xuất, cần nâng bộ chuẩn vàng lên 200–500 video đa ngành và thay Windows OCR mặc định bằng OCR/VLM chuyên tiếng Việt.
+        </p>
+        <details>
+          <summary>Xem tóm tắt dữ liệu đầu ra (data/eval_results.json)</summary>
+          <pre class="code-block" id="json-preview">Đang tải JSON...</pre>
+        </details>
       </div>
     </section>
-
-    <footer class="footer">
-      Báo cáo &amp; demo tương tác cho thử thách <strong>Eval system for branded video</strong> · Toàn bộ chỉ số Tầng 0, Kiểm định và Pareto được tính trực tiếp bằng Python (FFmpeg + OpenCV) trên tệp MP4 thực tế.
-    </footer>
   </main>
 
-  <script src="app.js?v=4"></script>
+  <script src="app.js?v=5"></script>
 </body>
 </html>
