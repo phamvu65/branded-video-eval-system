@@ -340,29 +340,6 @@ function renderValidationTab() {
   });
   updateSliders();
 
-  const pts = val.risk_coverage_curve;
-  const W = 760, H = 210, padL = 48, padR = 24, padT = 16, padB = 30;
-  const xOf = (i) => padL + (i / (pts.length - 1)) * (W - padL - padR);
-  const yCov = (v) => padT + (1 - v / 100) * (H - padT - padB);
-  const covLine = pts.map((p, i) => `${i === 0 ? "M" : "L"} ${xOf(i).toFixed(1)} ${yCov(p.coverage_pct).toFixed(1)}`).join(" ");
-  const fprLine = pts.map((p, i) => `${i === 0 ? "M" : "L"} ${xOf(i).toFixed(1)} ${yCov(p.fpr * 100).toFixed(1)}`).join(" ");
-
-  document.getElementById("rc-chart").innerHTML = `
-    <div style="overflow-x:auto; border:1px solid var(--border); border-radius:4px; padding:10px; background:#fff;">
-      <svg viewBox="0 0 ${W} ${H}" style="width:100%; max-width:${W}px; display:block; margin:0 auto;">
-        <line x1="${padL}" y1="${padT}" x2="${padL}" y2="${H - padB}" stroke="#a1a1aa"/>
-        <line x1="${padL}" y1="${H - padB}" x2="${W - padR}" y2="${H - padB}" stroke="#a1a1aa"/>
-        ${[0, 50, 100].map((v) => `<line x1="${padL}" y1="${yCov(v)}" x2="${W - padR}" y2="${yCov(v)}" stroke="#f4f4f5"/><text x="${padL - 8}" y="${yCov(v) + 4}" text-anchor="end" font-size="11" fill="#52525b">${v}%</text>`).join("")}
-        ${pts.map((p, i) => (i % 2 === 0 ? `<text x="${xOf(i)}" y="${H - 10}" text-anchor="middle" font-size="11" fill="#52525b">${p.approve_thr.toFixed(2)}</text>` : "")).join("")}
-        <path d="${covLine}" fill="none" stroke="#0f766e" stroke-width="2"/>
-        <path d="${fprLine}" fill="none" stroke="#b91c1c" stroke-width="2"/>
-        ${pts.map((p, i) => `<circle cx="${xOf(i)}" cy="${yCov(p.coverage_pct)}" r="2.8" fill="#0f766e"/><circle cx="${xOf(i)}" cy="${yCov(p.fpr * 100)}" r="2.8" fill="#b91c1c"/>`).join("")}
-        <rect x="${W - 210}" y="10" width="12" height="3" fill="#0f766e"/><text x="${W - 192}" y="15" font-size="11" fill="#18181b">Coverage (% tự xử lý)</text>
-        <rect x="${W - 210}" y="25" width="12" height="3" fill="#b91c1c"/><text x="${W - 192}" y="30" font-size="11" fill="#18181b">FPR (% đăng nhầm lỗi)</text>
-      </svg>
-    </div>
-  `;
-
   document.getElementById("sanity-table").innerHTML = `
     <table>
       <thead><tr><th>Video</th><th>Lỗi cài sẵn</th><th>Cổng kỳ vọng</th><th>Giá trị đo</th><th>Kết quả</th></tr></thead>
@@ -482,7 +459,7 @@ function renderCodeJson() {
 async function boot() {
   initTabs();
   try {
-    const res = await fetch("data/eval_results.json?v=6");
+    const res = await fetch("data/eval_results.json?v=7");
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     DATA = await res.json();
     renderVideoList();
